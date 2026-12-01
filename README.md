@@ -2845,6 +2845,20 @@ Cada entrevista se registra con la misma ficha. Los problemas de usabilidad dete
 
 **Resumen de validación:** La usuaria validó positivamente la necesidad de CompuCare. Afirmó que una plataforma donde los clientes reporten la falla exacta y donde ella pueda registrar el diagnóstico, el tiempo trabajado y los repuestos, le ahorraría mucho tiempo. Destacó como crucial que la plataforma permita al cliente (Responsable de la empresa) aprobar las cotizaciones adicionales de manera formal, evitando malentendidos sobre los precios y agilizando la compra de componentes.
 
+**Entrevista 3 — Segmento 2: Empleado (Ingrid Torres)**
+
+| Campo | Detalle |
+| :--- | :--- |
+| Entrevistado | Ingrid Torres, empleada de una empresa |
+| Entrevistador | Diaz Caruzo, Edgard |
+| Segmento | Segmento 2 — Empleado |
+| Fecha y duración | 30/11/2026 · 10:03 minutos |
+| Modalidad | Virtual |
+| Evidencia | [Ver entrevista en YouTube](https://youtu.be/Y35zWBgc14w) |
+| Tareas realizadas | Comprensión de la propuesta, reporte de una falla, registro de la información del problema y consulta del estado de la solicitud |
+
+**Resumen de validación:** La entrevistada comprendió la propuesta de CompuCare y comentó su experiencia con los problemas técnicos que se presentan en el uso cotidiano de una computadora. Se abordó la importancia de reportar una falla rápidamente, registrar bien la información del problema y consultar después el estado de la solicitud. También se evaluó la utilidad de conocer al técnico asignado, contar con un historial de problemas y reparaciones, y tener toda la información de soporte centralizada en una sola plataforma. Finalmente, dio su opinión sobre la facilidad de usar una plataforma web frente a medios tradicionales como llamadas o mensajes, y sobre características que podrían mejorar el servicio.
+
 **Entrevista 5 — Técnico de soporte (Paul Mendoza)**
 
 | Campo | Detalle |
