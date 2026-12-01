@@ -55,18 +55,18 @@ El trabajo colaborativo se documenta a partir del historial de los cuatro reposi
 | Integrante | Landing Page | Web Application | RESTful API | Informe | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | 7 | 12 | 14 | 55 | **88** |
-| Yauri Barrios, Antony | 2 | 29 | 18 | 24 | **73** |
-| Miranda Romero, Sergio | 2 | 12 | 10 | 20 | **44** |
+| Yauri Barrios, Antony | 2 | 29 | 18 | 32 | **81** |
+| Miranda Romero, Sergio | 2 | 12 | 10 | 13 | **37** |
 | Diaz Caruzo, Edgard | 8 | 9 | 11 | 6 | **34** |
-| **Total** | **19** | **62** | **53** | **105** | **239** |
+| **Total** | **19** | **62** | **53** | **106** | **240** |
 
 ### Líneas agregadas / eliminadas por integrante
 
 | Integrante | Landing Page | Web Application | RESTful API | Informe |
 | :--- | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | +610 / −13 | +4 694 / −3 | +3 037 / −0 | +1 906 / −543 |
-| Yauri Barrios, Antony | +19 / −16 | +6 030 / −279 | +4 147 / −184 | +1 146 / −220 |
-| Miranda Romero, Sergio | +11 / −1 | +3 165 / −0 | +5 599 / −0 | +394 / −190 |
+| Yauri Barrios, Antony | +19 / −16 | +6 030 / −279 | +4 147 / −184 | +1 422 / −396 |
+| Miranda Romero, Sergio | +11 / −1 | +3 165 / −0 | +5 599 / −0 | +128 / −24 |
 | Diaz Caruzo, Edgard | +22 / −10 | +1 305 / −15 | +219 / −8 | +284 / −26 |
 
 ### Commits por entrega (todos los repositorios)
@@ -74,8 +74,8 @@ El trabajo colaborativo se documenta a partir del historial de los cuatro reposi
 | Integrante | AV1 (Sprint 1) | TB1 (Sprint 2) | AV2 (Sprint 3) | TB2 (Sprint 4) | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | 33 | 3 | 19 | 33 | **88** |
-| Yauri Barrios, Antony | 8 | 3 | 6 | 56 | **73** |
-| Miranda Romero, Sergio | 5 | 2 | 6 | 31 | **44** |
+| Yauri Barrios, Antony | 8 | 3 | 6 | 64 | **81** |
+| Miranda Romero, Sergio | 5 | 2 | 6 | 24 | **37** |
 | Diaz Caruzo, Edgard | — | — | — | 34 | **34** |
 
 Ventanas usadas, una por entrega: AV1 (Entrega 1, Sprint 1), hasta el 20/09/2026; TB1 (Entrega 2, Sprint 2), del 21/09 al 10/10/2026; AV2 (Entrega 3, Sprint 3), del 11/10 al 15/11/2026, y TB2 (Entrega 4, Sprint 4), desde el 16/11/2026 hasta la entrega final. Diaz Caruzo, Edgard se incorporó en el TB2. Los repositorios `compucare-webapp` y `compucare-platform` se publicaron en la organización el 01/12/2026 con el código de todas las entregas organizado por *Bounded Context*, por lo que GitHub registra todos sus commits en el TB2; el historial de las entregas anteriores se conserva en los repositorios [`compucare-web-app`](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app) y [`compucare-platform-old`](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform-old) (ver 5.2.2.4 y 5.2.3.4).
@@ -3108,13 +3108,13 @@ La base de datos MySQL no requirió migraciones nuevas: el esquema es el mismo d
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-En el Sprint 4 (TB2) los cuatro integrantes registraron commits en `compucare-webapp`, `compucare-platform`, `compucare-website` y `compucare-report`, mediante ramas `feature/*` fusionadas con Pull Requests. Diaz Caruzo, Edgard aportó las piezas de la pasarela de pagos y las mejoras de la Landing Page; Miranda Romero, Sergio, el nuevo video About-the-Product, y Yauri Barrios, Antony, el cambio de proveedor a Stripe y la publicación en Azure. En el informe, cada integrante registró sus propias secciones en la rama `docs/final-report`, integrada con el PR #29. Cifras de *Insights → Contributors* al cierre del TB2:
+En el Sprint 4 (TB2) los cuatro integrantes registraron commits en `compucare-webapp`, `compucare-platform`, `compucare-website` y `compucare-report`, mediante ramas `feature/*` fusionadas con Pull Requests. Diaz Caruzo, Edgard aportó las piezas de la pasarela de pagos y las mejoras de la Landing Page; Miranda Romero, Sergio, el nuevo video About-the-Product, y Yauri Barrios, Antony, el cambio de proveedor a Stripe y la publicación en Azure. En el informe, las secciones se registraron en la rama `docs/final-report`, integrada con el PR #29; Yauri Barrios, Antony subió también las secciones de Miranda Romero, Sergio. Cifras de *Insights → Contributors* al cierre del TB2:
 
 | Integrante | Landing Page | Web Application | RESTful API | Informe | Total TB2 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | 0 | 12 | 14 | 7 | 33 |
-| Yauri Barrios, Antony | 1 | 29 | 18 | 8 | 56 |
-| Miranda Romero, Sergio | 2 | 12 | 10 | 7 | 31 |
+| Yauri Barrios, Antony | 1 | 29 | 18 | 16 | 64 |
+| Miranda Romero, Sergio | 2 | 12 | 10 | 0 | 24 |
 | Diaz Caruzo, Edgard | 8 | 9 | 11 | 6 | 34 |
 
 **Capturas por insertar:** *Insights → Contributors* de `compucare-webapp`, `compucare-platform`, `compucare-website` y `compucare-report`.
