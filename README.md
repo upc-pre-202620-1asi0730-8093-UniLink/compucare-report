@@ -2617,6 +2617,208 @@ Esta experiencia reforzó buenas prácticas de colaboración: mantener ramas act
 ---
 
 
+### 5.2.3. Sprint 3
+
+El Sprint 3 (11/10/2026 – 15/11/2026) corresponde a la **Entrega 3 (AV2)**, la primera que incluye la RESTful API. Se enfocó en construir la **RESTful API en ASP.NET Core** por *Bounded Contexts*, conectar la Web App a esa API, completar la internacionalización y publicar los tres productos en la nube. Cerró con los releases RESTful API v1.0, Web App v2.0, Landing Page v3.0 e informe v3.0.
+
+#### 5.2.3.1. Sprint Planning 3
+
+| Campo | Descripción |
+| :--- | :--- |
+| **Sprint #** | Sprint 3 |
+| **Sprint Planning Background** | Con las vistas de los cinco contextos listas en la Web App, el equipo priorizó las Technical Stories del backend (TS-13 a TS-18), la seguridad (JWT, BCrypt, RBAC), la base de datos y el despliegue. |
+| **Date** | 11/10/2026 (inicio del sprint según el historial de los repositorios) |
+| **Time** | Horario de la sesión de clase del curso |
+| **Location** | Aula de la UPC, reunión presencial del equipo durante la clase (ver la foto de la sección Video About-the-Team) |
+| **Prepared By** | Miranda Romero, Sergio Luis |
+| **Attendees** | Okuhama Diaz, Matthew; Miranda Romero, Sergio; Yauri Barrios, Antony |
+| **Sprint 2 Review Summary** | Se revisaron las vistas de BC01 a BC05 contra la API de demostración. Quedó pendiente la regla entre BC04 y BC05: un ticket no debía cerrarse con una cotización pendiente. |
+| **Sprint 2 Retrospective Summary** | Acordar los contratos de la API antes de integrar, evitar historiales de Git no relacionados y revisar los Pull Requests antes de fusionar. |
+| **Sprint 3 Goal** | **Nuestro enfoque** es publicar la RESTful API de CompuCare y conectar la Web App a ella. **Creemos que aporta** datos persistentes y reglas de negocio aplicadas en el servidor para las empresas y los técnicos. **Lo confirmaremos cuando** los usuarios de prueba completen el flujo de un ticket, con cotización y descuento de horas, en las URL públicas de Azure. |
+| **Sprint 3 Velocity** | 63 Story Points |
+| **Sum of Story Points** | 63 Story Points (TSK-02, TSK-05 a TSK-09, TSK-11 a TSK-18 y TSK-25; las tareas de continuación de TSK-22, TSK-23, US-04, US-17 y US-24 no vuelven a sumar puntos) |
+
+#### 5.2.3.2. Aspect Leaders and Collaborators
+
+| Team Member (Last Name, First Name) | GitHub Username | RESTful API | Web App (integración e i18n) | Despliegue en Azure | Informe |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| Miranda Romero, Sergio Luis | @SergioM1r (dym4njiroo) | C | — | — | C |
+| Okuhama Diaz, Matthew Shinko | @okudiaz124 | C | L | — | L |
+| Yauri Barrios, Antony David | @AntonyYauri (KazeKesh) | L | C | L | C |
+
+**Leyenda:** L = Leader; C = Collaborator; — = sin contribuciones registradas en los repositorios durante el sprint.
+
+#### 5.2.3.3. Sprint Backlog 3
+
+Todas las tareas del Sprint 3 quedaron integradas en `main` (Web App y Landing Page) y en `develop` (RESTful API, release v1.0); su estado es **Done**. Cada tarea indica el commit que la evidencia. Las estimaciones son referenciales y deben validarse con el equipo.
+
+| Sprint # | Sprint 3 | | | | | | |
+| :--- | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
+| **User Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+| TSK-13 | Domain BC: Identity & Access | TSK13-T1 | Agregados IAM | Agregados `User` y `PasswordResetToken` con sus identificadores y roles (`9ae383a`). | 3 | Yauri Barrios, Antony | Done |
+| TSK-13 | Domain BC: Identity & Access | TSK13-T2 | Comandos y consultas IAM | Inicio de sesión, registro, empleados, perfil y contraseña (`0f8da3d`, `fe91d33`). | 4 | Yauri Barrios, Antony | Done |
+| TSK-13 | Domain BC: Identity & Access | TSK13-T3 | Controladores IAM | Autenticación, empleados, técnicos y usuarios (`aad951c`, `7bb3786`). | 3 | Yauri Barrios, Antony | Done |
+| TSK-07 | Configurar JWT Bearer | TSK07-T1 | Servicio de tokens | Emisión y validación de JWT con el rol del usuario (`31fc3fe`). | 2 | Yauri Barrios, Antony | Done |
+| TSK-09 | Encriptación de Contraseñas | TSK09-T1 | Hash BCrypt | Servicio `HashingService` con BCrypt.Net (`31fc3fe`). | 1 | Yauri Barrios, Antony | Done |
+| TSK-08 | Implementar RBAC Authorization | TSK08-T1 | Middleware de autorización | Middleware y atributo `Authorize` por roles (`a015021`). | 3 | Yauri Barrios, Antony | Done |
+| TSK-14 | Domain BC: Companies & Equipment | TSK14-T1 | Dominio Companies | Agregados `Company`, `Location` y `Equipment` (`76b2615`). | 3 | Miranda Romero, Sergio | Done |
+| TSK-14 | Domain BC: Companies & Equipment | TSK14-T2 | Aplicación Companies | Servicios de comandos y consultas, y fachada ACL (`553545e`). | 3 | Miranda Romero, Sergio | Done |
+| TSK-14 | Domain BC: Companies & Equipment | TSK14-T3 | Infraestructura e interfaces | Repositorios EF Core y controladores REST (`30c305b`, `47a0ba0`). | 3 | Miranda Romero, Sergio | Done |
+| TSK-15 | Domain BC: Service Requests | TSK15-T1 | Agregado ServiceRequest | Agregado con línea de tiempo, estados e identificador (`bbcc6e8`). | 3 | Yauri Barrios, Antony | Done |
+| TSK-15 | Domain BC: Service Requests | TSK15-T2 | Comandos del ticket | Reportar, asignar, iniciar, resolver y cancelar (`df583fb`, `bad6f3c`). | 4 | Yauri Barrios, Antony | Done |
+| TSK-15 | Domain BC: Service Requests | TSK15-T3 | Persistencia y controlador | Fachada, repositorio y endpoints `/api/v1/tickets` (`1750413`, `e608900`). | 3 | Yauri Barrios, Antony | Done |
+| TSK-16 | Domain BC: Subscriptions | TSK16-T1 | Contexto Subscriptions | Planes, suscripción, consumo de horas y mantenimientos (`c6bc2b3`). | 4 | Okuhama Diaz, Matthew | Done |
+| TSK-17 | Domain BC: Quotations | TSK17-T1 | Contexto Quotations | Cotizaciones, líneas, aprobación y pago (`b3d6fb7`). | 4 | Okuhama Diaz, Matthew | Done |
+| US-24 | Ver Cotización Pendiente | US24-T1 | Contexto Notifications | Notificaciones de cotización pendiente y alerta del 80% de horas (`2f823e6`, `6928255`, `ee98961`, `6a08964`). | 4 | Miranda Romero, Sergio | Done |
+| TSK-18 | Implementar Repository Pattern | TSK18-T1 | Repositorio base y unidad de trabajo | Contratos y `BaseRepository` con EF Core (`7b719bc`, `c324db9`). | 3 | Yauri Barrios, Antony | Done |
+| TSK-11 | Global Exception Handling | TSK11-T1 | ProblemDetails | Manejador global de excepciones y fábrica de ProblemDetails localizados (`276431e`, `0b2a403`). | 2 | Yauri Barrios, Antony | Done |
+| TSK-12 | Implementar Logging | TSK12-T1 | Comportamientos del mediador | Logging, manejo de excepciones y transacciones en Cortex Mediator (`4f22949`). | 2 | Yauri Barrios, Antony | Done |
+| TSK-06 | Setup Entity Framework Core | TSK06-T1 | Migración inicial | Migración `InitialCreate` del esquema MySQL (`a1a3633`). | 2 | Yauri Barrios, Antony | Done |
+| TSK-06 | Setup Entity Framework Core | TSK06-T2 | Datos de demostración | Seeder de cuentas y datos ficticios para desarrollo (`70ef29d`). | 2 | Yauri Barrios, Antony | Done |
+| TSK-25 | Configurar CORS | TSK25-T1 | Arranque de la API | Registro de servicios, CORS y Scalar en `Program.cs` (`2e316a2`). | 2 | Yauri Barrios, Antony | Done |
+| TSK-05 | Configuración Base de Datos | TSK05-T1 | Contenedores | Dockerfile y docker compose para entorno local y producción (`5f50691`). | 2 | Yauri Barrios, Antony | Done |
+| TSK-02 | Configurar CI/CD Pipeline | TSK02-T1 | Workflow de Azure Static Web Apps | Despliegue automático del frontend desde `main` (`7fecfab`). | 2 | Yauri Barrios, Antony | Done |
+| TSK-02 | Configurar CI/CD Pipeline | TSK02-T2 | API en Azure App Service | Publicación del contenedor de la API con su base de datos en Azure. | 3 | Yauri Barrios, Antony | Done |
+| TSK-22 | Implementar Interceptores Axios | TSK22-T1 | URL de la API de producción | Variable `VITE_UNILINK_API_URL` para Azure (`c88f22b`). | 1 | Yauri Barrios, Antony | Done |
+| TSK-22 | Implementar Interceptores Axios | TSK22-T2 | Idioma de la interfaz | Envío de `Accept-Language` para recibir errores localizados (`307bad8`). | 1 | Yauri Barrios, Antony | Done |
+| TSK-23 | Setup i18n (Internacionalización) | TSK23-T1 | Traducción BC04 | Mensajes, acciones y diálogos de tickets en ES/EN (`6e28127`, `a9b938f`). | 3 | Okuhama Diaz, Matthew | Done |
+| TSK-23 | Setup i18n (Internacionalización) | TSK23-T2 | Traducción BC02, BC03 y BC05 | Equipos, sedes, suscripción, mantenimientos y cotizaciones (`b6210e8`, `e0cd8e9`, `4f9ccdb`, `2b93214`). | 4 | Okuhama Diaz, Matthew | Done |
+| TSK-23 | Setup i18n (Internacionalización) | TSK23-T3 | Revisión de traducciones | Revisión de las vistas traducidas por BC (`78a40b9`, `d37b70e`, `d389c10`, `dc78996`). | 3 | Yauri Barrios, Antony | Done |
+| US-17 | Ver Tickets Asignados | US17-T1 | Actualización entre usuarios | Refresco automático de colas de tickets entre roles (`5cfbbdc`). | 2 | Okuhama Diaz, Matthew | Done |
+| US-04 | Visualizar Planes | US04-T1 | Enlace a la aplicación | Enlace de la Landing Page a la Web App publicada (`76cd0f7`). | 1 | Yauri Barrios, Antony | Done |
+| US-04 | Visualizar Planes | US04-T2 | Video About-the-Product | Video incrustado en la Landing Page (`1b9026d`). | 1 | Okuhama Diaz, Matthew | Done |
+| US-04 | Visualizar Planes | US04-T3 | Idioma inicial | Conservar ES/EN e iniciar en inglés (`b289baf`). | 1 | Okuhama Diaz, Matthew | Done |
+
+#### 5.2.3.4. Development Evidence for Sprint Review
+
+| Repository | Branch | Commit ID | Commit Message | Committed on (Date) |
+| :--- | :--- | :--- | :--- | :--- |
+| `compucare-platform-old` | `feature/iam` | `9ae383a` | `feat(iam): add user and password reset token aggregates, with their ids and roles.` | 2026-11-15 |
+| `compucare-platform-old` | `feature/iam` | `a015021` | `feat(iam): add request authorization middleware with role-aware authorize attribute.` | 2026-11-15 |
+| `compucare-platform-old` | `feature/service-requests` | `bbcc6e8` | `feat(service-requests): add service request aggregate with its timeline, status, and id.` | 2026-11-15 |
+| `compucare-platform-old` | `feature/service-requests` | `e608900` | `feat(service-requests): add service request resources, assemblers, and controller.` | 2026-11-15 |
+| `compucare-platform-old` | `feature/companies` | `76b2615` | `feature/companies: add Domain files` | 2026-11-15 |
+| `compucare-platform-old` | `feature/notifications` | `6928255` | `feature/notifications: add Domain Files` | 2026-11-15 |
+| `compucare-platform-old` | `feature/quotations` | `b3d6fb7` | `chore(quotations): import supplied Quotations folder unchanged` | 2026-11-15 |
+| `compucare-platform-old` | `feature/subscriptions` | `c6bc2b3` | `chore(subscriptions): import supplied Subscriptions folder unchanged` | 2026-11-15 |
+| `compucare-platform-old` | `develop` | `a1a3633` | `feat: add initial create migration.` | 2026-11-15 |
+| `compucare-platform-old` | `develop` | `5f50691` | `feat: add dockerfile and docker compose files for local and production deployments.` | 2026-11-15 |
+| `compucare-web-app` | `dev` | `5cfbbdc` | `feat(frontend): integrate bilingual UI, DDD screens and cross-user queue refresh` | 2026-11-13 |
+| `compucare-web-app` | `dev` | `6e28127` | `feat(bc04): finish bilingual dynamic ticket messages and actions` | 2026-11-13 |
+| `compucare-web-app` | `feature/azure-deployment` | `c88f22b` | `feat(environments): add the api base url for production.` | 2026-11-14 |
+| `compucare-web-app` | `feature/azure-deployment` | `7fecfab` | `ci: add Azure Static Web Apps workflow file` | 2026-11-14 |
+| `compucare-website` | `feature/app-navigation` | `76cd0f7` | `feat: link the landing page to the published web application.` | 2026-11-15 |
+| `compucare-website` | `main` | `1b9026d` | `feat: embed About-the-Product video on landing page` | 2026-11-15 |
+
+Releases de la Entrega 3 (15/11/2026), publicados por Yauri Barrios, Antony: RESTful API v1.0, Web App v2.0, Landing Page v3.0 e informe v3.0.
+
+#### 5.2.3.5. Execution Evidence for Sprint Review
+
+Las pruebas se realizaron sobre las URL públicas con las cuentas y datos de prueba del Anexo G.
+
+| Prueba | Procedimiento | Resultado esperado |
+| :--- | :--- | :--- |
+| Flujo completo de un ticket | `sysadmin` asigna el ticket #5; el técnico lo inicia, cotiza y, tras la aprobación y el pago, lo cierra con 1 h | Ticket **Atendido** y saldo de horas de la empresa reducido |
+| Cotización pendiente | El técnico intenta cerrar el ticket #2 con la cotización #2 pendiente | La API responde `409 Conflict` |
+| Ticket pausado | Cerrar el ticket #3, cuya cotización #3 fue rechazada | `409 Conflict`; el técnico emite una nueva cotización |
+| Alerta del 80% | Cerrar tickets hasta superar 6,4 h de 8 h | Los administradores reciben la notificación |
+| Aislamiento entre empresas | `gerencia@andina.pe` consulta equipos y tickets | No ve datos de la otra empresa; un empleado que asigna técnicos recibe `403` |
+| Idiomas | Cambiar la interfaz a ES/EN | Textos y errores de la API en el idioma elegido |
+
+**Capturas por insertar:** inicio de sesión por rol, flujo del ticket, error `409` en Scalar y Dashboard con la alerta del 80%.
+
+#### 5.2.3.6. Services Documentation Evidence for Sprint Review
+
+La RESTful API expone su documentación OpenAPI en **Scalar**: [compucare-platform/scalar/v1](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/scalar/v1). Para probar un endpoint protegido se ejecuta `POST /api/v1/auth/login`, se copia el `token` y se pega en **Authentication → Bearer**.
+
+Convenciones comunes:
+
+- URL base: `https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/api/v1`.
+- Formato JSON con nombres en *camelCase*; todos los identificadores son enteros.
+- Autenticación con `Authorization: Bearer <token>`, salvo en los endpoints públicos.
+- Los errores siguen RFC 9457 (`ProblemDetails`: `type`, `title`, `status`, `detail`) y se traducen según `Accept-Language` (`en` por defecto, `es`).
+- Un rol no autorizado recibe `403 Forbidden`; un token ausente o vencido, `401 Unauthorized`.
+
+| Método | Endpoint | Roles | Cuerpo de la solicitud | Respuestas |
+| :---: | :--- | :--- | :--- | :--- |
+| POST | `/api/v1/auth/login` | Público | `{ email, password }` | `200` `{ token, tokenType, user }` · `401` credenciales inválidas |
+| POST | `/api/v1/auth/register` | Público | `{ company: { name, ruc }, admin: { name, email, password }, planId?, payment?: { token } }` | `201` `{ user, company }` · `400` datos inválidos · `402` tarjeta rechazada · `404` plan inexistente · `409` RUC o correo registrado · `503` pasarela no disponible |
+| POST | `/api/v1/auth/forgot-password` | Público | `{ email }` | `200` `{ message, devToken }` (`devToken` solo en Development) |
+| POST | `/api/v1/auth/reset-password` | Público | `{ token, password }` | `200` · `400` token inválido o vencido |
+| GET | `/api/v1/auth/me` | Autenticado | — | `200` usuario · `401` |
+| PATCH | `/api/v1/users/{id}` | Autenticado (solo su cuenta) | `{ name, phone? }` | `200` usuario · `403` otra cuenta |
+| PUT | `/api/v1/users/{id}/password` | Autenticado (solo su cuenta) | `{ currentPassword, newPassword }` | `200` · `400` contraseña actual incorrecta · `403` |
+| GET | `/api/v1/employees` | admin, company_manager | — | `200` empleados de su empresa |
+| POST | `/api/v1/employees` | admin, company_manager | `{ name, email, position? }` | `201` empleado · `400` · `409` correo registrado |
+| GET | `/api/v1/technicians` | sysadmin | — | `200` técnicos activos |
+| GET | `/api/v1/locations` | admin, company_manager, employee | — | `200` sedes de su empresa |
+| POST | `/api/v1/locations` | admin, company_manager | `{ name, desk }` | `201` sede · `400` · `409` sede duplicada |
+| PATCH | `/api/v1/locations/{id}` | admin, company_manager | `{ active?, name?, desk? }` | `200` sede · `404` |
+| GET | `/api/v1/equipments` | admin, company_manager, employee | Filtros opcionales por query | `200` equipos (el empleado solo ve los suyos) |
+| POST | `/api/v1/equipments` | admin, company_manager | `{ name, serialNumber, type, locationId? }` | `201` equipo · `400` · `409` serie duplicada |
+| PUT | `/api/v1/equipments/{id}/assign` | admin, company_manager | `{ employeeId }` (`null` para liberar) | `200` equipo · `400` empleado de otra empresa · `404` |
+| GET | `/api/v1/equipments/{id}/history` | admin, company_manager | — | `200` tickets, asignaciones y mantenimientos · `404` |
+| GET | `/api/v1/plans` | Público | — | `200` planes |
+| GET | `/api/v1/subscriptions/balance` | admin, company_manager | — | `200` saldo de horas y visitas · `404` sin suscripción |
+| POST | `/api/v1/subscriptions` | admin, company_manager | `{ planId, billing: { name, email }, payment: { token } }` | `201` saldo · `400` · `402` tarjeta rechazada · `404` plan · `503` pasarela no disponible |
+| POST | `/api/v1/subscriptions/renew` | admin, company_manager | `{ token, email }` | `200` saldo del nuevo periodo · `400` · `402` · `404` · `503` |
+| GET | `/api/v1/maintenances` | admin, company_manager | — | `200` visitas de su empresa |
+| POST | `/api/v1/maintenances` | admin, company_manager | `{ date, time, equipmentIds }` | `201` visita · `400` fecha pasada o equipo ajeno · `409` sin visitas o suscripción vencida |
+| GET | `/api/v1/tickets` | Autenticado | — | `200` tickets según el rol (propios, de la empresa, asignados o todos) |
+| POST | `/api/v1/tickets` | employee | `{ equipmentId, category, description }` | `201` ticket · `400` · `403` equipo no asignado al empleado |
+| PUT | `/api/v1/tickets/{id}/cancel` | employee | — | `200` · `404` · `409` ya asignado |
+| PUT | `/api/v1/tickets/{id}/assign` | sysadmin | `{ technicianId }` | `200` · `400` técnico inválido · `404` |
+| PUT | `/api/v1/tickets/{id}/start` | technician | — | `200` · `404` · `409` estado inválido |
+| PUT | `/api/v1/tickets/{id}/diagnosis` | technician | `{ diagnosis, workDone, hours }` | `200` ticket atendido y horas descontadas · `400` · `409` cotización pendiente o rechazada |
+| GET | `/api/v1/quotes` | admin, company_manager, technician, sysadmin | — | `200` cotizaciones según el rol |
+| POST | `/api/v1/quotes` | technician | `{ ticketId, items: [{ description, cost }] }` | `201` cotización `PENDING` · `400` · `404` · `409` ticket que no admite cotizaciones |
+| PUT | `/api/v1/quotes/{id}/status` | admin, company_manager | `{ status: "APPROVED" \| "REJECTED" }` | `200` · `400` · `404` · `409` no pendiente |
+| POST | `/api/v1/quotes/{id}/pay` | admin, company_manager | `{ token, email }` | `200` cotización `PAID` con `receipt` = id del pago de Stripe (`pi_...`) · `400` · `402` tarjeta rechazada · `404` · `409` no aprobada · `503` pasarela no disponible |
+| GET | `/api/v1/notifications` | Autenticado | — | `200` notificaciones del usuario |
+| PUT | `/api/v1/notifications/{id}/read` | Autenticado | — | `200` · `404` |
+
+**Ejemplo — reportar una falla (empleado):**
+
+```http
+POST /api/v1/tickets
+Authorization: Bearer <token>
+Content-Type: application/json
+
+{ "equipmentId": 1, "category": "Hardware", "description": "La pantalla parpadea al encender." }
+```
+
+Respuesta `201 Created`: el ticket con `status` **Pendiente de Asignación** y su línea de tiempo inicial.
+
+#### 5.2.3.7. Software Deployment Evidence for Sprint Review
+
+| Deployment Item | Landing Page | Web Application | RESTful API |
+| :--- | :--- | :--- | :--- |
+| Tecnología | HTML, CSS y JavaScript | Vue 3 + Vite | ASP.NET Core (.NET 10) + MySQL |
+| Hosting | GitHub Pages | Azure Static Web Apps | Azure App Service (contenedor Docker) |
+| Release | v3.0 | v2.0 | v1.0 |
+| Rama de origen | `main` | `main` | `main` |
+| Automatización | Despliegue de GitHub Pages | Workflow de Azure Static Web Apps (`7fecfab`) | Imagen definida en `Dockerfile` y `docker-compose.prod.yml` |
+| URL pública | [Landing Page](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/) | [Web App](https://white-hill-0d2509f1e.6.azurestaticapps.net) | [API (`GET /plans`)](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/api/v1/plans) · [Scalar](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/scalar/v1) |
+| Estado | Publicado | Publicado y operativo (verificado el 15/11/2026) | Publicado y operativo (verificado el 15/11/2026) |
+
+La Web App lee la URL de la API desde `VITE_UNILINK_API_URL` (`.env.production`) y Azure Static Web Apps aplica una regla de reescritura para que las rutas de la SPA funcionen al recargar.
+
+**Capturas por insertar:** recursos en el portal de Azure y ejecución del workflow de GitHub Actions.
+
+#### 5.2.3.8. Team Collaboration Insights during Sprint
+
+| Integrante | Landing Page | Web Application | RESTful API | Informe | Total Sprint 3 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Okuhama Diaz, Matthew | 2 | 79 | 2 | 17 | 100 |
+| Yauri Barrios, Antony | 1 | 19 | 38 | 5 | 63 |
+| Miranda Romero, Sergio | 0 | 0 | 8 | 6 | 14 |
+
+El backend se organizó con una rama `feature/*` por *Bounded Context* (`feature/iam`, `feature/companies`, `feature/service-requests`, `feature/subscriptions`, `feature/quotations` y `feature/notifications`) que se fusionó en `develop` y luego en `main` con el release v1.0. En la Web App, las vistas de BC01, BC02, BC03 y BC05 se entregaron como *handoff* para revisión entre pares (`chore(team-bc0X)`), antes de su traducción e integración.
+
+**Capturas por insertar:** *Insights → Contributors* de `compucare-platform-old` y `compucare-web-app` para el periodo del sprint.
+
+---
+
 ### 5.2.4. Sprint 4
 
 El Sprint 4 (16/11/2026 – 01/12/2026) corresponde a la **Entrega 4 (TB2)**, la entrega final, y atendió las observaciones del docente: incorporar una **pasarela de pagos en modo de prueba** con tarjetas virtuales, alinear las user stories con la Web App y completar el informe.
