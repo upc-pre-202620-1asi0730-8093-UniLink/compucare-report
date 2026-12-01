@@ -294,10 +294,20 @@ metodologías ágiles.
 
 <br>
 
+<br>
+
 <div align="left">
-  <img src="../assets/" alt="" width="200">
+  <img src="./assets/profiles/FotoEdgar.jpeg" alt="Edgard Daniel Diaz Caruzo" width="200">
 </div>
 
+**Diaz Caruzo, Edgard Daniel**
+
+* **Código de estudiante:** U202323911
+* **Carrera:** Ingeniería de Software
+
+Estudiante de quinto ciclo de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC). Entre sus cualidades destacan la responsabilidad y la puntualidad. Su objetivo en el equipo es apoyar a sus compañeros en cualquier tarea que se requiera. En el proyecto, se incorporó en la Entrega 4 y aporta en la configuración y documentación de la pasarela de pagos Stripe en modo test y en la revisión final del informe.
+
+<br>
 
 ## 1.2. Solution Profile
 
