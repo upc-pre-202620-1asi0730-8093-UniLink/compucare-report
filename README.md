@@ -1421,7 +1421,7 @@ El mock-up permite visualizar la apariencia final de la página antes de iniciar
 
 ![CompuCare Landing Page Mock-up](assets/CompuCare_Landing.svg)
 **Landing Page desplegada:**  
-https://upc-pre-202620-1asi0730-8093-unilink.github.io/landing/
+https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/
 ## 4.4. Web Applications UX/UI Design
 
 El diseño UX/UI de la aplicación web de CompuCare busca simplificar la gestión del soporte técnico y permitir que cada usuario encuentre rápidamente las funcionalidades relacionadas con su rol.
@@ -1560,7 +1560,7 @@ Entre los principales flujos representados se encuentran el registro de equipos,
 
 La validación del prototipo permite detectar problemas de navegación o usabilidad antes de iniciar el desarrollo de la aplicación web.
 **Prototipo desplegado:**  
-https://upc-pre-202620-1asi0730-8093-unilink.github.io/landing/
+https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/
 
 ## 4.6. Domain-Driven Software Architecture
 
@@ -1695,8 +1695,8 @@ El diagrama C4 de nivel 2 diferencia los **contenedores ejecutables** y los sist
 
 | Elemento | Tecnología | Responsabilidad | Estado |
 | :--- | :--- | :--- | :--- |
-| Landing Page | HTML5, CSS3, JavaScript | Información del servicio, precios y enlaces de acceso | Implementada en `landing` y publicada en [GitHub Pages](https://upc-pre-202620-1asi0730-8093-unilink.github.io/landing/) |
-| Frontend Web Application | Vue 3, Vite, JavaScript, Pinia, PrimeVue | Interfaz de los distintos roles y flujos de los BC | Implementada en `compucare-web-app` y publicada en [Azure Static Web Apps](https://white-hill-0d2509f1e.6.azurestaticapps.net) |
+| Landing Page | HTML5, CSS3, JavaScript | Información del servicio, precios y enlaces de acceso | Implementada en `compucare-website` y publicada en [GitHub Pages](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/) |
+| Frontend Web Application | Vue 3, Vite, JavaScript, Pinia, PrimeVue | Interfaz de los distintos roles y flujos de los BC | Implementada en `compucare-webapp` y publicada en [Azure Static Web Apps](https://white-hill-0d2509f1e.6.azurestaticapps.net) |
 | RESTful Web Services | ASP.NET Core 10, C# 14 | Controladores, casos de uso y reglas de dominio de los siete *Bounded Contexts* | Implementada en `compucare-platform` y publicada en [Azure App Service](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/scalar/v1) |
 | Base de datos relacional | MySQL mediante EF Core | Almacenamiento persistente de empresas, equipos, tickets, coberturas y pagos simulados | Implementada; la cadena de conexión se inyecta por variable de entorno |
 | Servicio externo de notificaciones | Servicio de correo o API de terceros | Entrega de notificaciones y recuperación de acceso | Integración propuesta; hoy las notificaciones son internas (BC Notifications) |
@@ -2319,11 +2319,13 @@ El equipo usa GitHub para el seguimiento de cambios, la revisión de aportes y l
 
 | Producto | Repositorio | Estado observado |
 | :--- | :--- | :--- |
-| Landing Page | [UniLink/landing](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/landing) | Código público disponible |
-| Frontend Web Application | [UniLink/compucare-web-app](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app) | Repositorio de equipo activo; release `v1.0.2` |
-| Project Report | [UniLink/report](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/report) | Documentación del proyecto |
-| RESTful API | [UniLink/compucare-platform](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform) | Repositorio de equipo activo; release `v1.0.0` |
-| Curso de desarrollo web | [UniLink/webdev-course-unilink](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/webdev-course-unilink) | Lecciones 1 a 6; release `v1.0.0` |
+| Landing Page | [UniLink/compucare-website](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website) | Código público disponible; versión actual v4.0 |
+| Frontend Web Application | [UniLink/compucare-webapp](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp) | Repositorio de equipo activo; versión actual v3.1 |
+| Project Report | [UniLink/compucare-report](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report) | Documentación del proyecto; versión actual v4.0 |
+| RESTful API | [UniLink/compucare-platform](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform) | Repositorio de equipo activo; versión actual v2.1 |
+| Curso de desarrollo web | [UniLink/webdev-course-unilink](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/webdev-course-unilink) | Lecciones 1 a 6; versión v1.0 |
+| Historial de la Web Application (TB1 y AV2) | [UniLink/compucare-web-app](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app) | Repositorio anterior; conserva los commits citados en 5.2.2.4 y 5.2.3.4 |
+| Historial de la RESTful API (AV2) | [UniLink/compucare-platform-old](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform-old) | Repositorio archivado; conserva los commits citados en 5.2.3.4 |
 
 **GitFlow y convenciones:** el frontend utiliza `main`, `dev` y ramas `feature/*`; la API utiliza `main`, `develop` y una rama `feature/*` por *Bounded Context*; el informe utiliza `main`, `dev` y ramas `docs/*`. La integración debe realizarse mediante Pull Requests y revisiones de compañeros cuando corresponda. La existencia de estas ramas no demuestra por sí sola que se esté aplicando efectivamente una política de aprobación obligatoria.
 
@@ -2334,7 +2336,16 @@ El equipo usa GitHub para el seguimiento de cambios, la revisión de aportes y l
 - **`release/*`:** preparación de cada versión antes de integrarla en `main` y etiquetarla.
 - **`hotfix/*`:** convención reservada para correcciones urgentes sobre `main`.
 
-Los commits seguirán [Conventional Commits](https://www.conventionalcommits.org/) y las publicaciones utilizarán [Semantic Versioning](https://semver.org/). En respuesta a la observación del profesor, cada repositorio publica GitHub Releases etiquetados: [compucare-platform v1.0.0](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/releases/tag/v1.0.0), [compucare-web-app v1.0.2](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app/releases/tag/v1.0.2), [webdev-course-unilink v1.0.0](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/webdev-course-unilink/releases/tag/v1.0.0) y los releases `v1.1.x` de este [informe](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/report/releases).
+Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/). Cada producto publica **una versión mayor por entrega** (v1.0, v2.0, v3.0, v4.0) como GitHub Release etiquetado; en el TB2, la Web App v3.1 y la RESTful API v2.1 agregan el cambio a Stripe en modo test. Todos los releases los publica **Yauri Barrios, Antony**. Cada producto empieza en v1.0 en la entrega en que se incorpora:
+
+| Entrega | Sprint | Landing Page | Web Application | RESTful API | Informe |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Entrega 1 – AV1 | Sprint 1 | v1.0 | — | — | v1.0 |
+| Entrega 2 – TB1 | Sprint 2 | v2.0 | v1.0 | — | v2.0 |
+| Entrega 3 – AV2 | Sprint 3 | v3.0 | v2.0 | v1.0 | v3.0 |
+| Entrega 4 – TB2 | Sprint 4 | v4.0 | v3.0 y v3.1 | v2.0 y v2.1 | v4.0 |
+
+Los releases de cada repositorio se consultan en su página de GitHub Releases: [Landing Page](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/releases), [Web Application](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/releases), [RESTful API](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/releases) e [informe](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/releases).
 
 #### 5.1.3. Source Code Style Guide & Conventions
 Para mantener un código legible y mantenible, aplicamos convenciones estrictas:
@@ -2347,8 +2358,8 @@ El despliegue de CompuCare se distribuye de la siguiente manera:
 
 | Producto | Plataforma | URL pública | Publicación |
 | :--- | :--- | :--- | :--- |
-| Landing Page | GitHub Pages | [https://upc-pre-202620-1asi0730-8093-unilink.github.io/landing/](https://upc-pre-202620-1asi0730-8093-unilink.github.io/landing/) | Se publica desde el repositorio `landing`. |
-| Frontend Web Application | Azure Static Web Apps | [https://white-hill-0d2509f1e.6.azurestaticapps.net](https://white-hill-0d2509f1e.6.azurestaticapps.net) | GitHub Actions compila con `npm run build` y publica la carpeta `dist` en cada actualización de la rama configurada. |
+| Landing Page | GitHub Pages | [https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/) | Se publica desde la rama `main` del repositorio `compucare-website`. |
+| Frontend Web Application | Azure Static Web Apps | [https://white-hill-0d2509f1e.6.azurestaticapps.net](https://white-hill-0d2509f1e.6.azurestaticapps.net) | GitHub Actions compila con `npm run build` y publica la carpeta `dist` en cada actualización de la rama `dev` del repositorio `compucare-webapp`. |
 | RESTful API | Azure App Service | `https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/api/v1` | API ASP.NET Core 10 de `compucare-platform`, con documentación interactiva en [Scalar](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/scalar/v1). |
 | Base de datos | MySQL | No pública | La API se conecta mediante una cadena de conexión definida como variable de entorno (`DATABASE_URL`), sin credenciales en el repositorio. |
 
