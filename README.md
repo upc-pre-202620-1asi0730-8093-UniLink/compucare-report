@@ -2279,7 +2279,7 @@ El frontend toma la dirección de la API desde `VITE_UNILINK_API_URL` en `.env.p
 Esta sección evidencia el trabajo iterativo e incremental del equipo organizado mediante la metodología Scrum.
 
 #### 5.2.1. Sprint 1
-El objetivo del Sprint 1 fue la construcción y despliegue del Landing Page para iniciar la validación comercial del modelo de suscripción, así como la configuración inicial de la arquitectura del Backend.
+El Sprint 1 corresponde a la **Entrega 1 (AV1)** (Landing Page v1.0 e informe v1.0). Su objetivo fue la construcción y despliegue del Landing Page para iniciar la validación comercial del modelo de suscripción, así como la configuración inicial de la arquitectura del Backend.
 
 ##### 5.2.1.1. Sprint Planning 1
 
@@ -2290,7 +2290,7 @@ El objetivo del Sprint 1 fue la construcción y despliegue del Landing Page para
 | **Time** | **09:30 AM** |
 | **Location** | **Reunión Presencial UPC Monterrico** |
 | **Prepared By** | Miranda Romero, Sergio Luis (Team Leader) |
-| **Attendees (to planning meeting)** | Ramos Aguirre, Aldair / Condezo Pacheco, Fernando / Okuhama Diaz, Matthew / Miranda Romero, Sergio / Yauri Barrios, Antony |
+| **Attendees (to planning meeting)** | Okuhama Diaz, Matthew / Miranda Romero, Sergio / Yauri Barrios, Antony |
 | **Sprint 0 Review Summary** | N/A (Primer sprint). Se definieron los lineamientos iniciales de arquitectura en JetBrains Rider y configuración de repositorios. |
 | **Sprint 0 Retrospective Summary** | N/A. Se establecieron acuerdos de comunicación interna y revisión de código (Pull Requests). |
 | **Sprint 1 Goal** | **Nuestro enfoque** es publicar la Landing Page de CompuCare. **Creemos que aporta** una comprensión clara de nuestra propuesta de valor B2B a los administradores de pequeñas empresas. **Lo confirmaremos cuando** los visitantes puedan consultar los planes de suscripción y utilizar los formularios de contacto. |
@@ -2301,18 +2301,18 @@ El objetivo del Sprint 1 fue la construcción y despliegue del Landing Page para
 | Team Member (Last Name, First Name) | GitHub Username | Aspect: Landing Page UI/UX Leader (L) / Collaborator (C) | Aspect: Env & Repo Setup Leader (L) / Collaborator (C) | Aspect: API Setup Leader (L) / Collaborator (C) |
 | :--- | :--- | :--- | :--- | :--- |
 | Miranda Romero, Sergio Luis | @SergioM1r | L | C | C |
-| Condezo Pacheco, Fernando André | @LEFEROX | C | L | C |
 | Okuhama Diaz, Matthew Shinko | @okudiaz124 | C | C | L |
-| Ramos Aguirre, Aldair Joaquin | @AldairRamos13 | C | C | C |
-| Yauri Barrios, Antony David | @AntonyYauri | C | C | C |
+| Yauri Barrios, Antony David | @AntonyYauri | C | L | C |
 
 ##### 5.2.1.3. Sprint Backlog 1
-| Sprint # | Sprint 1 | | | | | |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **User Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** |
-| US01 | Visualización de Planes | T01.1 | Maquetar HTML5/CSS3 | Estructurar Hero Section y Tabla de Planes. | 4 | Okuhama Diaz, Matthew |
-| US01 | Visualización de Planes | T01.2 | Implementar Responsividad | Adaptar vistas a Mobile y Tablets. | 3 | Miranda Romero, Sergio |
-| TSK01 | Configuración Backend | T00.1 | Init ASP.NET Core Project | Configurar arquitectura DDD en Rider. | 3 | Condezo Pacheco, Fernando |
+| Sprint # | Sprint 1 | | | | | | |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **User Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+| US-04 | Visualizar Planes | US04-T1 | Maquetar HTML5/CSS3 | Estructurar Hero Section y Tabla de Planes. | 4 | Okuhama Diaz, Matthew | Done |
+| US-04 | Visualizar Planes | US04-T2 | Implementar Responsividad | Adaptar vistas a Mobile y Tablets. | 3 | Miranda Romero, Sergio | Done |
+| US-04 | Visualizar Planes | US04-T3 | Publicar Landing Page | Configurar el despliegue en GitHub Pages desde la rama `main`. | 1 | Yauri Barrios, Antony | Done |
+| TSK-03 | Init ASP.NET Core Project | TSK03-T1 | Crear solución del Backend | Configurar arquitectura DDD en Rider. | 3 | Okuhama Diaz, Matthew | Done |
+| TSK-10 | Configurar Swagger / OpenAPI | TSK10-T1 | Documentar API inicial | Exponer la documentación OpenAPI y los primeros endpoints de validación (Health Checks). | 2 | Okuhama Diaz, Matthew | Done |
 
 ##### 5.2.1.4. Development Evidence for Sprint Review
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
@@ -2331,7 +2331,7 @@ Se integró Swagger (OpenAPI) en el entorno de desarrollo de ASP.NET Core median
 
 ##### 5.2.1.7. Software Deployment Evidence for Sprint Review
 El repositorio del Landing Page se publicó en **GitHub Pages** a partir de la rama `main`: cada commit integrado en esa rama vuelve a desplegar automáticamente el sitio estático.
-*   URL pública: [https://upc-pre-202620-1asi0730-8093-unilink.github.io/landing/](https://upc-pre-202620-1asi0730-8093-unilink.github.io/landing/)
+*   URL pública: [https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/)
 
 ##### 5.2.1.8. Team Collaboration Insights during Sprint
 *(Placeholder: Insertar captura de los "Insights / Contributors" de GitHub mostrando el gráfico de commits del equipo)*.
