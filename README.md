@@ -3228,6 +3228,20 @@ Cada entrevista se registra con la misma ficha. Los problemas de usabilidad dete
 
 **Resumen de validación:** La usuaria validó positivamente la necesidad de CompuCare. Afirmó que una plataforma donde los clientes reporten la falla exacta y donde ella pueda registrar el diagnóstico, el tiempo trabajado y los repuestos, le ahorraría mucho tiempo. Destacó como crucial que la plataforma permita al cliente (Responsable de la empresa) aprobar las cotizaciones adicionales de manera formal, evitando malentendidos sobre los precios y agilizando la compra de componentes.
 
+**Entrevista 2 — Segmento 2: Empleado (Mariano Sanchez)**
+
+| Campo | Detalle |
+| :--- | :--- |
+| Entrevistado | Favio Mariano Sanchez Borda, analista de operaciones en una MYPE |
+| Entrevistador | Miranda Romero, Sergio |
+| Segmento | Segmento 2 — Empleado |
+| Fecha y duración | 30/11/2026 · 6:54 minutos |
+| Modalidad | Virtual |
+| Evidencia | [Ver entrevista en YouTube](https://youtu.be/ieqd-MLM1io) |
+| Tareas realizadas | Comprensión de la propuesta en la Landing Page, reporte de una falla, seguimiento del estado y del técnico asignado, cancelación de una solicitud sin técnico y consulta del historial de atenciones |
+
+**Resumen de validación:** El entrevistado comprendió con claridad la propuesta de CompuCare desde la Landing Page y valoró su rapidez frente al proceso informal actual: reportar una falla le tomó menos de un minuto, frente a las horas que hoy se pierden coordinando por WhatsApp o llamadas. Calificó la facilidad de uso entre 4,5 y 5 sobre 5, y destacó que puede ver el estado de la solicitud y el técnico asignado, así como cancelar rápidamente una solicitud que aún no tiene técnico. Como oportunidades de mejora señaló hacer más visible el filtro del historial de atenciones, enviar notificaciones proactivas por WhatsApp o correo y permitir adjuntar fotos o clips cortos, además de pedir datos más precisos del equipo (especificaciones y cables) para mejorar el diagnóstico previo.
+
 **Entrevista 3 — Segmento 2: Empleado (Ingrid Torres)**
 
 | Campo | Detalle |
