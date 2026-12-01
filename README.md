@@ -304,7 +304,7 @@ mejorar constantemente.
 <br>
 
 <div align="left">
-  <img src="/assets/profiles/Sergio Luis Miranda Romero.jpeg" alt="Sergio Luis Miranda Romero" width="200">
+  <img src="./assets/profiles/FotoSergio.jpeg" alt="Sergio Luis Miranda Romero" width="200">
 </div>
 
 **Miranda Romero, Sergio Luis**
