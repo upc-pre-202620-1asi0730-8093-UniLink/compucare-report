@@ -2901,6 +2901,14 @@ Para evaluar la usabilidad de la plataforma Web de CompuCare durante las entrevi
 | **03** | En el dashboard del Administrador, el botón para "Aprobar" o "Rechazar" una cotización adicional era muy pequeño y del mismo color que el texto normal. | #8: Diseño estético y minimalista. | **2** | Cambiar el diseño de las acciones de cotización usando botones primarios (Verde para Aprobar, Rojo para Rechazar) según el *Style Guide*. |
 | **04** | Algunos mensajes de error del formulario de tickets mostraban códigos técnicos (ej. "Error 400: Bad Request") en lugar de lenguaje claro. | #2: Relación entre el sistema y el mundo real. | **2** | Mapear las respuestas del API para mostrar alertas amigables al usuario final, como: "Por favor, completa la ubicación del equipo". |
 | **05** | Los administradores tenían que recordar el número de serie exacto de la computadora para buscar su historial, lo cual era difícil de memorizar. | #6: Reconocimiento antes que recuerdo. | **2** | Implementar un menú desplegable con los nombres asignados a los equipos (ej. "Laptop de Camila - Diseño") además del número de serie. |
+| **06** | En la vista de equipos, el botón para asignar una laptop a un empleado no se encontraba a primera vista (entrevista 4). | #6: Reconocimiento antes que recuerdo. | **2** | Mostrar la acción "Asignar" directamente en la fila de cada equipo, junto a "Historial". |
+| **07** | El filtro del historial de atenciones pasadas era poco visible para el empleado (entrevista 2). | #7: Flexibilidad y eficiencia de uso. | **1** | Ubicar el filtro de estado encima de la lista de solicitudes y marcar el filtro activo. |
+| **08** | El usuario solo conoce los cambios de su solicitud si entra a la plataforma (entrevistas 2 y 3). | #1: Visibilidad del estado del sistema. | **2** | Enviar avisos por correo o WhatsApp cuando se asigna el técnico, se emite una cotización o se cierra la solicitud. |
+| **09** | El reporte de una falla no permite adjuntar fotos ni datos precisos del equipo, lo que obliga al técnico a volver a preguntar (entrevistas 2 y 5). | #5: Prevención de errores. | **2** | Permitir adjuntar fotos o clips cortos y mostrar las especificaciones del equipo en el reporte. |
+| **10** | El responsable no tiene un resumen mensual para comparar el consumo de horas entre meses (entrevista 4). | #8: Diseño estético y minimalista. | **1** | Agregar al Panel un resumen mensual de horas y visitas consumidas. |
+
+Las filas 01 a 05 provienen de la primera ronda de entrevistas; las filas 06 a 10, de las entrevistas de validación del TB2 (sección 5.3.2).
+
 ---
 
 ### 5.4. Video About-the-Product
