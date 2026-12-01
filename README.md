@@ -2592,6 +2592,153 @@ Esta experiencia reforzó buenas prácticas de colaboración: mantener ramas act
 ---
 
 
+### 5.2.4. Sprint 4
+
+El Sprint 4 (16/11/2026 – 01/12/2026) corresponde a la **Entrega 4 (TB2)**, la entrega final, y atendió las observaciones del docente: incorporar una **pasarela de pagos en modo de prueba** con tarjetas virtuales, alinear las user stories con la Web App y completar el informe.
+
+#### 5.2.4.1. Sprint Planning 4
+
+| Campo | Descripción |
+| :--- | :--- |
+| **Sprint #** | Sprint 4 |
+| **Sprint Planning Background** | El docente pidió agregar un sandbox de pasarela de pagos con tarjeta virtual de prueba. El equipo implementó primero **Culqi** (pasarela peruana), pero su afiliación exige RUC, por lo que no fue posible obtener llaves de prueba. Se reemplazó por **Stripe en modo test**, que entrega llaves de prueba (`pk_test_` / `sk_test_`) con solo registrarse y cobra en soles. El diseño por puerto (`IPaymentGateway`) permitió cambiar de proveedor sin modificar el dominio. |
+| **Date** | 16/11/2026 (inicio del sprint según el historial de los repositorios) |
+| **Time** | Horario de la sesión de clase del curso |
+| **Location** | Aula de la UPC, reunión presencial del equipo durante la clase (ver la foto de la sección Video About-the-Team) |
+| **Prepared By** | Yauri Barrios, Antony David |
+| **Attendees** | Okuhama Diaz, Matthew; Miranda Romero, Sergio; Yauri Barrios, Antony; Diaz Caruzo, Edgard |
+| **Sprint 3 Review Summary** | Se publicaron la RESTful API v1.0, la Web App v2.0 y la Landing Page v3.0 enlazada a la aplicación. Los pagos de planes y cotizaciones seguían siendo simulados (titular y cuatro dígitos). |
+| **Sprint 3 Retrospective Summary** | Repartir los commits entre todos los integrantes, documentar mejor los endpoints y mantener el informe alineado con lo implementado. |
+| **Sprint 4 Goal** | **Nuestro enfoque** es cobrar los planes y las cotizaciones aprobadas con una pasarela de pagos real en modo de prueba. **Creemos que aporta** un flujo de pago verificable y seguro, sin que CompuCare reciba datos de tarjeta. **Lo confirmaremos cuando** un administrador pague un plan y una cotización con una tarjeta de prueba de Stripe y reciba el identificador del pago como comprobante. |
+| **Sprint 4 Velocity** | 26 Story Points |
+| **Sum of Story Points** | 26 Story Points (TSK-19, US-05, US-27, US-31 y US-35) |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+| Team Member (Last Name, First Name) | GitHub Username | Pasarela de pagos (API) | Pasarela de pagos (Web App) | Informe |
+| :--- | :--- | :---: | :---: | :---: |
+| Miranda Romero, Sergio Luis | @SergioM1r | C | — | C |
+| Okuhama Diaz, Matthew Shinko | @okudiaz124 | — | L | C |
+| Yauri Barrios, Antony David | @KazeKesh | L | C | L |
+| Diaz Caruzo, Edgard Daniel | @Dan-trax | C | C | C |
+
+**Leyenda:** L = Leader; C = Collaborator.
+
+#### 5.2.4.3. Sprint Backlog 4
+
+Las tareas del Sprint 4 están integradas en las ramas `dev` (Web App) y `develop` (RESTful API) y publicadas en Azure; su estado es **Done**. Las estimaciones son referenciales y deben validarse con el equipo.
+
+| Sprint # | Sprint 4 | | | | | | |
+| :--- | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
+| **User Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+| TSK-19 | Integración Stripe Test Mode | TSK19-T1 | Puerto de pagos | Interfaz `IPaymentGateway` y resultado `PaymentOutcome` en BC05. | 2 | Yauri Barrios, Antony | Done |
+| TSK-19 | Integración Stripe Test Mode | TSK19-T2 | Adaptador de pagos | Primera versión con Culqi; reemplazada por `StripePaymentGateway`, que confirma un PaymentIntent en `POST /v1/payment_intents` con la llave `sk_test_` y rechaza llaves que no sean de prueba. | 4 | Yauri Barrios, Antony | Done |
+| TSK-19 | Integración Stripe Test Mode | TSK19-T3 | Configuración segura | Sección `Stripe` en `appsettings` vacía; la llave secreta se carga con *user secrets* o `Stripe__SecretKey` y nunca se versiona. | 1 | Diaz Caruzo, Edgard | Done |
+| TSK-19 | Integración Stripe Test Mode | TSK19-T4 | Pago con tarjeta en la Web App | Campo de tarjeta de Stripe.js con `VITE_STRIPE_PUBLISHABLE_KEY` (`pk_test_`), que devuelve un PaymentMethod (`pm_...`). | 3 | Okuhama Diaz, Matthew | Done |
+| TSK-19 | Integración Stripe Test Mode | TSK19-T5 | Cambio de proveedor | Reemplazo de Culqi por Stripe al no poder obtener llaves de prueba de Culqi sin RUC. | 3 | Yauri Barrios, Antony | Done |
+| US-27 | Pagar Cotización | US27-T1 | Endpoint de pago | `POST /api/v1/quotes/{id}/pay` con `token` y `email`; valida que esté aprobada antes de cobrar. | 2 | Yauri Barrios, Antony | Done |
+| US-27 | Pagar Cotización | US27-T2 | Diálogo de pago | Vista de cotizaciones con correo del pagador, nota de tarjetas de prueba y pago con tarjeta de Stripe. | 2 | Diaz Caruzo, Edgard | Done |
+| US-05 | Contratar Plan Mensual | US05-T1 | Cobro del plan | `POST /api/v1/subscriptions` cobra el precio del plan antes de activar la suscripción. | 2 | Miranda Romero, Sergio | Done |
+| US-05 | Contratar Plan Mensual | US05-T2 | Diálogo de facturación | Datos de facturación seguidos del pago con tarjeta de Stripe en la vista Suscripción. | 2 | Okuhama Diaz, Matthew | Done |
+| US-31 | Renovar Suscripción | US31-T1 | Cobro de renovación | `POST /api/v1/subscriptions/renew` con `token` y `email` cobra el nuevo mes. | 2 | Miranda Romero, Sergio | Done |
+| US-31 | Renovar Suscripción | US31-T2 | Confirmación de renovación | Confirmación que abre el pago con tarjeta de Stripe con el precio del plan actual. | 1 | Diaz Caruzo, Edgard | Done |
+| US-35 | Pagar Plan al Registrar la Empresa | US35-T1 | Cobro en el registro | `POST /api/v1/auth/register` cobra el plan antes de crear la empresa y su administrador. | 2 | Yauri Barrios, Antony | Done |
+| US-35 | Pagar Plan al Registrar la Empresa | US35-T2 | Registro con pago | Formulario de registro sin campos de tarjeta; abre el pago con tarjeta de Stripe al enviar. | 2 | Okuhama Diaz, Matthew | Done |
+| US-35 | Pagar Plan al Registrar la Empresa | US35-T3 | Simulador local | JSON Server acepta solo PaymentMethods de prueba (`pm_...`) en registro, suscripción, renovación y pago. | 1 | Diaz Caruzo, Edgard | Done |
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+| Repository | Branch / Pull Request | Commit ID | Commit Message | Estado |
+| :--- | :--- | :--- | :--- | :--- |
+| `compucare-platform` | `feature/stripe-test-payments` · [PR #16](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/pull/16) | `456a126` | `feat(quotations): replace Culqi with a Stripe test-mode payment gateway` | Fusionado en `develop` |
+| `compucare-platform` | `feature/stripe-test-payments` | `2ed7e9a` | `feat: configure Stripe test secret key settings` | Fusionado en `develop` |
+| `compucare-platform` | `feature/stripe-test-payments` | `fdeffdb` | `docs(api): document Stripe test-mode payments and test cards` | Fusionado en `develop` |
+| `compucare-webapp` | `feature/stripe-test-payments` · [PR #20](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/pull/20) | `24956df` | `feat(bc05): add Stripe test-mode card payment adapter` | Fusionado en `dev` |
+| `compucare-webapp` | `feature/stripe-test-payments` | `d9e06d1` | `feat: pay quotations, subscriptions and sign-up with Stripe test mode` | Fusionado en `dev` |
+| `compucare-webapp` | `feature/stripe-publishable-key` · [PR #21](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/pull/21) | `48d1eaf` | `feat(environments): add Stripe publishable test key for production` | Fusionado en `dev` |
+
+La primera versión de la pasarela, con Culqi, también quedó registrada en los repositorios (ramas `feature/culqi-*`) antes del cambio de proveedor.
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+Las pruebas se hicieron primero en un entorno local con Docker (API v2.0 y MySQL) y luego en la versión publicada en Azure, con las cuentas del Anexo G y las tarjetas de prueba del Anexo H.
+
+| Prueba | Procedimiento | Resultado |
+| :--- | :--- | :--- |
+| Compilación | `dotnet build` y `npm run build` | 0 errores y 0 advertencias en la API; compilación Vite exitosa |
+| Pago aprobado | Pagar una cotización aprobada con la tarjeta 4242 4242 4242 4242 | `200 OK`: la cotización pasa a **PAID** con un comprobante `pi_...` |
+| Pago rechazado | Pagar con la tarjeta 4000 0000 0000 9995 (fondos insuficientes) | `402 Payment Required`: Stripe rechaza la tarjeta y la cotización sigue **APPROVED** |
+| Renovación pagada | Renovar la suscripción con la tarjeta 4242 4242 4242 4242 | `200 OK`: se inicia un nuevo periodo con la bolsa de horas completa |
+| Llave inválida o ausente | Pagar con una llave secreta que Stripe rechaza | `503 Service Unavailable`: "La pasarela de pagos de Stripe (modo test) no está configurada o no responde"; no se cobra nada |
+| Pago sin tarjeta | Pagar sin PaymentMethod | `400 Bad Request` |
+| Versión publicada | Pagar una cotización aprobada en la Web App de Azure con la tarjeta 4242 4242 4242 4242 | Pago aprobado (verificado por el equipo el 30/11/2026) |
+
+**Capturas por insertar:** campo de tarjeta de Stripe abierto desde CompuCare, cotización **Pagada** con su comprobante `pi_...` y el pago en el Dashboard de Stripe (modo test).
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+El cobro sigue este flujo: el número de tarjeta solo viaja a Stripe y CompuCare recibe un PaymentMethod de prueba (`pm_...`).
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor Admin as Admin MYPE
+    participant Web as Web App (Vue)
+    participant StripeJS as Stripe.js (pk_test_)
+    participant API as RESTful API (BC05)
+    participant Stripe as API de Stripe (sk_test_)
+    Admin->>Web: Pagar cotización aprobada
+    Web->>StripeJS: Mostrar campo de tarjeta
+    Admin->>StripeJS: Tarjeta de prueba
+    StripeJS-->>Web: PaymentMethod pm_...
+    Web->>API: POST /api/v1/quotes/{id}/pay { token: pm_..., email }
+    API->>Stripe: POST /v1/payment_intents (confirm=true, sk_test_...)
+    alt Pago aprobado
+        Stripe-->>API: payment_intent pi_... (succeeded)
+        API-->>Web: 200 OK, status PAID, receipt pi_...
+    else Tarjeta rechazada
+        Stripe-->>API: card_error (decline_code)
+        API-->>Web: 402 Payment Required
+    end
+```
+
+| Método | Endpoint | Cuerpo | Cobro en Stripe | Respuestas |
+| :---: | :--- | :--- | :--- | :--- |
+| POST | `/api/v1/quotes/{id}/pay` | `{ token, email }` | Total de la cotización | `200` `PAID` · `402` · `409` no aprobada · `503` |
+| POST | `/api/v1/subscriptions` | `{ planId, billing: { name, email }, payment: { token } }` | Precio del plan | `201` · `402` · `503` |
+| POST | `/api/v1/subscriptions/renew` | `{ token, email }` | Precio del plan actual | `200` · `402` · `503` |
+| POST | `/api/v1/auth/register` | `{ ..., planId, payment: { token } }` | Precio del plan, antes de crear la empresa | `201` · `402` · `503` |
+
+En todos los casos `token` es el id del PaymentMethod de prueba (`pm_...`). Configuración: la llave secreta de prueba se guarda con `dotnet user-secrets set "Stripe:SecretKey" "sk_test_..."` o en la variable `Stripe__SecretKey`; la llave publicable, en `VITE_STRIPE_PUBLISHABLE_KEY`. La llave secreta nunca se versiona en Git. Los cobros se hacen en soles (`Stripe:Currency = pen`).
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+| Deployment Item | Web Application | RESTful API |
+| :--- | :--- | :--- |
+| Repositorio | `compucare-webapp` (rama `dev`) | `compucare-platform` (rama `develop`) |
+| Hosting | Azure Static Web Apps (despliegue automático con GitHub Actions) | Azure App Service con imagen Docker del Azure Container Registry |
+| Configuración de pagos | `VITE_STRIPE_PUBLISHABLE_KEY` (`pk_test_`) en `.env.production` | `Stripe__SecretKey` (`sk_test_`) en la configuración de App Service |
+| URL pública | [Web App](https://white-hill-0d2509f1e.6.azurestaticapps.net) | [API (`GET /plans`)](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/api/v1/plans) · [Scalar](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/scalar/v1) |
+| Estado | Publicado y operativo (30/11/2026) | Publicado y operativo (30/11/2026) |
+
+La base de datos MySQL no requirió migraciones nuevas: el esquema es el mismo de la Entrega 3.
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+En el Sprint 4 (TB2) los cuatro integrantes registraron commits en `compucare-webapp`, `compucare-platform`, `compucare-website` y `compucare-report`, mediante ramas `feature/*` fusionadas con Pull Requests. Diaz Caruzo, Edgard aportó las piezas de la pasarela de pagos y las mejoras de la Landing Page; Miranda Romero, Sergio, el nuevo video About-the-Product, y Yauri Barrios, Antony, el cambio de proveedor a Stripe y la publicación en Azure. En el informe, cada integrante registró sus propias secciones en la rama `docs/final-report`, integrada con el PR #29. Cifras de *Insights → Contributors* al cierre del TB2:
+
+| Integrante | Landing Page | Web Application | RESTful API | Informe | Total TB2 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Okuhama Diaz, Matthew | 0 | 12 | 14 | 7 | 33 |
+| Yauri Barrios, Antony | 1 | 29 | 18 | 8 | 56 |
+| Miranda Romero, Sergio | 2 | 12 | 10 | 7 | 31 |
+| Diaz Caruzo, Edgard | 8 | 9 | 11 | 6 | 34 |
+
+**Capturas por insertar:** *Insights → Contributors* de `compucare-webapp`, `compucare-platform`, `compucare-website` y `compucare-report`.
+
+---
+
+
 ### 5.3. Validation Interviews
 En esta sección se documenta el proceso de validación final con usuarios reales de nuestros dos segmentos objetivos: Responsables de la empresa y Empleados.
 
