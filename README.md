@@ -2694,17 +2694,25 @@ El video **About-the-Product** es una presentación comercial dirigida a nuestro
 * **Duración y captura representativa:** pendientes de incorporar.
 ---
 
-# Avance de Conclusiones
+# Conclusiones
 
-El Sprint 2 permitió integrar las funcionalidades fundamentales de CompuCare para la gestión de soporte técnico empresarial. Las pruebas locales demostraron la viabilidad de registrar solicitudes, asignar técnicos y documentar intervenciones desde vistas adecuadas a cada rol de usuario.
+## Conclusiones y recomendaciones
 
-La arquitectura por Bounded Contexts y el uso de GitHub facilitaron el desarrollo paralelo, aunque también hicieron evidente la necesidad de coordinar las dependencias compartidas y los contratos de API para evitar problemas al integrar módulos.
+**Conclusiones**
 
-El proceso de validación funcional permitió detectar aspectos aún pendientes, en particular la relación entre cotizaciones sin aprobar y el cierre de tickets. Estas reglas deberán revisarse entre BC04 y BC05 para asegurar la consistencia de la información y de las operaciones.
+1. CompuCare cubre de extremo a extremo el ciclo de soporte técnico por suscripción: el registro de la empresa y la contratación del plan, el reporte de fallas, la asignación de técnicos, el diagnóstico, las cotizaciones adicionales, el descuento de horas y el historial de cada equipo. Las 35 user stories del backlog están alineadas con lo que la Web App implementa; solo cinco (US-06, US-07, US-09, US-22 y US-29) siguen pendientes.
+2. Organizar el frontend y la RESTful API por *Bounded Contexts* permitió repartir el trabajo por contexto y proteger las reglas del negocio en el servidor. Un ejemplo es la regla entre BC04 y BC05 detectada en el Sprint 2: hoy la API impide cerrar un ticket con una cotización pendiente o rechazada (`409 Conflict`).
+3. Con la publicación en Azure (Static Web Apps y App Service) y GitHub Pages, los tres productos son accesibles desde internet y pueden validarse con las cuentas de prueba de cada segmento (Anexo G).
+4. La pasarela Stripe en modo test reemplaza el pago simulado por un cobro real de prueba. La tarjeta solo viaja a Stripe y CompuCare guarda el identificador del pago como comprobante, lo que reduce el riesgo de manejar datos de tarjetas. Separar la pasarela en un puerto (`IPaymentGateway`) permitió cambiar de Culqi a Stripe sin modificar el dominio.
+5. La internacionalización ES/EN cubre todas las vistas y los mensajes de error de la API, que llegan en el idioma elegido por el usuario.
 
-La configuración inicial de internacionalización representa un avance en accesibilidad lingüística, al ofrecer la selección ES/EN. Para finalizarla será necesario conectar los textos de cada vista y verificar el comportamiento completo en ambas versiones.
+**Recomendaciones**
 
-Finalmente, aunque el frontend compila exitosamente, la entrega técnica requiere comprobar una URL pública funcional y la disponibilidad del backend para ejecutar las operaciones desde internet.
+1. Renovar periódicamente las llaves de prueba de Stripe y mantener la llave secreta solo en la configuración de Azure, nunca en el repositorio.
+2. Guardar un registro de pagos por suscripción (tabla de pagos con el identificador del cargo) para que los cobros de planes también tengan comprobante consultable.
+3. Implementar las historias pendientes con mayor valor: la desactivación de empleados (US-09), la cancelación de la suscripción (US-06) y el cierre de mantenimientos por el técnico (US-22).
+4. Repartir el desarrollo para que todos los integrantes registren commits en la Web App y la RESTful API, y mantener la revisión por Pull Requests antes de fusionar.
+5. Configurar un servicio SMTP en producción para que la recuperación de contraseña y el alta de empleados funcionen fuera del entorno local.
 
 # Avance de Bibliografía
 
