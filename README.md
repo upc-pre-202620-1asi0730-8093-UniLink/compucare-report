@@ -1814,32 +1814,42 @@ Las principales entidades identificadas están relacionadas con usuarios, empres
 
 ### 4.7.1. Class Diagrams
 
-Además de los diagramas entregados durante las etapas anteriores, se propone el siguiente refinamiento de clases y agregados para aplicar DDD. Los diagramas separan **raíces de agregado, entidades internas, operaciones e identificadores de otros contextos**. Las operaciones representan el **modelo de dominio previsto** y deberán contrastarse con las clases C# cuando se implemente la API final.
+Los diagramas de clases reflejan el modelo de dominio **implementado** en la RESTful API (`compucare-platform`, ASP.NET Core). Cada contexto muestra sus **raíces de agregado**, sus **entidades internas** (composición, rombo relleno), sus **enumeraciones** y las referencias a otros contextos, que se guardan solo como identificadores (`int`) y nunca como asociaciones directas. Los identificadores de cada agregado son *value objects* tipados (`ServiceRequestId`, `QuotationId`, etc.). Se presentan en orden estratégico DDD: Core → Supporting → Generic.
 
-#### Modelo DDD propuesto — BC04 Service Requests (Core)
+#### BC04 Service Requests (Core)
 
 ```mermaid
 classDiagram
 direction LR
 class ServiceRequest {
-  +Guid Id
-  +Guid CompanyId
-  +Guid EquipmentId
-  +Guid RequesterId
-  -RequestStatus status
-  -Guid assignedTechnicianId
-  +AssignTechnician(Guid technicianId)
-  +StartDiagnosis()
-  +RecordIntervention(decimal hours, string report)
-  +Cancel()
-}
-class WorkLog {
-  +Guid Id
-  +Guid TechnicianId
-  +decimal Hours
+  <<Aggregate Root>>
+  +ServiceRequestId Id
+  +int CompanyId
+  +int EquipmentId
+  +int RequesterId
+  +int? TechnicianId
+  +string Category
+  +string Description
+  +string Diagnosis
   +string WorkDone
+  +decimal WorkHours
+  +bool Paused
+  +EServiceRequestStatus Status
+  +bool IsOpen
+  +bool AcceptsQuotations
+  +AssignTo(int technicianId)
+  +StartDiagnosis(int technicianId)
+  +Resolve(int technicianId, decimal hours, bool hasUnresolvedQuotations, string diagnosis, string workDone)
+  +Cancel(int requesterId)
+  +SetPaused(bool paused)
 }
-class RequestStatus {
+class TimelineEntry {
+  <<Entity>>
+  +int Id
+  +EServiceRequestStatus Status
+  +DateTime At
+}
+class EServiceRequestStatus {
   <<enumeration>>
   PendingAssignment
   Assigned
@@ -1847,11 +1857,11 @@ class RequestStatus {
   Resolved
   Cancelled
 }
-ServiceRequest "1" *-- "0..*" WorkLog : records
-ServiceRequest --> RequestStatus : state
+ServiceRequest "1" *-- "1..*" TimelineEntry : registra
+ServiceRequest ..> EServiceRequestStatus : estado
 ```
 
-El agregado `ServiceRequest` protege las transiciones de estado. `EquipmentId` y `RequesterId` son identificadores externos a BC04, no asociaciones directas con agregados de BC01 o BC02.
+`ServiceRequest` protege las transiciones de estado: solo el técnico asignado puede iniciar el diagnóstico o resolver la solicitud, y no puede resolverla mientras exista una cotización pendiente o rechazada.
 
 #### Modelo DDD propuesto — BC03 Subscriptions and Coverage (Core)
 
@@ -2024,125 +2034,159 @@ El diagrama permite visualizar las relaciones y responsabilidades principales an
 
 ## 4.8. Database Design
 
-El diseño de la base de datos de CompuCare permite almacenar de forma estructurada la información necesaria para el funcionamiento de la plataforma.
+El diseño de la base de datos de CompuCare corresponde al esquema **MySQL** que genera la migración `InitialCreate` de Entity Framework Core en la RESTful API. Cada *Bounded Context* es dueño de sus tablas; las entidades internas de un agregado se guardan en tablas propias con clave foránea hacia su raíz.
 
-Se utiliza un modelo relacional en el que las entidades principales se representan mediante tablas vinculadas por claves primarias y claves foráneas.
+**Notación.** Los diagramas usan la notación de *pata de gallo* (crow's foot) de Mermaid:
 
-El diseño busca evitar duplicidad de información, mantener la integridad de los datos y facilitar las consultas relacionadas con empresas, equipos, solicitudes y servicios.
-### Diagrama integrado del modelo relacional propuesto
+| Símbolo | Cardinalidad |
+| :---: | :--- |
+| `\|\|` | exactamente uno |
+| `o\|` | cero o uno |
+| `\|{` | uno o muchos |
+| `o{` | cero o muchos |
 
-El siguiente ERD permite comprobar las cardinalidades y la relación entre los cinco contextos. Es un **modelo lógico de referencia**; las tablas físicas, tipos y restricciones definitivos deberán contrastarse con las migraciones de Entity Framework Core cuando se implemente el backend C#.
+Las líneas continuas son **relaciones identificadoras** con clave foránea física (entidad interna del agregado). Las líneas punteadas son **referencias entre agregados o contextos**: se guardan como columna `*_id` indexada, sin restricción de clave foránea, para no acoplar los *Bounded Contexts*. `PK` es clave primaria, `FK` clave foránea y `UK` clave única.
+
+### Diagrama integrado del modelo relacional
+
+Para facilitar la lectura, el diagrama integrado muestra solo las claves de cada tabla; los diagramas por contexto de la sección 4.8.1 detallan todas las columnas.
 
 ```mermaid
 erDiagram
-    COMPANY ||--o{ USER : employs
-    COMPANY ||--o{ EQUIPMENT : owns
-    COMPANY ||--o{ SUBSCRIPTION : contracts
-    PLAN ||--o{ SUBSCRIPTION : defines
-    USER o|--o{ EQUIPMENT : assigned_to
-    USER ||--o{ TICKET : reports
-    EQUIPMENT ||--o{ TICKET : affected_by
-    TICKET ||--o{ ASSIGNMENT : assigned
-    USER ||--o{ ASSIGNMENT : technician
-    SUBSCRIPTION ||--o{ MAINTENANCE : covers
-    EQUIPMENT ||--o{ MAINTENANCE : serviced
-    TICKET ||--o{ QUOTATION : has
-    QUOTATION ||--|{ QUOTATION_LINE : contains
-    QUOTATION ||--o| PAYMENT : simulated_payment
+    companies ||..o{ users : "emplea"
+    companies ||..o{ locations : "tiene"
+    companies ||..o{ equipment : "posee"
+    locations |o..o{ equipment : "ubica"
+    users |o..o{ equipment : "es responsable de"
+    equipment ||--o{ equipment_assignments : "registra"
+    users ||..o{ password_reset_tokens : "solicita"
+    users ||..o{ notifications : "recibe"
+    plans ||..o{ subscriptions : "define"
+    companies ||..o| subscriptions : "contrata"
+    subscriptions ||--o{ coverage_consumptions : "descuenta"
+    subscriptions ||..o{ maintenance_visits : "cubre"
+    companies ||..o{ service_requests : "recibe"
+    equipment ||..o{ service_requests : "afectado en"
+    users ||..o{ service_requests : "reporta"
+    users |o..o{ service_requests : "atiende (técnico)"
+    service_requests ||--|{ timeline_entries : "registra"
+    service_requests ||..o{ coverage_consumptions : "consume"
+    service_requests ||..o{ quotations : "genera"
+    users ||..o{ quotations : "emite (técnico)"
+    quotations ||--|{ quotation_lines : "contiene"
 
-    COMPANY {
+    companies {
         int id PK
-        string name
-        string ruc UK
+        string tax_id UK "RUC, 11 dígitos"
     }
-    USER {
+    users {
         int id PK
-        int companyId FK
-        string role
+        int company_id FK "nulo para personal UniLink"
         string email UK
     }
-    EQUIPMENT {
+    password_reset_tokens {
         int id PK
-        int companyId FK
-        int assignedTo FK
-        string serialNumber
+        int user_id FK
+        string token_hash UK
     }
-    PLAN {
+    notifications {
         int id PK
-        string name
-        decimal monthlyPrice
+        int user_id FK
     }
-    SUBSCRIPTION {
+    locations {
         int id PK
-        int companyId FK
-        int planId FK
-        decimal hoursUsed
+        int company_id FK
     }
-    TICKET {
+    equipment {
         int id PK
-        int equipmentId FK
-        int employeeId FK
-        string status
+        int company_id FK
+        string code UK
+        string serial_number "UK con company_id"
+        int location_id FK
+        int assigned_employee_id FK
     }
-    ASSIGNMENT {
+    equipment_assignments {
         int id PK
-        int ticketId FK
-        int technicianId FK
+        int equipment_id FK
     }
-    MAINTENANCE {
+    plans {
         int id PK
-        int companyId FK
-        string status
+        string code UK
     }
-    QUOTATION {
+    subscriptions {
         int id PK
-        int ticketId FK
-        string status
-        decimal total
+        int company_id UK
+        int plan_id FK
     }
-    QUOTATION_LINE {
+    coverage_consumptions {
         int id PK
-        int quotationId FK
-        decimal cost
+        int subscription_id FK
+        int service_request_id "UK con periodo"
     }
-    PAYMENT {
+    maintenance_visits {
         int id PK
-        int quotationId FK
-        decimal amount
-        bool isSimulated
+        int company_id FK
+        int subscription_id FK
+    }
+    service_requests {
+        int id PK
+        int company_id FK
+        int equipment_id FK
+        int requester_id FK
+        int technician_id FK
+    }
+    timeline_entries {
+        int id PK
+        int service_request_id FK
+    }
+    quotations {
+        int id PK
+        int service_request_id FK
+        int company_id FK
+        int technician_id FK
+    }
+    quotation_lines {
+        int id PK
+        int quotation_id FK
     }
 ```
 
-Las relaciones entre *Bounded Contexts* se muestran para comprender la información compartida; el backend definitivo debe definir cómo evitar acoplamiento indebido entre agregados y cómo mantener la integridad referencial.
+Las relaciones punteadas que cruzan contextos se resuelven en la capa de aplicación mediante las fachadas ACL (`IIamContextFacade`, `ICompaniesContextFacade`, `ISubscriptionsContextFacade`, `IServiceRequestsContextFacade`, `IQuotationsContextFacade`).
 
 ### 4.8.1. Database Diagrams
 
-El Database Diagram representa las principales tablas y relaciones de la plataforma CompuCare.
+Los diagramas por *Bounded Context* muestran las tablas que pertenecen a cada contexto y las referencias hacia otros contextos. Se presentan en orden estratégico DDD: Core → Supporting → Generic.
 
-Las tablas principales consideradas son:
+#### Service Requests Database (BC04)
 
-- **Users**
-- **Companies**
-- **Equipments**
-- **SupportRequests**
-- **Technicians**
-- **Subscriptions**
-- **Plans**
-- **Quotes**
-- **ServiceHistories**
+Una solicitud pertenece a un equipo y a la empresa que la reporta; su línea de tiempo registra cada cambio de estado.
 
-Entre las relaciones principales se consideran:
+```mermaid
+erDiagram
+    service_requests ||--|{ timeline_entries : "registra"
 
-- Una empresa puede tener múltiples usuarios.
-- Una empresa puede registrar múltiples equipos.
-- Cada equipo pertenece a una empresa.
-- Un equipo puede tener múltiples solicitudes de soporte.
-- Cada solicitud pertenece a un equipo.
-- Una solicitud puede tener un técnico asignado.
-- Una empresa puede tener una suscripción.
-- Una suscripción se encuentra asociada a un plan.
-- Una solicitud puede generar una o más cotizaciones.
-- Las atenciones realizadas forman parte del historial de servicio de cada equipo.
+    service_requests {
+        int id PK
+        int company_id FK
+        int equipment_id FK
+        int requester_id FK
+        int technician_id FK
+        string category
+        string description
+        string status
+        bool paused
+        string diagnosis
+        string work_done
+        decimal work_hours
+        datetime created_at
+    }
+    timeline_entries {
+        int id PK
+        int service_request_id FK
+        string status
+        datetime at
+    }
+```
 
 El uso de claves foráneas permite mantener la relación entre las tablas y asegurar la consistencia de la información almacenada.
 
