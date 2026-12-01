@@ -2340,7 +2340,7 @@ El repositorio del Landing Page se publicó en **GitHub Pages** a partir de la r
 
 ### 5.2.2. Sprint 2
 
-El Sprint 2 de **CompuCare**, proyecto de la startup **UniLink**, se enfocó en el desarrollo e integración de las funcionalidades principales de la aplicación web. El frontend se implementó con **Vue 3, Vite, JavaScript, Pinia, PrimeVue y Axios**, organizado por *Bounded Contexts*. Durante el periodo se incorporaron mecanismos de autenticación y autorización, vistas para distintos roles, gestión de solicitudes de soporte, asignación de técnicos, registro de intervenciones y conexión con cotizaciones.
+El Sprint 2 corresponde a la **Entrega 2 (TB1)** (Web App v1.0, Landing Page v2.0 e informe v2.0). El Sprint 2 de **CompuCare**, proyecto de la startup **UniLink**, se enfocó en el desarrollo e integración de las funcionalidades principales de la aplicación web. El frontend se implementó con **Vue 3, Vite, JavaScript, Pinia, PrimeVue y Axios**, organizado por *Bounded Contexts*. Durante el periodo se incorporaron mecanismos de autenticación y autorización, vistas para distintos roles, gestión de solicitudes de soporte, asignación de técnicos, registro de intervenciones y conexión con cotizaciones.
 
 El equipo utilizó GitHub para trabajar mediante ramas de funcionalidades, commits y *Pull Requests*, con integración de avances a `dev` y posteriormente a `main`. Las pruebas ejecutadas con una API de demostración permitieron verificar los principales flujos de solicitudes, así como detectar asuntos pendientes de integración y despliegue.
 
@@ -2354,7 +2354,7 @@ El equipo utilizó GitHub para trabajar mediante ramas de funcionalidades, commi
 | **Time** | 09:30 AM (según planificación previa) |
 | **Location** | UPC Monterrico (según planificación previa) |
 | **Prepared By** | Miranda Romero, Sergio Luis |
-| **Attendees** | Ramos Aguirre, Aldair; Condezo Pacheco, Fernando; Okuhama Diaz, Matthew; Miranda Romero, Sergio; Yauri Barrios, Antony |
+| **Attendees** | Okuhama Diaz, Matthew; Miranda Romero, Sergio; Yauri Barrios, Antony |
 | **Sprint 1 Review Summary** | Revisión de la Landing Page, configuración inicial de los repositorios y bases de la arquitectura de la plataforma. |
 | **Sprint 1 Retrospective Summary** | Necesidad de fortalecer las revisiones de código y la coordinación antes de integrar cambios compartidos. |
 | **Sprint 2 Goal** | **Nuestro enfoque** es entregar los módulos principales de tickets, control de acceso y panel empresarial. **Creemos que aporta** autonomía a los empleados para reportar fallas y visibilidad a los administradores sobre las atenciones. **Lo confirmaremos cuando** los usuarios puedan iniciar sesión, crear tickets, asignar técnicos y registrar intervenciones técnicas. |
@@ -2367,10 +2367,8 @@ La asignación de responsabilidades por aspectos de desarrollo, según la matriz
 
 | Team Member (Last Name, First Name) | GitHub Username | Vue Frontend | API / Backend | Database Design |
 | :--- | :--- | :---: | :---: | :---: |
-| Miranda Romero, Sergio Luis | @SergioM1r | C | L | C |
-| Condezo Pacheco, Fernando André | @LEFEROX | C | C | L |
+| Miranda Romero, Sergio Luis | @SergioM1r | C | L | L |
 | Okuhama Diaz, Matthew Shinko | @okudiaz124 | L | C | C |
-| Ramos Aguirre, Aldair Joaquin | @AldairRamos13 | C | C | C |
 | Yauri Barrios, Antony David | @AntonyYauri | C | C | C |
 
 **Leyenda:** L = Leader; C = Collaborator.
@@ -2379,22 +2377,69 @@ Como aporte de desarrollo verificable, Matthew Okuhama integró **BC01 — Ident
 
 #### 5.2.2.3. Sprint Backlog 2
 
-Se presenta el backlog inicial documentado y las tareas técnicas adicionales necesarias para registrar los avances implementados. Las estimaciones iniciales se mantienen como constan en el informe; las tareas adicionales no tienen una estimación validada en horas.
+Cada historia del Sprint 2 se descompone en tareas. Todas las tareas quedaron integradas en la rama `main` del repositorio `compucare-web-app` y su estado es **Done**. Las estimaciones originales del informe se mantienen; las de las tareas nuevas son referenciales y deben validarse con el equipo.
 
-| User Story ID / Área | Task ID | Task Title | Task Description | Estimation (Hours) | Evidencia / Estado |
-| :--- | :--- | :--- | :--- | :---: | :--- |
-| US02 | T02.1 | Formulario Vue de solicitud | Formulario de creación de tickets para empleados con componentes de interfaz. | 5 | Implementado y probado |
-| US05 | T05.1 | Endpoint de creación de ticket | Integración de solicitud de creación con la API. La referencia inicial a `TicketController` de C# debe verificarse contra el backend final. | 4 | Probado con API de demostración |
-| US03 | T03.1 | Dashboard de horas | Vista de administración y visualización de información de suscripciones. | 5 | Vista incorporada; validar flujo completo |
-| BC01 | T-IAM-01 | Autenticación y acceso | Registro, inicio de sesión, recuperación de acceso y gestión de empleados. | Por confirmar | Integrado |
-| BC01 | T-IAM-02 | Control de rutas por roles | Restricción de rutas y navegación según rol de usuario. | Por confirmar | Integrado |
-| BC04 | T-SR-01 | Solicitudes de soporte | Creación, consulta y seguimiento de tickets. | Por confirmar | Implementado y probado |
-| BC04 | T-SR-02 | Asignación de técnicos | Gestión de tickets y asignación por administrador de UniLink. | Por confirmar | Implementado y probado |
-| BC04 | T-SR-03 | Intervenciones | Inicio de diagnóstico, informe técnico y registro de horas. | Por confirmar | Implementado y probado |
-| Integración BC04/BC05 | T-SR-04 | Cotizaciones | Creación de cotizaciones desde la vista técnica y visualización del estado. | Por confirmar | Envío probado; validación de aprobación pendiente |
-| Internacionalización | T-I18N-01 | Selector ES/EN | Configuración de Vue I18n y cambio de idioma persistente. | Por confirmar | Selector y traducciones iniciales integrados; traducción total pendiente |
+| Sprint # | Sprint 2 | | | | | |
+| :--- | :--- | :--- | :--- | :--- | :---: | :--- |
+| **User Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Status** |
+| US-01 | Registro de Admin MYPE | US01-T1 | Formulario de registro | Vista `sign-up` con razón social, RUC de 11 dígitos y datos del administrador. | 4 | Done |
+| US-01 | Registro de Admin MYPE | US01-T2 | Plan preseleccionado | Leer el plan elegido en la Landing Page (`/sign-up?plan=`) y mostrar su detalle. | 2 | Done |
+| US-02 | Inicio de Sesión | US02-T1 | Vista de inicio de sesión | Formulario `sign-in` con validación y mensajes de error. | 3 | Done |
+| US-02 | Inicio de Sesión | US02-T2 | Sesión en Pinia | Guardar token y usuario en el store IAM con persistencia en `localStorage`. | 2 | Done |
+| US-02 | Inicio de Sesión | US02-T3 | Redirección por rol | Enviar a cada rol a su pantalla de inicio. | 1 | Done |
+| US-03 | Recuperación de Password | US03-T1 | Solicitud de código | Enviar el correo y recibir el código de recuperación. | 2 | Done |
+| US-03 | Recuperación de Password | US03-T2 | Restablecer contraseña | Registrar la nueva contraseña con el código recibido. | 2 | Done |
+| US-34 | Gestionar Mi Perfil | US34-T1 | Editar perfil | Actualizar nombre y teléfono del usuario. | 2 | Done |
+| US-34 | Gestionar Mi Perfil | US34-T2 | Cambiar contraseña | Validar la contraseña actual y registrar la nueva. | 2 | Done |
+| US-08 | Registrar Empleados | US08-T1 | Listado de empleados | Tabla de empleados con búsqueda. | 2 | Done |
+| US-08 | Registrar Empleados | US08-T2 | Alta de empleado | Registrar empleado con contraseña temporal y error por correo duplicado. | 3 | Done |
+| TSK-21 | Configurar Vue Router Guards | TSK21-T1 | Rutas protegidas | Exigir sesión en rutas privadas y redirigir a `/login`. | 2 | Done |
+| TSK-21 | Configurar Vue Router Guards | TSK21-T2 | Rutas por rol | Restringir cada ruta a los roles autorizados. | 2 | Done |
+| TSK-22 | Implementar Interceptores Axios | TSK22-T1 | Cabeceras de la API | Adjuntar `Authorization: Bearer` y `Accept-Language` a cada petición. | 1 | Done |
+| TSK-22 | Implementar Interceptores Axios | TSK22-T2 | Sesión vencida | Cerrar la sesión local ante una respuesta `401`. | 1 | Done |
+| TSK-23 | Setup i18n (Internacionalización) | TSK23-T1 | Selector ES/EN | Configurar Vue I18n y conservar el idioma elegido. | 3 | Done |
+| TSK-23 | Setup i18n (Internacionalización) | TSK23-T2 | Traducción de vistas | Traducir textos de las vistas y etiquetas del dominio. | 4 | Done |
+| US-13 | Crear Ticket de Soporte | US13-T1 | Formulario Vue de solicitud | Formulario de creación de tickets para empleados con componentes de interfaz. | 5 | Done |
+| US-13 | Crear Ticket de Soporte | US13-T2 | Integración de creación | Registrar la solicitud en la API (`POST /api/v1/tickets`). | 4 | Done |
+| US-14 | Ver Estado del Ticket | US14-T1 | Estado en la lista | Mostrar el estado de cada ticket con etiquetas de color. | 2 | Done |
+| US-14 | Ver Estado del Ticket | US14-T2 | Línea de tiempo | Mostrar el historial de eventos del ticket. | 3 | Done |
+| US-15 | Cancelar Ticket Propio | US15-T1 | Acción cancelar | Cancelar un ticket pendiente con confirmación (`PUT /tickets/:id/cancel`). | 2 | Done |
+| US-15 | Cancelar Ticket Propio | US15-T2 | Bloqueo de cancelación | Ocultar la acción cuando el ticket ya tiene técnico asignado. | 1 | Done |
+| US-16 | Buscar en Historial de Tickets | US16-T1 | Buscador de tickets | Filtrar por número, equipo, categoría, estado o descripción. | 2 | Done |
+| US-16 | Buscar en Historial de Tickets | US16-T2 | Estado vacío | Mostrar mensaje cuando no hay coincidencias. | 1 | Done |
+| US-32 | Asignar Técnico a Ticket | US32-T1 | Gestión de tickets | Vista del Administrador UniLink con búsqueda y filtro por estado. | 3 | Done |
+| US-32 | Asignar Técnico a Ticket | US32-T2 | Asignación | Elegir un técnico activo y asignarlo (`PUT /tickets/:id/assign`). | 2 | Done |
+| US-17 | Ver Tickets Asignados | US17-T1 | Mis asignaciones | Lista de tickets del técnico con indicadores por estado. | 3 | Done |
+| US-17 | Ver Tickets Asignados | US17-T2 | Actualización automática | Refrescar la lista mientras la vista está abierta. | 1 | Done |
+| US-18 | Iniciar Diagnóstico | US18-T1 | Acción iniciar | Pasar el ticket a "En Diagnóstico" (`PUT /tickets/:id/start`). | 1 | Done |
+| US-18 | Iniciar Diagnóstico | US18-T2 | Validación de estado | Permitir la acción solo en tickets asignados. | 1 | Done |
+| US-19 | Registrar Falla Encontrada | US19-T1 | Informe técnico | Formulario con diagnóstico y trabajo realizado. | 3 | Done |
+| US-19 | Registrar Falla Encontrada | US19-T2 | Campos obligatorios | Impedir el cierre sin diagnóstico ni trabajo realizado. | 1 | Done |
+| US-20 | Cerrar Ticket y Registrar Horas | US20-T1 | Registro de horas | Enviar horas y cerrar la atención (`PUT /tickets/:id/diagnosis`). | 2 | Done |
+| US-20 | Cerrar Ticket y Registrar Horas | US20-T2 | Bloqueo por cotización | Impedir el cierre si hay una cotización pendiente o rechazada. | 2 | Done |
+| US-23 | Generar Cotización de Repuesto | US23-T1 | Formulario de cotización | Ítems con descripción y costo mayor a 0 desde la vista técnica. | 3 | Done |
+| US-23 | Generar Cotización de Repuesto | US23-T2 | Envío de cotización | Registrar la cotización en la API y mostrar su estado `PENDING`. | 2 | Done |
+| US-24 | Ver Cotización Pendiente | US24-T1 | Alerta en el panel | Mostrar las cotizaciones pendientes en el Dashboard. | 2 | Done |
+| US-24 | Ver Cotización Pendiente | US24-T2 | Detalle de cotización | Ver ítems y total de la cotización. | 2 | Done |
+| US-25 | Aprobar Cotización | US25-T1 | Acción aprobar | Aprobar con confirmación y notificar al técnico. | 2 | Done |
+| US-26 | Rechazar Cotización | US26-T1 | Acción rechazar | Rechazar con confirmación y pausar el ticket. | 2 | Done |
+| US-27 | Pagar Cotización | US27-T1 | Pago de cotización | Primera versión con pago simulado; reemplazada por Stripe en modo test (TSK-19). | 3 | Done |
+| US-10 | Registrar Equipo (PC/Laptop) | US10-T1 | Inventario | Tabla de equipos con indicadores por estado. | 3 | Done |
+| US-10 | Registrar Equipo (PC/Laptop) | US10-T2 | Alta de equipo | Registrar nombre, número de serie, tipo y sede. | 2 | Done |
+| US-11 | Gestionar Sedes y Ubicación de Equipos | US11-T1 | Registro de sedes | Crear sedes con escritorio o área. | 2 | Done |
+| US-11 | Gestionar Sedes y Ubicación de Equipos | US11-T2 | Activar/desactivar sede | Cambiar el estado de una sede. | 1 | Done |
+| US-12 | Ver Historial Clínico de PC | US12-T1 | Historial del equipo | Mostrar las atenciones y mantenimientos del equipo. | 3 | Done |
+| US-33 | Asignar Equipo a Empleado | US33-T1 | Asignación de equipo | Elegir el empleado responsable de un equipo. | 2 | Done |
+| US-33 | Asignar Equipo a Empleado | US33-T2 | Vista del empleado | Mostrar al empleado solo sus equipos. | 1 | Done |
+| US-36 | Filtrar Inventario de Equipos | US36-T1 | Filtros de inventario | Buscar por texto y filtrar por tipo, estado y sede. | 2 | Done |
+| US-28 | Dashboard: Saldo de Horas | US28-T1 | Dashboard de horas | Vista de administración y visualización de información de suscripciones. | 5 | Done |
+| US-28 | Dashboard: Saldo de Horas | US28-T2 | Alerta de consumo | Resaltar la barra de consumo al superar el 80% y el 90%. | 1 | Done |
+| US-05 | Contratar Plan Mensual | US05-T1 | Planes y facturación | Elegir plan e ingresar datos de facturación (primera versión con pago simulado). | 3 | Done |
+| US-31 | Renovar Suscripción | US31-T1 | Acción renovar | Renovar el periodo con confirmación (primera versión sin cobro). | 2 | Done |
+| US-21 | Agendar Mantenimiento Preventivo | US21-T1 | Agenda de mantenimientos | Listar visitas y agendar fecha, hora y equipos. | 3 | Done |
+| US-21 | Agendar Mantenimiento Preventivo | US21-T2 | Control de cupos | Deshabilitar el agendamiento sin visitas preventivas disponibles. | 1 | Done |
 
-*Nota:* Las claves T-IAM, T-SR y T-I18N son identificadores de documentación; deben alinearse con el tablero oficial si este maneja otra nomenclatura.
+*Nota:* Los pagos con tarjeta de US-05, US-27, US-31 y US-35 se implementaron después con la pasarela Stripe en modo test (TSK-19).
 
 #### 5.2.2.4. Development Evidence for Sprint Review
 
@@ -2465,7 +2510,7 @@ Estos endpoints fueron revisados en `src/service-requests/infrastructure/ticket-
 
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review
 
-El frontend de CompuCare se construye con **Vue 3 y Vite**, utilizando el comando `npm run build` y generando los archivos de producción en la carpeta `dist`. La publicación parte del código integrado en `main`.
+En el Sprint 2 la aplicación web se compiló con `npm run build` (carpeta `dist`) y cada Pull Request generó una vista previa en Netlify (regla de reescritura `_redirects` del 10/10/2026). Esa vista previa consumía la API de demostración en JSON Server, por lo que no se considera un despliegue de producción. La publicación definitiva en Azure se realizó en el Sprint 3 (ver 5.2.3.7).
 
 | Deployment Item | Value |
 | :--- | :--- |
@@ -2473,13 +2518,8 @@ El frontend de CompuCare se construye con **Vue 3 y Vite**, utilizando el comand
 | Build tool | Vite |
 | Build command | `npm run build` |
 | Publish directory | `dist` |
-| Source branch | `main` |
-| Frontend hosting | Azure Static Web Apps |
-| URL pública | [https://white-hill-0d2509f1e.6.azurestaticapps.net](https://white-hill-0d2509f1e.6.azurestaticapps.net) |
-| API consumida | `https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/api/v1` |
-| Estado del deploy | **Publicado y operativo** (verificado el 15/11/2026) |
-
-Las vistas previas de Netlify que aparecían en los Pull Requests quedaron sin uso, ya que el frontend se publicó finalmente en Azure Static Web Apps. La aplicación pública consume la API ASP.NET Core desplegada en Azure App Service; ambas direcciones responden correctamente y la API expone su documentación en [Scalar](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/scalar/v1).
+| Vista previa | Netlify (Pull Requests de `compucare-web-app`) |
+| API consumida | JSON Server de demostración (`server/server.js`) |
 
 #### 5.2.2.8. Team Collaboration Insights during Sprint
 
