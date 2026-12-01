@@ -55,17 +55,17 @@ El trabajo colaborativo se documenta a partir del historial de los cuatro reposi
 | Integrante | Landing Page | Web Application | RESTful API | Informe | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | 7 | 12 | 14 | 55 | **88** |
-| Yauri Barrios, Antony | 2 | 29 | 18 | 32 | **81** |
+| Yauri Barrios, Antony | 2 | 29 | 18 | 35 | **84** |
 | Miranda Romero, Sergio | 2 | 12 | 10 | 13 | **37** |
 | Diaz Caruzo, Edgard | 8 | 9 | 11 | 6 | **34** |
-| **Total** | **19** | **62** | **53** | **106** | **240** |
+| **Total** | **19** | **62** | **53** | **109** | **243** |
 
 ### Líneas agregadas / eliminadas por integrante
 
 | Integrante | Landing Page | Web Application | RESTful API | Informe |
 | :--- | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | +610 / −13 | +4 694 / −3 | +3 037 / −0 | +1 906 / −543 |
-| Yauri Barrios, Antony | +19 / −16 | +6 030 / −279 | +4 147 / −184 | +1 422 / −396 |
+| Yauri Barrios, Antony | +19 / −16 | +6 030 / −279 | +4 147 / −184 | +1 445 / −419 |
 | Miranda Romero, Sergio | +11 / −1 | +3 165 / −0 | +5 599 / −0 | +128 / −24 |
 | Diaz Caruzo, Edgard | +22 / −10 | +1 305 / −15 | +219 / −8 | +284 / −26 |
 
@@ -74,7 +74,7 @@ El trabajo colaborativo se documenta a partir del historial de los cuatro reposi
 | Integrante | AV1 (Sprint 1) | TB1 (Sprint 2) | AV2 (Sprint 3) | TB2 (Sprint 4) | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | 33 | 3 | 19 | 33 | **88** |
-| Yauri Barrios, Antony | 8 | 3 | 6 | 64 | **81** |
+| Yauri Barrios, Antony | 8 | 3 | 6 | 67 | **84** |
 | Miranda Romero, Sergio | 5 | 2 | 6 | 24 | **37** |
 | Diaz Caruzo, Edgard | — | — | — | 34 | **34** |
 
@@ -2494,9 +2494,9 @@ Los releases de cada repositorio se consultan en su página de GitHub Releases: 
 
 #### 5.1.3. Source Code Style Guide & Conventions
 Para mantener un código legible y mantenible, aplicamos convenciones estrictas:
-*   **C# & ASP.NET Core:** Se siguen las *C# Coding Conventions* y *Microsoft ASP.NET Core Coding Guidelines*. Uso de PascalCase para clases y métodos, camelCase para variables locales.
-*   **Vue.js & JavaScript/TypeScript:** Se sigue la *Vue Style Guide* y *Google JavaScript Style Guide*.
-*   **HTML & CSS:** Se aplican los estándares de W3C, nombres de clases descriptivos y semántica web enfocada en accesibilidad (*a11y*).
+* **C# & ASP.NET Core:** Se siguen las *C# Coding Conventions* y *Microsoft ASP.NET Core Coding Guidelines*. Uso de PascalCase para clases y métodos, camelCase para variables locales.
+* **Vue.js & JavaScript/TypeScript:** Se sigue la *Vue Style Guide* y *Google JavaScript Style Guide*.
+* **HTML & CSS:** Se aplican los estándares de W3C, nombres de clases descriptivos y semántica web enfocada en accesibilidad (*a11y*).
 
 #### 5.1.4. Software Deployment Configuration
 El despliegue de CompuCare se distribuye de la siguiente manera:
@@ -2559,16 +2559,16 @@ El Sprint 1 corresponde a la **Entrega 1 (AV1)** (Landing Page v1.0 e informe v1
 
 ##### 5.2.1.5. Execution Evidence for Sprint Review
 Durante este Sprint se alcanzó el objetivo de desplegar la versión inicial del Landing Page y establecer la base arquitectónica del API.
-*   **Enlace de video de demostración:** [Enlace a Microsoft Stream del Sprint 1]
-*   *(Adjuntar aquí: Captura de pantalla del Landing Page renderizado en un navegador)*
+* **Enlace de video de demostración:** [Enlace a Microsoft Stream del Sprint 1]
+* *(Adjuntar aquí: Captura de pantalla del Landing Page renderizado en un navegador)*
 
 ##### 5.2.1.6. Services Documentation Evidence for Sprint Review
 Se integró Swagger (OpenAPI) en el entorno de desarrollo de ASP.NET Core mediante JetBrains Rider. Esto nos permitió documentar los schemas de nuestra capa de dominio y exponer los primeros endpoints de validación (Health Checks).
-*   *(Adjuntar aquí: Captura de pantalla de la interfaz de Swagger UI en fondo oscuro)*
+* *(Adjuntar aquí: Captura de pantalla de la interfaz de Swagger UI en fondo oscuro)*
 
 ##### 5.2.1.7. Software Deployment Evidence for Sprint Review
 El repositorio del Landing Page se publicó en **GitHub Pages** a partir de la rama `main`: cada commit integrado en esa rama vuelve a desplegar automáticamente el sitio estático.
-*   URL pública: [https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/)
+* URL pública: [https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/)
 
 ##### 5.2.1.8. Team Collaboration Insights during Sprint
 *(Placeholder: Insertar captura de los "Insights / Contributors" de GitHub mostrando el gráfico de commits del equipo)*.
@@ -3113,7 +3113,7 @@ En el Sprint 4 (TB2) los cuatro integrantes registraron commits en `compucare-we
 | Integrante | Landing Page | Web Application | RESTful API | Informe | Total TB2 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | 0 | 12 | 14 | 7 | 33 |
-| Yauri Barrios, Antony | 1 | 29 | 18 | 16 | 64 |
+| Yauri Barrios, Antony | 1 | 29 | 18 | 19 | 67 |
 | Miranda Romero, Sergio | 2 | 12 | 10 | 0 | 24 |
 | Diaz Caruzo, Edgard | 8 | 9 | 11 | 6 | 34 |
 
