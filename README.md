@@ -55,17 +55,17 @@ El trabajo colaborativo se documenta a partir del historial de los cuatro reposi
 | Integrante | Landing Page | Web Application | RESTful API | Informe | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | 7 | 12 | 14 | 55 | **88** |
-| Yauri Barrios, Antony | 2 | 29 | 18 | 37 | **86** |
+| Yauri Barrios, Antony | 2 | 29 | 18 | 38 | **87** |
 | Miranda Romero, Sergio | 2 | 12 | 10 | 13 | **37** |
 | Diaz Caruzo, Edgard | 8 | 9 | 11 | 6 | **34** |
-| **Total** | **19** | **62** | **53** | **111** | **245** |
+| **Total** | **19** | **62** | **53** | **112** | **246** |
 
 ### Líneas agregadas / eliminadas por integrante
 
 | Integrante | Landing Page | Web Application | RESTful API | Informe |
 | :--- | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | +610 / −13 | +4 694 / −3 | +3 037 / −0 | +1 906 / −543 |
-| Yauri Barrios, Antony | +19 / −16 | +6 030 / −279 | +4 147 / −184 | +1 466 / −455 |
+| Yauri Barrios, Antony | +19 / −16 | +6 030 / −279 | +4 147 / −184 | +1 489 / −478 |
 | Miranda Romero, Sergio | +11 / −1 | +3 165 / −0 | +5 599 / −0 | +128 / −24 |
 | Diaz Caruzo, Edgard | +22 / −10 | +1 305 / −15 | +219 / −8 | +284 / −26 |
 
@@ -74,7 +74,7 @@ El trabajo colaborativo se documenta a partir del historial de los cuatro reposi
 | Integrante | AV1 (Sprint 1) | TB1 (Sprint 2) | AV2 (Sprint 3) | TB2 (Sprint 4) | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | 33 | 3 | 19 | 33 | **88** |
-| Yauri Barrios, Antony | 8 | 3 | 6 | 69 | **86** |
+| Yauri Barrios, Antony | 8 | 3 | 6 | 70 | **87** |
 | Miranda Romero, Sergio | 5 | 2 | 6 | 24 | **37** |
 | Diaz Caruzo, Edgard | — | — | — | 34 | **34** |
 
@@ -2467,7 +2467,7 @@ El equipo usa GitHub para el seguimiento de cambios, la revisión de aportes y l
 | Project Report | [UniLink/compucare-report](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report) | Documentación del proyecto; versión actual v4.0 |
 | RESTful API | [UniLink/compucare-platform](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform) | Repositorio de equipo activo; versión actual v2.1 |
 | Curso de desarrollo web | [UniLink/webdev-course-unilink](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/webdev-course-unilink) | Lecciones 1 a 6; versión v1.0 |
-| Historial de la Web Application (TB1 y AV2) | [UniLink/compucare-web-app](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app) | Repositorio anterior; conserva los commits citados en 5.2.2.4 y 5.2.3.4 |
+| Historial de la Web Application (TB1 y AV2) | [UniLink/compucare-web-app-old](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app-old) | Repositorio anterior; conserva los commits citados en 5.2.2.4 y 5.2.3.4 |
 | Historial de la RESTful API (AV2) | [UniLink/compucare-platform-old](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform-old) | Repositorio archivado; conserva los commits citados en 5.2.3.4 |
 
 **GitFlow y convenciones:** el frontend utiliza `main`, `dev` y ramas `feature/*`; la API utiliza `main`, `develop` y una rama `feature/*` por *Bounded Context*; el informe utiliza `main`, `dev` y ramas `docs/*`. La integración debe realizarse mediante Pull Requests y revisiones de compañeros cuando corresponda. La existencia de estas ramas no demuestra por sí sola que se esté aplicando efectivamente una política de aprobación obligatoria.
@@ -2612,7 +2612,7 @@ Como aporte de desarrollo verificable, Matthew Okuhama integró **BC01 — Ident
 
 #### 5.2.2.3. Sprint Backlog 2
 
-Cada historia del Sprint 2 se descompone en tareas. Todas las tareas quedaron integradas en la rama `main` del repositorio `compucare-web-app` y su estado es **Done**. Las estimaciones originales del informe se mantienen; las de las tareas nuevas son referenciales y deben validarse con el equipo.
+Cada historia del Sprint 2 se descompone en tareas. Todas las tareas quedaron integradas en la rama `main` del repositorio `compucare-web-app-old` y su estado es **Done**. Las estimaciones originales del informe se mantienen; las de las tareas nuevas son referenciales y deben validarse con el equipo.
 
 | Sprint # | Sprint 2 | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :---: | :--- |
@@ -2682,17 +2682,17 @@ El control de versiones se realizó en GitHub mediante ramas de trabajo, commits
 
 | Repository | Branch / Pull Request | Commit ID | Commit Message / Evidence | Estado |
 | :--- | :--- | :--- | :--- | :--- |
-| `compucare-web-app` | Integración BC01 a `dev` | `9dbfca2` | Integración de Identity and Access | Integrado |
-| `compucare-web-app` | `feature/bc01-route-guards` | `7dab54c` | Protección de rutas por roles | Integrado |
-| `compucare-web-app` | `feature/bc04-service-requests` | `4fec95f` | `feat(bc04): implement service requests and ticket management` | Integrado |
-| `compucare-web-app` | PR #3 hacia `dev` | `5ce54b2` | Integración de BC04 al equipo | Fusionado |
-| `compucare-web-app` | PR #5 hacia `main` | `fce459d` | `feat(i18n): add Spanish and English language switcher` | Fusionado |
+| `compucare-web-app-old` | Integración BC01 a `dev` | `9dbfca2` | Integración de Identity and Access | Integrado |
+| `compucare-web-app-old` | `feature/bc01-route-guards` | `7dab54c` | Protección de rutas por roles | Integrado |
+| `compucare-web-app-old` | `feature/bc04-service-requests` | `4fec95f` | `feat(bc04): implement service requests and ticket management` | Integrado |
+| `compucare-web-app-old` | PR #3 hacia `dev` | `5ce54b2` | Integración de BC04 al equipo | Fusionado |
+| `compucare-web-app-old` | PR #5 hacia `main` | `fce459d` | `feat(i18n): add Spanish and English language switcher` | Fusionado |
 
 **Enlaces de evidencia:**
 
-- Repositorio: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app
-- PR #3 (Service Requests): https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app/pull/3
-- PR #5 (internacionalización): https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app/pull/5
+- Repositorio: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app-old
+- PR #3 (Service Requests): https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app-old/pull/3
+- PR #5 (internacionalización): https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app-old/pull/5
 
 Se integraron archivos de módulos como `src/iam/`, `src/service-requests/`, `src/equipment/`, `src/quotations/`, `src/router/index.js`, `src/App.vue` y `src/i18n/`.
 
@@ -2753,7 +2753,7 @@ En el Sprint 2 la aplicación web se compiló con `npm run build` (carpeta `dist
 | Build tool | Vite |
 | Build command | `npm run build` |
 | Publish directory | `dist` |
-| Vista previa | Netlify (Pull Requests de `compucare-web-app`) |
+| Vista previa | Netlify (Pull Requests de `compucare-web-app-old`) |
 | API consumida | JSON Server de demostración (`server/server.js`) |
 
 #### 5.2.2.8. Team Collaboration Insights during Sprint
@@ -2857,10 +2857,10 @@ Todas las tareas del Sprint 3 quedaron integradas en `main` (Web App y Landing P
 | `compucare-platform-old` | `feature/subscriptions` | `c6bc2b3` | `chore(subscriptions): import supplied Subscriptions folder unchanged` | 2026-11-15 |
 | `compucare-platform-old` | `develop` | `a1a3633` | `feat: add initial create migration.` | 2026-11-15 |
 | `compucare-platform-old` | `develop` | `5f50691` | `feat: add dockerfile and docker compose files for local and production deployments.` | 2026-11-15 |
-| `compucare-web-app` | `dev` | `5cfbbdc` | `feat(frontend): integrate bilingual UI, DDD screens and cross-user queue refresh` | 2026-11-13 |
-| `compucare-web-app` | `dev` | `6e28127` | `feat(bc04): finish bilingual dynamic ticket messages and actions` | 2026-11-13 |
-| `compucare-web-app` | `feature/azure-deployment` | `c88f22b` | `feat(environments): add the api base url for production.` | 2026-11-14 |
-| `compucare-web-app` | `feature/azure-deployment` | `7fecfab` | `ci: add Azure Static Web Apps workflow file` | 2026-11-14 |
+| `compucare-web-app-old` | `dev` | `5cfbbdc` | `feat(frontend): integrate bilingual UI, DDD screens and cross-user queue refresh` | 2026-11-13 |
+| `compucare-web-app-old` | `dev` | `6e28127` | `feat(bc04): finish bilingual dynamic ticket messages and actions` | 2026-11-13 |
+| `compucare-web-app-old` | `feature/azure-deployment` | `c88f22b` | `feat(environments): add the api base url for production.` | 2026-11-14 |
+| `compucare-web-app-old` | `feature/azure-deployment` | `7fecfab` | `ci: add Azure Static Web Apps workflow file` | 2026-11-14 |
 | `compucare-website` | `feature/app-navigation` | `76cd0f7` | `feat: link the landing page to the published web application.` | 2026-11-15 |
 | `compucare-website` | `main` | `1b9026d` | `feat: embed About-the-Product video on landing page` | 2026-11-15 |
 
@@ -2969,7 +2969,7 @@ La Web App lee la URL de la API desde `VITE_UNILINK_API_URL` (`.env.production`)
 
 El backend se organizó con una rama `feature/*` por *Bounded Context* (`feature/iam`, `feature/companies`, `feature/service-requests`, `feature/subscriptions`, `feature/quotations` y `feature/notifications`) que se fusionó en `develop` y luego en `main` con el release v1.0. En la Web App, las vistas de BC01, BC02, BC03 y BC05 se entregaron como *handoff* para revisión entre pares (`chore(team-bc0X)`), antes de su traducción e integración.
 
-**Capturas por insertar:** *Insights → Contributors* de `compucare-platform-old` y `compucare-web-app` para el periodo del sprint.
+**Capturas por insertar:** *Insights → Contributors* de `compucare-platform-old` y `compucare-web-app-old` para el periodo del sprint.
 
 ---
 
@@ -3111,7 +3111,7 @@ En el Sprint 4 (TB2) los cuatro integrantes registraron commits en `compucare-we
 | Integrante | Landing Page | Web Application | RESTful API | Informe | Total TB2 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | 0 | 12 | 14 | 7 | 33 |
-| Yauri Barrios, Antony | 1 | 29 | 18 | 21 | 69 |
+| Yauri Barrios, Antony | 1 | 29 | 18 | 22 | 70 |
 | Miranda Romero, Sergio | 2 | 12 | 10 | 0 | 24 |
 | Diaz Caruzo, Edgard | 8 | 9 | 11 | 6 | 34 |
 
@@ -3376,11 +3376,11 @@ Informe: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-repor
 **Anexo B. Pull Requests de Service Requests (BC04)**  
 Web App: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/pull/8  
 RESTful API: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/pull/5  
-Versión del Sprint 2: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app/pull/3
+Versión del Sprint 2: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app-old/pull/3
 
 **Anexo C. Pull Requests de internacionalización ES/EN**  
 Web App: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/pull/6  
-Versión del Sprint 2: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app/pull/5
+Versión del Sprint 2: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app-old/pull/5
 
 **Anexo D. Pruebas funcionales**  
 [Insertar capturas: creación de tickets, asignación, intervención, cotización y compilación]
