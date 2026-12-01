@@ -3191,7 +3191,17 @@ El video **About-the-Product** es una presentación comercial dirigida a nuestro
 4. Repartir el desarrollo para que todos los integrantes registren commits en la Web App y la RESTful API, y mantener la revisión por Pull Requests antes de fusionar.
 5. Configurar un servicio SMTP en producción para que la recuperación de contraseña y el alta de empleados funcionen fuera del entorno local.
 
-# Avance de Bibliografía
+## Video About-the-Team
+
+El video **About-the-Team** presenta al equipo UniLink, el proceso de trabajo por sprints y la demostración de las funcionalidades de cada integrante.
+
+* **YouTube:** [Ver video About-the-Team](https://www.youtube.com/watch?v=2y2DW9pUyg8).
+* **Reunión del equipo:** sesión de trabajo del equipo UniLink en clase.
+
+<p align="center">
+  <img src="./assets/reunion-equipo.webp" alt="Reunión de trabajo del equipo UniLink en clase" width="480" />
+</p>
+
 # Bibliografía
 
 - GitHub. (s. f.). *GitHub Docs*. https://docs.github.com/
