@@ -1873,36 +1873,60 @@ Subscription "0..*" --> "1" Plan : selects
 
 La aplicación debe asegurar que el descuento de cobertura sea idempotente y corresponda a un registro único de trabajo.
 
-#### Modelo DDD propuesto — BC02 Companies and Equipment (Supporting)
+#### BC02 Companies and Equipment (Supporting)
 
 ```mermaid
 classDiagram
 direction LR
 class Company {
-  +Guid Id
-  +string LegalName
+  <<Aggregate Root>>
+  +CompanyId Id
+  +string Name
   +string TaxId
-  +RegisterEquipment()
-}
-class Equipment {
-  +Guid Id
-  +Guid CompanyId
-  +Guid AssignedEmployeeId
-  +string SerialNumber
-  +AssignTo(Guid employeeId)
-  +ChangeLocation(Guid locationId)
 }
 class Location {
-  +Guid Id
-  +Guid CompanyId
+  <<Aggregate Root>>
+  +LocationId Id
+  +int CompanyId
   +string Name
+  +string Desk
+  +bool Active
+  +Rename(string name, string desk)
+  +SetActive(bool active)
 }
-Company "1" --> "0..*" Equipment : owns
-Company "1" --> "0..*" Location : maintains
-Equipment "0..*" --> "0..1" Location : located at
+class Equipment {
+  <<Aggregate Root>>
+  +EquipmentId Id
+  +int CompanyId
+  +string Code
+  +string Name
+  +string SerialNumber
+  +string Type
+  +int? LocationId
+  +int? AssignedEmployeeId
+  +AssignTo(int employeeId, bool employeeBelongsToCompany)
+  +Unassign()
+  +IsAssignedTo(int employeeId) bool
+}
+class EquipmentAssignment {
+  <<Entity>>
+  +int Id
+  +int? EmployeeId
+  +DateTime AssignedAt
+}
+class EEquipmentStatus {
+  <<enumeration>>
+  Operational
+  InRepair
+}
+Equipment "1" *-- "0..*" EquipmentAssignment : historial de asignaciones
+Equipment "0..*" --> "0..1" Location : ubicado en
+Company "1" <-- "0..*" Equipment : companyId
+Company "1" <-- "0..*" Location : companyId
+Equipment ..> EEquipmentStatus : estado calculado
 ```
 
-Toda asignación de equipo debe comprobar la pertenencia empresarial de la persona y del activo.
+Toda asignación de equipo comprueba que el empleado pertenezca a la misma empresa que el equipo. El estado del equipo se calcula a partir de sus solicitudes abiertas.
 
 #### BC05 Quotations and Payments (Supporting)
 
@@ -2200,13 +2224,46 @@ El uso de claves foráneas permite mantener la relación entre las tablas y aseg
 
 ![CompuCare Support Database Diagram](assets/bd_soporte.svg)
 
-#### Subscriptions and Coverage Database
+#### Companies and Equipment Database (BC02)
 
-![CompuCare Coverage Database Diagram](assets/bd_cobertura.svg)
+El número de serie es único dentro de cada empresa y el código del equipo es único en toda la plataforma.
 
-#### Companies and Equipment Database
+```mermaid
+erDiagram
+    companies ||..o{ locations : "tiene"
+    companies ||..o{ equipment : "posee"
+    locations |o..o{ equipment : "ubica"
+    equipment ||--o{ equipment_assignments : "registra"
 
-![CompuCare Company Database Diagram](assets/bd_empresa.svg)
+    companies {
+        int id PK
+        string name
+        string tax_id UK "RUC, 11 dígitos"
+    }
+    locations {
+        int id PK
+        int company_id FK
+        string name
+        string desk
+        bool active
+    }
+    equipment {
+        int id PK
+        int company_id FK
+        string code UK
+        string name
+        string serial_number "UK con company_id"
+        string type
+        int location_id FK
+        int assigned_employee_id FK
+    }
+    equipment_assignments {
+        int id PK
+        int equipment_id FK
+        int employee_id
+        datetime assigned_at
+    }
+```
 
 #### Quotations and Payments Database (BC05)
 
