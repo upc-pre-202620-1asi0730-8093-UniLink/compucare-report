@@ -3097,6 +3097,20 @@ Cada entrevista se registra con la misma ficha. Los problemas de usabilidad dete
 
 **Resumen de validación:** La entrevistada comprendió la propuesta de CompuCare y comentó su experiencia con los problemas técnicos que se presentan en el uso cotidiano de una computadora. Se abordó la importancia de reportar una falla rápidamente, registrar bien la información del problema y consultar después el estado de la solicitud. También se evaluó la utilidad de conocer al técnico asignado, contar con un historial de problemas y reparaciones, y tener toda la información de soporte centralizada en una sola plataforma. Finalmente, dio su opinión sobre la facilidad de usar una plataforma web frente a medios tradicionales como llamadas o mensajes, y sobre características que podrían mejorar el servicio.
 
+**Entrevista 4 — Segmento 1: Responsable de empresa (Keyla Suarez)**
+
+| Campo | Detalle |
+| :--- | :--- |
+| Entrevistado | Keyla Suarez, administradora de una pequeña empresa |
+| Entrevistador | Yauri Barrios, Antony |
+| Segmento | Segmento 1 — Responsable de empresa |
+| Fecha y duración | 30/11/2026 · 5:24 minutos |
+| Modalidad | Virtual |
+| Evidencia | [Ver entrevista en YouTube](https://youtu.be/ZXdyg9CuKzs) |
+| Tareas realizadas | Elección de un plan en la Landing Page, consulta de horas y visitas disponibles, aprobación y pago de una cotización con la tarjeta de prueba de Stripe, registro y asignación de una laptop, historial de un equipo y programación de un mantenimiento preventivo |
+
+**Resumen de validación:** La entrevistada explicó que su empresa no tiene un área de TI: depende de técnicos que tardan días en atender y conoce el costo de los repuestos recién al final. En la prueba eligió sin dificultad el plan Empresarial para una empresa de diez computadoras, encontró en el Panel las horas de soporte y visitas preventivas disponibles, aprobó y pagó una cotización con la tarjeta de prueba, registró una laptop y la asignó a un empleado, revisó el historial de la impresora y agendó un mantenimiento preventivo. Calificó la facilidad de uso con 4 sobre 5 y destacó tener equipos, técnicos y gastos en un solo lugar; dijo que recomendaría CompuCare. Como mejoras sugirió hacer más visible el botón para asignar equipos, agregar un resumen mensual del consumo de horas, mostrar el diagnóstico o una foto de la pieza en las cotizaciones y aceptar pagos con Yape con emisión de factura.
+
 **Entrevista 5 — Técnico de soporte (Paul Mendoza)**
 
 | Campo | Detalle |
