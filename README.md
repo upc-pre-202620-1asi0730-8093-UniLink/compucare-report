@@ -37,30 +37,71 @@ Diaz Caruzo, Edgard Daniel — u202323911</p>
 
 | Versión | Fecha | Autor | Descripción de modificación |
 | :---: | :---: | :--- | :--- |
-| **1.0** | 20/09/2026 | Ramos, Aldair | Elaboración de la sección 1.2.1 (Antecedentes y problemática, 5W2H, Objetivos y Restricciones) enfocada exclusivamente en la aplicación web.  Desarrollo de la sección 1.2.2 (Lean UX Process: Problem Statements, Assumptions, Hypothesis y Canvas v2). Definición de la sección 1.3 (Segmentos objetivo) sintetizando los roles clave del proyecto. Elaboración de la matriz de evaluación del Student Outcome 5 de ABET para el Avance 1 (AV1).|
-| **1.0** | 20/09/2026 | Condezo, Fernando | Elaboración del Capítulo 5 (Product Implementation, Validation & Deployment). Configuración de la Gestión de Configuración de Software (SCM), definición de repositorios en GitHub con GitFlow y Conventional Commits. Documentación técnica del Sprint 1, incluyendo Sprint Planning, configuración inicial del backend en ASP.NET Core mediante JetBrains Rider, y evidencias de despliegue y colaboración de equipo. |
-| **1.0**     | 09/10/2026 | Yauri, Antony | Elaboración del Capítulo II (Requirements Elicitation & Analysis), incluyendo la sección 2.1 (Competidores), con el análisis competitivo y la definición de estrategias y tácticas frente a competidores. Desarrollo de la sección 2.2 (Entrevistas), abarcando el diseño, registro y análisis de entrevistas a los segmentos objetivo. Asimismo, desarrollo de la sección 2.3 (Needfinding), incluyendo User Personas, User Task Matrix, User Journey Mapping y Empathy Mapping. |
-| **1.1** | 13/11/2026 | Equipo UniLink | Correcciones de AV2 basadas en observaciones docentes: carátula compacta sin imágenes, clasificación de Bounded Contexts por dominios, desarrollo de EventStorming y lenguaje ubicuo, revisión del C4 y modelo lógico integrado de base de datos, y Sprint Goals en español. |
-| **1.1.1** | 15/11/2026 | Yauri, Antony | Incorporación del Design-Level Event Storming de BC02 Companies and Equipment (sección 4.6.1) y de las fotos del Big Picture Event Storming en el Capítulo II. |
-| **1.1.2** | 15/11/2026 | Yauri, Antony | Restitución del logo de la UPC en la carátula. |
-| **1.1.3** | 15/11/2026 | Yauri, Antony | Corrección del NRC en la carátula (8093). |
-| **1.1.4** | 15/11/2026 | Yauri, Antony | Actualización de repositorios, releases y despliegues: frontend en Azure Static Web Apps, API en Azure App Service y Landing Page en GitHub Pages (secciones 4.6.3, 4.6.4, 5.1.2, 5.1.4, 5.2.1.7, 5.2.2.7 y anexos). |
+| **1.0** | 20/09/2026 | Yauri Barrios, Antony | **Entrega 1 – AV1 (Sprint 1).** Primera versión del informe junto con la Landing Page v1.0: Capítulo I (startup, problemática y 5W2H, Lean UX Process y segmentos objetivo), Capítulo II (competidores, entrevistas y needfinding), Capítulo III (user stories y product backlog), Student Outcome y Sprint 1 (configuración de repositorios con GitFlow y Conventional Commits). |
+| **2.0** | 10/10/2026 | Yauri Barrios, Antony | **Entrega 2 – TB1 (Sprint 2).** Se incorpora la Web App v1.0 (BC01 a BC05 con API de demostración) y la Landing Page v2.0. El informe agrega el Capítulo IV (guías de estilo, arquitectura de información, diseño UX/UI y arquitectura DDD) y el Sprint 2. |
+| **3.0** | 15/11/2026 | Yauri Barrios, Antony | **Entrega 3 – AV2 (Sprint 3).** Se incorpora la RESTful API v1.0 junto con la Web App v2.0 y la Landing Page v3.0. El informe atiende las observaciones de la Entrega 2: carátula compacta, Bounded Contexts por dominios, Big Picture y Design-Level EventStorming, lenguaje ubicuo, C4, modelo de base de datos, Sprint Goals en español, repositorios, releases y despliegues en Azure, y el Sprint 3. |
+| **4.0** | 30/11/2026 | Yauri Barrios, Antony | **Entrega 4 – TB2 (Sprint 4).** Pasarela de pagos Stripe en modo test en la RESTful API v2.0 (v2.1), la Web App v3.0 (v3.1) y la Landing Page v4.0. El informe alinea las user stories con la Web App y atiende las observaciones de la Entrega 3: carátula sin tabla, estadísticas de colaboración, Hypothesis Statements en español, diagramas de clases y ERD, Sprint 4, documentación de endpoints, guion de las entrevistas de validación, conclusiones y anexos con usuarios de prueba. Se incorporan las entrevistas de validación de los cuatro integrantes, el video About-the-Team y el repositorio pasa a llamarse `compucare-report`. Se incorpora Diaz Caruzo, Edgard al equipo. |
 
 ---
 
 # Project Report Collaboration Insights
 
-El trabajo colaborativo se documenta a partir de ramas de desarrollo, Pull Requests, revisiones de integración y contribuciones al informe. Los siguientes registros de GitHub permiten comprobar una parte del historial, pero **no sustituyen la evidencia visual de Insights/Contributors de cada Sprint** ni certifican la participación de todos los integrantes.
+El trabajo colaborativo se documenta a partir del historial de los cuatro repositorios de la organización **upc-pre-202620-1asi0730-8093-UniLink** en GitHub: ramas de trabajo, commits y Pull Requests.
 
-| Evidencia | Repositorio | Aporte verificable |
-| :--- | :--- | :--- |
-| [PR #1](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app/pull/1) | Web Application | Integración del BC01 Identity and Access |
-| [PR #2](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app/pull/2) | Web Application | Protección de rutas por roles |
-| [PR #3](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app/pull/3) | Web Application | Funcionalidades del BC04 Service Requests |
-| [PR #5](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app/pull/5) | Web Application | Selector y configuración inicial de i18n |
-| [PR #21](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/report/pull/21) | Report | Integración de documentación del Sprint 2 |
+**Método.** Las cifras corresponden a *Insights → Contributors* de GitHub al cierre del TB2, en la rama por defecto (`main`) de cada repositorio, e incluyen los commits del informe final integrados con el PR #29: [Landing Page](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/graphs/contributors), [Web Application](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/graphs/contributors), [RESTful API](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/graphs/contributors) e [Informe](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/graphs/contributors). GitHub no cuenta los commits de merge. Cuentas de GitHub: `@KazeKesh` es Yauri Barrios, Antony; `@okudiaz124`, Okuhama Diaz, Matthew; `@SergioM1r` y `@dym4njiroo` (en el informe), Miranda Romero, Sergio, y `@Dan-trax`, Diaz Caruzo, Edgard. No se cuentan los commits de personas que ya no integran el equipo (`@AldairRamos13` y `@LEFEROX`).
 
-**Pendiente de completar con evidencia del equipo:** capturas de las estadísticas por contribuidor y período, identificación de los commits por integrante en landing/frontend/backend, registros de reuniones y matriz de roles LACX correspondiente al Sprint 3. No se asignan cantidades de commits ni horas de trabajo sin contrastar el historial y los registros del equipo.
+### Commits por integrante y repositorio
+
+| Integrante | Landing Page | Web Application | RESTful API | Informe | Total |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Okuhama Diaz, Matthew | 7 | 12 | 14 | 55 | **88** |
+| Yauri Barrios, Antony | 2 | 29 | 18 | 24 | **73** |
+| Miranda Romero, Sergio | 2 | 12 | 10 | 20 | **44** |
+| Diaz Caruzo, Edgard | 8 | 9 | 11 | 6 | **34** |
+| **Total** | **19** | **62** | **53** | **105** | **239** |
+
+### Líneas agregadas / eliminadas por integrante
+
+| Integrante | Landing Page | Web Application | RESTful API | Informe |
+| :--- | :---: | :---: | :---: | :---: |
+| Okuhama Diaz, Matthew | +610 / −13 | +4 694 / −3 | +3 037 / −0 | +1 906 / −543 |
+| Yauri Barrios, Antony | +19 / −16 | +6 030 / −279 | +4 147 / −184 | +1 146 / −220 |
+| Miranda Romero, Sergio | +11 / −1 | +3 165 / −0 | +5 599 / −0 | +394 / −190 |
+| Diaz Caruzo, Edgard | +22 / −10 | +1 305 / −15 | +219 / −8 | +284 / −26 |
+
+### Commits por entrega (todos los repositorios)
+
+| Integrante | AV1 (Sprint 1) | TB1 (Sprint 2) | AV2 (Sprint 3) | TB2 (Sprint 4) | Total |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Okuhama Diaz, Matthew | 33 | 3 | 19 | 33 | **88** |
+| Yauri Barrios, Antony | 8 | 3 | 6 | 56 | **73** |
+| Miranda Romero, Sergio | 5 | 2 | 6 | 31 | **44** |
+| Diaz Caruzo, Edgard | — | — | — | 34 | **34** |
+
+Ventanas usadas, una por entrega: AV1 (Entrega 1, Sprint 1), hasta el 20/09/2026; TB1 (Entrega 2, Sprint 2), del 21/09 al 10/10/2026; AV2 (Entrega 3, Sprint 3), del 11/10 al 15/11/2026, y TB2 (Entrega 4, Sprint 4), desde el 16/11/2026 hasta la entrega final. Diaz Caruzo, Edgard se incorporó en el TB2. Los repositorios `compucare-webapp` y `compucare-platform` se publicaron en la organización el 01/12/2026 con el código de todas las entregas organizado por *Bounded Context*, por lo que GitHub registra todos sus commits en el TB2; el historial de las entregas anteriores se conserva en los repositorios [`compucare-web-app`](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app) y [`compucare-platform-old`](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform-old) (ver 5.2.2.4 y 5.2.3.4).
+
+### Pull Requests verificables
+
+| Evidencia | Repositorio | Autor de los commits | Aporte verificable |
+| :--- | :--- | :--- | :--- |
+| [PR #3](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/pull/3) | Web Application | Yauri Barrios, Antony | BC01 Identity and Access: inicio de sesión, recuperación de contraseña, empleados y perfil |
+| [PR #5](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/pull/5) | Web Application | Miranda Romero, Sergio | BC02 Companies and Equipment: inventario de equipos y ubicaciones |
+| [PR #6](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/pull/6) | Web Application | Miranda Romero, Sergio | Traducciones ES/EN de todas las pantallas |
+| [PR #8](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/pull/8) | Web Application | Okuhama Diaz, Matthew | BC04 Service Requests: tickets, gestión y asignaciones |
+| [PR #12](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/pull/12) | Web Application | Diaz Caruzo, Edgard | Pago de suscripción y renovación en la pasarela de pruebas |
+| [PR #20](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/pull/20) | Web Application | Yauri Barrios, Antony | Pagos con Stripe en modo test |
+| [PR #2](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/pull/2) | RESTful API | Yauri Barrios, Antony | BC02 Companies: empresas, ubicaciones y equipos |
+| [PR #5](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/pull/5) | RESTful API | Okuhama Diaz, Matthew | BC04 Service Requests: ciclo de vida y línea de tiempo |
+| [PR #7](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/pull/7) | RESTful API | Diaz Caruzo, Edgard | Puerto y adaptador de la pasarela de pagos |
+| [PR #11](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/pull/11) | RESTful API | Miranda Romero, Sergio | BC01 IAM: JWT, BCrypt y autorización por roles |
+| [PR #12](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/pull/12) | RESTful API | Miranda Romero, Sergio | BC03 Subscriptions: planes, cobertura y mantenimientos |
+| [PR #16](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/pull/16) | RESTful API | Yauri Barrios, Antony | Cambio de Culqi a Stripe en modo test |
+| [PR #1](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/pull/1) | Landing Page | Diaz Caruzo, Edgard | Acciones del hero, panel de demostración y footer |
+| [PR #2](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/pull/2) | Landing Page | Miranda Romero, Sergio | Nuevo video About-the-Product |
+| [PR #21](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/pull/21) | Informe | Okuhama Diaz, Matthew | Documentación del Sprint 2, conclusiones y anexos |
+| [PR #29](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/pull/29) | Informe | Los cuatro integrantes | Informe final del TB2: perfiles, modelos por *Bounded Context*, Sprints 3 y 4, entrevistas de validación y anexos |
+
+**Observación:** los cuatro integrantes registran commits en los cuatro repositorios. En el informe, cada integrante documentó su propio perfil, su entrevista de validación y las secciones de los *Bounded Contexts* y sprints que lideró. Las capturas de *Insights → Contributors* de cada repositorio se adjuntan en el Anexo F.
 
 ---
 
@@ -158,6 +199,24 @@ El trabajo colaborativo se documenta a partir de ramas de desarrollo, Pull Reque
             - [5.2.2.6. Services Documentation Evidence for Sprint Review](#5226-services-documentation-evidence-for-sprint-review)
             - [5.2.2.7. Software Deployment Evidence for Sprint Review](#5227-software-deployment-evidence-for-sprint-review)
             - [5.2.2.8. Team Collaboration Insights during Sprint](#5228-team-collaboration-insights-during-sprint)
+        - [5.2.3. Sprint 3](#523-sprint-3)
+            - [5.2.3.1. Sprint Planning 3](#5231-sprint-planning-3)
+            - [5.2.3.2. Aspect Leaders and Collaborators](#5232-aspect-leaders-and-collaborators)
+            - [5.2.3.3. Sprint Backlog 3](#5233-sprint-backlog-3)
+            - [5.2.3.4. Development Evidence for Sprint Review](#5234-development-evidence-for-sprint-review)
+            - [5.2.3.5. Execution Evidence for Sprint Review](#5235-execution-evidence-for-sprint-review)
+            - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
+            - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
+            - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+        - [5.2.4. Sprint 4](#524-sprint-4)
+            - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+            - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+            - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
+            - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+            - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+            - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+            - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+            - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
     - [5.3. Validation Interviews](#53-validation-interviews)
         - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
         - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
@@ -165,8 +224,8 @@ El trabajo colaborativo se documenta a partir de ramas de desarrollo, Pull Reque
     - [5.4. Video About-the-Product](#54-video-about-the-product)
 
 - [Conclusiones](#conclusiones)
-- [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
-- [Video About-the-Team](#video-about-the-team)
+    - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+    - [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
 
