@@ -2940,11 +2940,16 @@ El video **About-the-Product** es una presentación comercial dirigida a nuestro
 5. Configurar un servicio SMTP en producción para que la recuperación de contraseña y el alta de empleados funcionen fuera del entorno local.
 
 # Avance de Bibliografía
+# Bibliografía
 
 - GitHub. (s. f.). *GitHub Docs*. https://docs.github.com/
+- Microsoft. (s. f.). *ASP.NET Core documentation*. https://learn.microsoft.com/aspnet/core/
+- Microsoft. (s. f.). *Entity Framework Core documentation*. https://learn.microsoft.com/ef/core/
+- Microsoft. (s. f.). *Azure Static Web Apps documentation*. https://learn.microsoft.com/azure/static-web-apps/
 - Netlify. (s. f.). *Netlify Documentation*. https://docs.netlify.com/
 - Pinia. (s. f.). *Pinia Documentation*. https://pinia.vuejs.org/
 - PrimeVue. (s. f.). *PrimeVue Documentation*. https://primevue.org/
+- Stripe. (s. f.). *Stripe Documentation: PaymentIntents, Stripe.js y tarjetas de prueba*. https://docs.stripe.com/
 - Vite. (s. f.). *Vite Documentation*. https://vite.dev/
 - Vue.js. (s. f.). *Vue.js Guide*. https://vuejs.org/
 - Vue I18n. (s. f.). *Vue I18n Documentation*. https://vue-i18n.intlify.dev/
@@ -2976,3 +2981,31 @@ Documentación de la API (Scalar): https://compucare-platform-f0brhkh5eff7b5d4.w
 
 **Anexo F. Colaboración**  
 [Insertar capturas de commits, Pull Requests y actividad del equipo]
+
+**Anexo G. Usuarios de prueba por segmento**  
+Todas las cuentas son ficticias y existen en la base de datos de Azure usada por la versión publicada ([Web App](https://white-hill-0d2509f1e.6.azurestaticapps.net)). Contraseña común: `Demo-i5kXZpR9aB!`.
+
+| Segmento / rol | Rol en la API | Correo | Nombre | Empresa | Para probar |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Segmento 1 — Responsable de empresa | `admin` | `admin@mype.pe` | María Fernández | CompuCare demo company (RUC 20123456789) | Sedes, equipos, empleados, suscripción, mantenimientos, aprobar y pagar cotizaciones |
+| Segmento 1 — Responsable de empresa | `admin` | `gerencia@andina.pe` | Rosa Mendoza | Bodega Andina S.A.C. (RUC 20601234567) | Lo mismo, con aislamiento respecto a la otra empresa |
+| Segmento 2 — Empleado | `employee` | `empleada@mype.pe` | Ana Quispe | CompuCare demo company | Reportar fallas de sus equipos y seguir sus tickets |
+| Segmento 2 — Empleado | `employee` | `carlos.ramos@mype.pe` | Carlos Ramos | CompuCare demo company | Ídem (tickets #2 y #6) |
+| Segmento 2 — Empleado | `employee` | `lucia.torres@mype.pe` | Lucía Torres | CompuCare demo company | Ídem (ticket #3, pausado) |
+| Segmento 2 — Empleado | `employee` | `jorge.salas@mype.pe` | Jorge Salas | CompuCare demo company | Ídem (tickets #4 y #5) |
+| Segmento 2 — Empleado | `employee` | `pedro.huaman@andina.pe` | Pedro Huamán | Bodega Andina S.A.C. | Ídem, en la segunda empresa |
+| UniLink — Técnico | `technician` | `tecnico@unilink.pe` | Diego Paredes | UniLink | Iniciar diagnóstico, cotizar y cerrar sus tickets |
+| UniLink — Administrador | `sysadmin` | `soporte@unilink.pe` | Soporte UniLink | UniLink | Ver todos los tickets y cotizaciones, asignar técnicos |
+| Visitante | — | — | — | — | Landing Page y registro de una empresa nueva (por ejemplo, Ferretería El Sol E.I.R.L., RUC 20512345678) |
+
+**Anexo H. Tarjetas de prueba de Stripe (modo test)**
+Solo funcionan con las llaves de prueba de Stripe (`pk_test_` / `sk_test_`); nunca se usan tarjetas reales. Para todas se puede usar cualquier fecha de vencimiento futura (por ejemplo, 12/34) y cualquier CVC de 3 dígitos.
+
+| Resultado | Tarjeta |
+| :--- | :--- |
+| Aprobada (Visa) | 4242 4242 4242 4242 |
+| Aprobada (Mastercard) | 5555 5555 5555 4444 |
+| Rechazada: fondos insuficientes | 4000 0000 0000 9995 |
+| Rechazada: rechazo genérico | 4000 0000 0000 0002 |
+
+Fuente: Stripe, *Testing* (https://docs.stripe.com/testing).
