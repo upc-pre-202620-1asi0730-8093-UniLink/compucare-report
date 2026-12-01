@@ -401,26 +401,27 @@ Las pequeñas y medianas empresas enfrentan una baja productividad y costos impr
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
-* **Hypothesis 1 :**
-  * <b> We </b>  believe we will achieve a 25% increase in the monthly subscription renewal rate.   
-  * <b> If </b> company administrators   
-  * <b> Attain</b>  the ability to learn about the support plans and complete their registration and login processes seamlessly
-  * <b>With</b> a Landing Page and Presentation Panel.
-* **Hypothesis 2:**
-  * <b> We </b> believe we will achieve higher customer retention and maintain business profitability through service transparency.
-  * <b>If</b> company administrators   
-  * <b>Attain</b> exact, real-time knowledge of how many support hours and preventive maintenance sessions they have left in their month 
-  * <b>With</b> a Consumption Control Panel (Web Dashboard).
-* **Hypothesis 3:**
-  * <b>We</b> believe we will achieve a 40% reduction in the average time between the issuance of an additional quote and its approval or rejection by the client.   
-  * <b>If</b> company administrators   
-  * <b>Attain</b> the ability to transparently review, approve, or reject spare parts expenses before the technical work is executed   
-  * <b>With</b> an additional quotes web module.
-* **Hypothesis 4:**
-    * <b>We</b> believe we will achieve faster technical support and higher satisfaction to drive monthly renewals.   
-    * <b>If</b> support technicians and company administrators   
-    * <b>Attain</b> the ability to consult past interventions associated with the code or serial number of each computer without having to explain the issues from scratch   
-    * <b>With</b> a Web-based per-equipment history.
+* **Hipótesis 1:**
+  * **Creemos que** lograremos un aumento del 25% en la tasa de renovación mensual de suscripciones
+  * **si** los administradores de las empresas
+  * **obtienen** la posibilidad de conocer los planes de soporte y completar su registro e inicio de sesión sin fricciones
+  * **con** una Landing Page y un panel de presentación.
+* **Hipótesis 2:**
+  * **Creemos que** lograremos una mayor retención de clientes y mantendremos la rentabilidad del negocio gracias a la transparencia del servicio
+  * **si** los administradores de las empresas
+  * **obtienen** un conocimiento exacto y en tiempo real de cuántas horas de soporte y mantenimientos preventivos les quedan en el mes
+  * **con** un panel web de control de consumo (Dashboard).
+* **Hipótesis 3:**
+  * **Creemos que** lograremos una reducción del 40% en el tiempo promedio entre la emisión de una cotización adicional y su aprobación o rechazo por parte del cliente
+  * **si** los administradores de las empresas
+  * **obtienen** la posibilidad de revisar, aprobar o rechazar de forma transparente los gastos en repuestos antes de que se ejecute el trabajo técnico
+  * **con** un módulo web de cotizaciones adicionales.
+* **Hipótesis 4:**
+  * **Creemos que** lograremos una atención técnica más rápida y una mayor satisfacción que impulse las renovaciones mensuales
+  * **si** los técnicos de soporte y los administradores de las empresas
+  * **obtienen** la posibilidad de consultar las intervenciones pasadas asociadas al código o número de serie de cada computadora, sin tener que explicar las fallas desde cero
+  * **con** un historial web por equipo.
+
 #### 1.2.2.4. Lean UX Canvas
 
 ![Lean UX Canvas](./assets/leanux.jpeg)
