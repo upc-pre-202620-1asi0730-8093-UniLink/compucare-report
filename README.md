@@ -55,17 +55,17 @@ El trabajo colaborativo se documenta a partir del historial de los cuatro reposi
 | Integrante | Landing Page | Web Application | RESTful API | Informe | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | 7 | 12 | 14 | 55 | **88** |
-| Yauri Barrios, Antony | 2 | 29 | 18 | 35 | **84** |
+| Yauri Barrios, Antony | 2 | 29 | 18 | 36 | **85** |
 | Miranda Romero, Sergio | 2 | 12 | 10 | 13 | **37** |
 | Diaz Caruzo, Edgard | 8 | 9 | 11 | 6 | **34** |
-| **Total** | **19** | **62** | **53** | **109** | **243** |
+| **Total** | **19** | **62** | **53** | **110** | **244** |
 
 ### Líneas agregadas / eliminadas por integrante
 
 | Integrante | Landing Page | Web Application | RESTful API | Informe |
 | :--- | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | +610 / −13 | +4 694 / −3 | +3 037 / −0 | +1 906 / −543 |
-| Yauri Barrios, Antony | +19 / −16 | +6 030 / −279 | +4 147 / −184 | +1 445 / −419 |
+| Yauri Barrios, Antony | +19 / −16 | +6 030 / −279 | +4 147 / −184 | +1 461 / −448 |
 | Miranda Romero, Sergio | +11 / −1 | +3 165 / −0 | +5 599 / −0 | +128 / −24 |
 | Diaz Caruzo, Edgard | +22 / −10 | +1 305 / −15 | +219 / −8 | +284 / −26 |
 
@@ -74,7 +74,7 @@ El trabajo colaborativo se documenta a partir del historial de los cuatro reposi
 | Integrante | AV1 (Sprint 1) | TB1 (Sprint 2) | AV2 (Sprint 3) | TB2 (Sprint 4) | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | 33 | 3 | 19 | 33 | **88** |
-| Yauri Barrios, Antony | 8 | 3 | 6 | 67 | **84** |
+| Yauri Barrios, Antony | 8 | 3 | 6 | 68 | **85** |
 | Miranda Romero, Sergio | 5 | 2 | 6 | 24 | **37** |
 | Diaz Caruzo, Edgard | — | — | — | 34 | **34** |
 
@@ -3113,7 +3113,7 @@ En el Sprint 4 (TB2) los cuatro integrantes registraron commits en `compucare-we
 | Integrante | Landing Page | Web Application | RESTful API | Informe | Total TB2 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Okuhama Diaz, Matthew | 0 | 12 | 14 | 7 | 33 |
-| Yauri Barrios, Antony | 1 | 29 | 18 | 19 | 67 |
+| Yauri Barrios, Antony | 1 | 29 | 18 | 20 | 68 |
 | Miranda Romero, Sergio | 2 | 12 | 10 | 0 | 24 |
 | Diaz Caruzo, Edgard | 8 | 9 | 11 | 6 | 34 |
 
@@ -3133,7 +3133,7 @@ Las entrevistas de validación comprueban si la Web Application y la Landing Pag
 
 | Aspecto | Detalle |
 | :--- | :--- |
-| Duración | 20 a 30 minutos por entrevistado |
+| Duración | Entre 5 y 10 minutos por entrevistado (promedio de 7 minutos) |
 | Modalidad | Presencial o remota (Google Meet / Microsoft Teams), con pantalla compartida |
 | Registro | Grabación en video con consentimiento del entrevistado y notas del moderador |
 | Entorno | Landing Page y Web Application publicadas, con las cuentas de prueba del Anexo G. Los pagos se hacen con las tarjetas de prueba de Stripe del Anexo H (modo test; nunca con tarjetas reales) |
@@ -3215,20 +3215,7 @@ Preguntas posteriores:
 
 Cada entrevista se registra con la misma ficha. Los problemas de usabilidad detectados se consolidan en la sección 5.3.3.
 
-**Entrevista 1 — Técnico de soporte (Hikari)**
-
-| Campo | Detalle |
-| :--- | :--- |
-| Entrevistado | Hikari, técnica de soporte |
-| Segmento | Técnico de soporte |
-| Fecha y duración | 20/09/2026 · entrevista del Sprint 1 |
-| Modalidad | Virtual, grabada en video |
-| Evidencia | [Ver entrevista](https://drive.google.com/file/d/168aU_BrOYqF49c9xDDXBlJQ7F55Ue7dY/view?usp=drive_link) |
-| Tareas realizadas | Revisión del flujo de diagnóstico, registro del tiempo trabajado y los repuestos, y aprobación formal de cotizaciones por el cliente |
-
-**Resumen de validación:** La usuaria validó positivamente la necesidad de CompuCare. Afirmó que una plataforma donde los clientes reporten la falla exacta y donde ella pueda registrar el diagnóstico, el tiempo trabajado y los repuestos, le ahorraría mucho tiempo. Destacó como crucial que la plataforma permita al cliente (Responsable de la empresa) aprobar las cotizaciones adicionales de manera formal, evitando malentendidos sobre los precios y agilizando la compra de componentes.
-
-**Entrevista 2 — Segmento 2: Empleado (Mariano Sanchez)**
+**Entrevista 1 — Segmento 2: Empleado (Mariano Sanchez)**
 
 | Campo | Detalle |
 | :--- | :--- |
@@ -3242,7 +3229,7 @@ Cada entrevista se registra con la misma ficha. Los problemas de usabilidad dete
 
 **Resumen de validación:** El entrevistado comprendió con claridad la propuesta de CompuCare desde la Landing Page y valoró su rapidez frente al proceso informal actual: reportar una falla le tomó menos de un minuto, frente a las horas que hoy se pierden coordinando por WhatsApp o llamadas. Calificó la facilidad de uso entre 4,5 y 5 sobre 5, y destacó que puede ver el estado de la solicitud y el técnico asignado, así como cancelar rápidamente una solicitud que aún no tiene técnico. Como oportunidades de mejora señaló hacer más visible el filtro del historial de atenciones, enviar notificaciones proactivas por WhatsApp o correo y permitir adjuntar fotos o clips cortos, además de pedir datos más precisos del equipo (especificaciones y cables) para mejorar el diagnóstico previo.
 
-**Entrevista 3 — Segmento 2: Empleado (Ingrid Torres)**
+**Entrevista 2 — Segmento 2: Empleado (Ingrid Torres)**
 
 | Campo | Detalle |
 | :--- | :--- |
@@ -3256,7 +3243,7 @@ Cada entrevista se registra con la misma ficha. Los problemas de usabilidad dete
 
 **Resumen de validación:** La entrevistada comprendió la propuesta de CompuCare y comentó su experiencia con los problemas técnicos que se presentan en el uso cotidiano de una computadora. Se abordó la importancia de reportar una falla rápidamente, registrar bien la información del problema y consultar después el estado de la solicitud. También se evaluó la utilidad de conocer al técnico asignado, contar con un historial de problemas y reparaciones, y tener toda la información de soporte centralizada en una sola plataforma. Finalmente, dio su opinión sobre la facilidad de usar una plataforma web frente a medios tradicionales como llamadas o mensajes, y sobre características que podrían mejorar el servicio.
 
-**Entrevista 4 — Segmento 1: Responsable de empresa (Keyla Suarez)**
+**Entrevista 3 — Segmento 1: Responsable de empresa (Keyla Suarez)**
 
 | Campo | Detalle |
 | :--- | :--- |
@@ -3270,7 +3257,7 @@ Cada entrevista se registra con la misma ficha. Los problemas de usabilidad dete
 
 **Resumen de validación:** La entrevistada explicó que su empresa no tiene un área de TI: depende de técnicos que tardan días en atender y conoce el costo de los repuestos recién al final. En la prueba eligió sin dificultad el plan Empresarial para una empresa de diez computadoras, encontró en el Panel las horas de soporte y visitas preventivas disponibles, aprobó y pagó una cotización con la tarjeta de prueba, registró una laptop y la asignó a un empleado, revisó el historial de la impresora y agendó un mantenimiento preventivo. Calificó la facilidad de uso con 4 sobre 5 y destacó tener equipos, técnicos y gastos en un solo lugar; dijo que recomendaría CompuCare. Como mejoras sugirió hacer más visible el botón para asignar equipos, agregar un resumen mensual del consumo de horas, mostrar el diagnóstico o una foto de la pieza en las cotizaciones y aceptar pagos con Yape con emisión de factura.
 
-**Entrevista 5 — Técnico de soporte (Paul Mendoza)**
+**Entrevista 4 — Técnico de soporte (Paul Mendoza)**
 
 | Campo | Detalle |
 | :--- | :--- |
@@ -3292,7 +3279,7 @@ Cada entrevista se registra con la misma ficha. Los problemas de usabilidad dete
 | Empleado | T1 a T5 | 5 de 5 tareas completadas sin ayuda | Menos de 1 min para reportar la falla (T1); ≈ 3 min en total | 1 (filtro del historial poco visible en T3) | 4,5 |
 | Técnico de soporte | T1 a T3 | 3 de 3 tareas completadas sin ayuda | ≈ 2 min en total | 0 | 4,5 |
 
-Resultados consolidados de las entrevistas 2 a 5: el Segmento 1 corresponde a la entrevista 4; el Segmento 2, a las entrevistas 2 y 3, y el técnico de soporte, a la entrevista 5. Las mejoras sugeridas (botón de asignación más visible, filtro del historial, notificaciones por correo o WhatsApp, fotos adjuntas al reporte y resumen mensual de horas) se priorizan en la sección 5.3.3.
+Resultados consolidados de las entrevistas 1 a 4: el Segmento 1 corresponde a la entrevista 3; el Segmento 2, a las entrevistas 1 y 2, y el técnico de soporte, a la entrevista 4. Las mejoras sugeridas (botón de asignación más visible, filtro del historial, notificaciones por correo o WhatsApp, fotos adjuntas al reporte y resumen mensual de horas) se priorizan en la sección 5.3.3.
 
 #### 5.3.3. Evaluaciones según heurísticas
 
@@ -3312,11 +3299,11 @@ Para evaluar la usabilidad de la plataforma Web de CompuCare durante las entrevi
 | **03** | En el dashboard del Administrador, el botón para "Aprobar" o "Rechazar" una cotización adicional era muy pequeño y del mismo color que el texto normal. | #8: Diseño estético y minimalista. | **2** | Cambiar el diseño de las acciones de cotización usando botones primarios (Verde para Aprobar, Rojo para Rechazar) según el *Style Guide*. |
 | **04** | Algunos mensajes de error del formulario de tickets mostraban códigos técnicos (ej. "Error 400: Bad Request") en lugar de lenguaje claro. | #2: Relación entre el sistema y el mundo real. | **2** | Mapear las respuestas del API para mostrar alertas amigables al usuario final, como: "Por favor, completa la ubicación del equipo". |
 | **05** | Los administradores tenían que recordar el número de serie exacto de la computadora para buscar su historial, lo cual era difícil de memorizar. | #6: Reconocimiento antes que recuerdo. | **2** | Implementar un menú desplegable con los nombres asignados a los equipos (ej. "Laptop de Camila - Diseño") además del número de serie. |
-| **06** | En la vista de equipos, el botón para asignar una laptop a un empleado no se encontraba a primera vista (entrevista 4). | #6: Reconocimiento antes que recuerdo. | **2** | Mostrar la acción "Asignar" directamente en la fila de cada equipo, junto a "Historial". |
-| **07** | El filtro del historial de atenciones pasadas era poco visible para el empleado (entrevista 2). | #7: Flexibilidad y eficiencia de uso. | **1** | Ubicar el filtro de estado encima de la lista de solicitudes y marcar el filtro activo. |
-| **08** | El usuario solo conoce los cambios de su solicitud si entra a la plataforma (entrevistas 2 y 3). | #1: Visibilidad del estado del sistema. | **2** | Enviar avisos por correo o WhatsApp cuando se asigna el técnico, se emite una cotización o se cierra la solicitud. |
-| **09** | El reporte de una falla no permite adjuntar fotos ni datos precisos del equipo, lo que obliga al técnico a volver a preguntar (entrevistas 2 y 5). | #5: Prevención de errores. | **2** | Permitir adjuntar fotos o clips cortos y mostrar las especificaciones del equipo en el reporte. |
-| **10** | El responsable no tiene un resumen mensual para comparar el consumo de horas entre meses (entrevista 4). | #8: Diseño estético y minimalista. | **1** | Agregar al Panel un resumen mensual de horas y visitas consumidas. |
+| **06** | En la vista de equipos, el botón para asignar una laptop a un empleado no se encontraba a primera vista (entrevista 3). | #6: Reconocimiento antes que recuerdo. | **2** | Mostrar la acción "Asignar" directamente en la fila de cada equipo, junto a "Historial". |
+| **07** | El filtro del historial de atenciones pasadas era poco visible para el empleado (entrevista 1). | #7: Flexibilidad y eficiencia de uso. | **1** | Ubicar el filtro de estado encima de la lista de solicitudes y marcar el filtro activo. |
+| **08** | El usuario solo conoce los cambios de su solicitud si entra a la plataforma (entrevistas 1 y 2). | #1: Visibilidad del estado del sistema. | **2** | Enviar avisos por correo o WhatsApp cuando se asigna el técnico, se emite una cotización o se cierra la solicitud. |
+| **09** | El reporte de una falla no permite adjuntar fotos ni datos precisos del equipo, lo que obliga al técnico a volver a preguntar (entrevistas 1 y 4). | #5: Prevención de errores. | **2** | Permitir adjuntar fotos o clips cortos y mostrar las especificaciones del equipo en el reporte. |
+| **10** | El responsable no tiene un resumen mensual para comparar el consumo de horas entre meses (entrevista 3). | #8: Diseño estético y minimalista. | **1** | Agregar al Panel un resumen mensual de horas y visitas consumidas. |
 
 Las filas 01 a 05 provienen de la primera ronda de entrevistas; las filas 06 a 10, de las entrevistas de validación del TB2 (sección 5.3.2).
 
