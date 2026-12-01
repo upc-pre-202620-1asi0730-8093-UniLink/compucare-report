@@ -20,22 +20,11 @@ NRC<br>
 Proyecto<br>
 <strong>CompuCare</strong></p>
 
-<p><strong>Integrantes</strong></p>
-
-</div>
-
-<table align="center">
-<thead><tr><th>Código</th><th>Apellidos y Nombres</th></tr></thead>
-<tbody>
-<tr><td>u202419311</td><td>Okuhama Diaz, Matthew Shinko</td></tr>
-<tr><td>u202214499</td><td>Yauri Barrios, Antony David</td></tr>
-<tr><td>u202411324</td><td>Condezo Pacheco, Fernando André</td></tr>
-<tr><td>u20231B331</td><td>Miranda Romero, Sergio Luis</td></tr>
-<tr><td>u20201F051</td><td>Ramos Aguirre, Aldair Joaquin</td></tr>
-</tbody>
-</table>
-
-<div align="center">
+<p><strong>Integrantes</strong><br>
+Okuhama Diaz, Matthew Shinko — u202419311<br>
+Yauri Barrios, Antony David — u202214499<br>
+Miranda Romero, Sergio Luis — u20231B331<br>
+Diaz Caruzo, Edgard Daniel — u202323911</p>
 
 <p><strong>Período 202620</strong><br>
 <strong>Noviembre de 2026</strong></p>
@@ -240,18 +229,7 @@ Estudiante de pregrado de la carrera de Ingeniería de Software en la Universida
 <br>
 
 <div align="left">
-  <img width="200" height="250" alt="20240525_100958" src="https://github.com/user-attachments/assets/4f5293b1-2eb6-4286-b019-34398a2bba54" />
-</div>
-
-**Condezo Pacheco, Fernando André**
-
-* **Código de estudiante:** U202411324
-* **Carrera:** Ingeniería de Software
-
-Estudiante de pregrado de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC), que equilibra su formación académica con experiencia laboral a tiempo parcial, demostrando una alta capacidad de organización y compromiso. Posee sólidos conocimientos en el desarrollo de software y lenguajes como C++ y TypeScript, así como en el modelado de arquitecturas limpias basadas en Domain-Driven Design (DDD). Cuenta con experiencia práctica utilizando herramientas profesionales como JetBrains Rider, Visual Studio Code, Figma, PlantUML, Hackolade y MongoDB Compass para el diseño y construcción de productos digitales. Al igual que otros miembros del equipo, posee la credencial Scrum Fundamentals Certified otorgada por SCRUMstudy, lo que le permite colaborar eficientemente bajo marcos de trabajo ágiles. En el proyecto, aporta liderando la configuración del entorno de desarrollo y control de versiones (SCM, GitFlow), la automatización de despliegues y la construcción técnica del RESTful API backend.
-<br>
-<div align="left">
-  <img src="./assets/profiles/Anthony David Yauri Barrios.jpg" alt="Antony Yauri" width="200">
+  <img src="./assets/profiles/FotoAntony.jpg" alt="Antony Yauri" width="200">
 </div>
 
 **Yauri Barrios, Antony David**
@@ -263,16 +241,6 @@ Estudiante de Ingeniería de Software en la Universidad Peruana de Ciencias Apli
 los stacks MERN y PERN. Le gusta trabajar en equipo, compartir conocimientos y seguir aprendiendo de sus compañeros para
 mejorar constantemente.
 <br>
-
-<div align="left">
-  <img src="./assets/profiles/FotoAldair.jpeg" alt="Aldair Ramos" width="200">
-</div>
-
-**Aldair Joaquin Ramos Aguirre**
-* **Código de estudiante:U20201F051**
-* **Carrera:** Ingeniería de Software
-
-Estudiante de pregrado de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC), con formación complementaria en finanzas. Posee conocimientos en desarrollo de software utilizando lenguajes de programación como Java, Python, JavaScript y TypeScript, así como en el desarrollo de aplicaciones backend con Spring Boot y Spring Security (JWT) y de interfaces web con React, Angular y Vue. Maneja bases de datos relacionales mediante SQL, además de herramientas como Git, Docker y Jira para el control de versiones, la contenerización y la gestión de tareas del equipo. Aporta en el desarrollo de la solución, la construcción de APIs seguras y la organización del trabajo colaborativo, con interés en incorporarse como Junior Software Engineer en equipos remotos internacionales.
 
 <br>
 
