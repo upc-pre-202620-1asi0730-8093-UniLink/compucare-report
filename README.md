@@ -1624,7 +1624,7 @@ Siguiendo las observaciones de la revisión docente, el diseño se presenta en e
 | **Core Domain** | **BC04 — Service Requests** | Resuelve la atención de fallas, desde el ticket hasta la intervención técnica. |
 | **Core Domain** | **BC03 — Subscriptions and Coverage** | Relaciona la atención con horas, coberturas y beneficios contratados. |
 | **Supporting Domain** | **BC02 — Companies and Equipment** | Aporta el inventario de activos y el contexto empresarial necesario. |
-| **Supporting Domain** | **BC05 — Quotations and Payments** | Gestiona excepciones comerciales y pagos académicos simulados. |
+| **Supporting Domain** | **BC05 — Quotations and Payments** | Gestiona excepciones comerciales y los pagos con tarjeta de prueba en la pasarela Stripe (modo test). |
 | **Generic Domain** | **BC01 — Identity and Access** | Proporciona los mecanismos transversales de acceso y roles. |
 
 ### 4.6.1. Design-Level Event Storming
@@ -1936,37 +1936,63 @@ Equipment "0..*" --> "0..1" Location : located at
 
 Toda asignación de equipo debe comprobar la pertenencia empresarial de la persona y del activo.
 
-#### Modelo DDD propuesto — BC05 Quotations and Payments (Supporting)
+#### BC05 Quotations and Payments (Supporting)
 
 ```mermaid
 classDiagram
 direction LR
 class Quotation {
-  +Guid Id
-  +Guid RequestId
-  +Guid CompanyId
-  -string status
-  +AddItem(string description, decimal cost)
-  +Approve(Guid managerId)
-  +Reject(Guid managerId)
+  <<Aggregate Root>>
+  +QuotationId Id
+  +int ServiceRequestId
+  +int CompanyId
+  +int TechnicianId
+  +decimal Total
+  +EQuotationStatus Status
+  +DateTime? PaidAt
+  +string? Receipt
+  +bool IsUnresolved
+  +bool AcceptsPayment
+  +Approve()
+  +Reject()
+  +RecordPayment(string chargeId)
 }
-class QuotationItem {
-  +Guid Id
+class QuotationLine {
+  <<Entity>>
+  +int Id
   +string Description
-  +decimal UnitPrice
-  +decimal Quantity
+  +decimal Cost
 }
-class SimulatedPayment {
-  +Guid Id
-  +Guid QuotationId
-  +decimal Amount
-  +DateTime RecordedAt
+class EQuotationStatus {
+  <<enumeration>>
+  Pending
+  Approved
+  Rejected
+  PaidSimulated
+  Paid
 }
-Quotation "1" *-- "1..*" QuotationItem : contains
-Quotation "1" --> "0..1" SimulatedPayment : records
+class IPaymentGateway {
+  <<interface>>
+  +ChargeAsync(PaymentChargeRequest request) PaymentOutcome
+}
+class StripePaymentGateway {
+  <<Infrastructure>>
+  -StripeSettings settings
+  +ChargeAsync(PaymentChargeRequest request) PaymentOutcome
+}
+class PaymentOutcome {
+  <<Value Object>>
+  +EPaymentOutcomeStatus Status
+  +string? ChargeId
+  +string? DeclineCode
+}
+Quotation "1" *-- "1..50" QuotationLine : contiene
+Quotation ..> EQuotationStatus : estado
+IPaymentGateway <|.. StripePaymentGateway : implementa
+IPaymentGateway ..> PaymentOutcome : retorna
 ```
 
-No se deben registrar pagos académicos como transacciones bancarias reales.
+Los pagos se cobran en la pasarela **Stripe en modo test**: `StripePaymentGateway` solo acepta llaves de prueba `sk_test_`, confirma un PaymentIntent y la cotización guarda como comprobante su identificador (`pi_...`). `PaidSimulated` se conserva solo para las cotizaciones pagadas antes de la pasarela; ambos estados se muestran como `PAID`. El mismo puerto `IPaymentGateway` cobra los planes de BC03 mediante la fachada del contexto.
 
 #### Modelo DDD propuesto — BC01 Identity and Access (Generic)
 
@@ -2214,13 +2240,33 @@ El uso de claves foráneas permite mantener la relación entre las tablas y aseg
 
 ![CompuCare Company Database Diagram](assets/bd_empresa.svg)
 
-#### Quotations and Payments Database
+#### Quotations and Payments Database (BC05)
 
-![CompuCare Quotations Database Diagram](assets/bd_cotizaciones.svg)
+Una cotización tiene entre 1 y 50 líneas. Al pagarse en Stripe (modo test) guarda la fecha de pago y el identificador del pago (`pi_...`); no se almacena ningún dato de tarjeta.
 
-#### Identity and Access Database
+```mermaid
+erDiagram
+    quotations ||--|{ quotation_lines : "contiene"
 
-![CompuCare Identity Database Diagram](assets/bd_identidad.svg)
+    quotations {
+        int id PK
+        int service_request_id FK
+        int company_id FK
+        int technician_id FK
+        decimal total
+        string status
+        datetime paid_at
+        string receipt "id del pago Stripe"
+        datetime created_at
+    }
+    quotation_lines {
+        int id PK
+        int quotation_id FK
+        string description
+        decimal cost
+    }
+```
+
 
 # Capítulo V: Product Implementation, Validation & Deployment
 
