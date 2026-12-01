@@ -808,22 +808,22 @@ Con base en el análisis de las 6 entrevistas, hemos construido dos arquetipos (
 * **Quote (Frase):** "Pagaría lo que sea por un servicio que me diga exactamente en qué se gastan las horas de soporte técnico de mi oficina."
 
 
-* **Demografía:** 45 años, casado, 2 hijos. Reside en San Isidro, Lima. 
+* **Demografía:** 45 años, casado, 2 hijos. Reside en San Isidro, Lima.
 
 
-* **Ocupación:** Administrador de un estudio contable (MYPE). 
+* **Ocupación:** Administrador de un estudio contable (MYPE).
 
 
-* **Personalidad y Habilidades:** Pragmático, orientado a los números y al control de presupuestos. Nivel tecnológico medio-alto (gestiona software contable y plataformas bancarias). 
+* **Personalidad y Habilidades:** Pragmático, orientado a los números y al control de presupuestos. Nivel tecnológico medio-alto (gestiona software contable y plataformas bancarias).
 
 
-* **Tecnología y Dispositivos:** Laptop Lenovo con Windows (trabajo pesado) y Smartphone Android (comunicación ágil). 
+* **Tecnología y Dispositivos:** Laptop Lenovo con Windows (trabajo pesado) y Smartphone Android (comunicación ágil).
 
 
-* **Canales y Marcas:** Se informa por LinkedIn y diarios financieros (Gestión). Admira marcas de software corporativo seguro como Microsoft y SAP. 
+* **Canales y Marcas:** Se informa por LinkedIn y diarios financieros (Gestión). Admira marcas de software corporativo seguro como Microsoft y SAP.
 
 
-* **Gains (Metas/Objetivos):** Quiere tener visibilidad de su bolsa de horas de soporte, asegurar que todos los equipos reciban mantenimiento preventivo y aprobar digitalmente la compra de cualquier repuesto extra. 
+* **Gains (Metas/Objetivos):** Quiere tener visibilidad de su bolsa de horas de soporte, asegurar que todos los equipos reciban mantenimiento preventivo y aprobar digitalmente la compra de cualquier repuesto extra.
 
 
 * **Pains (Frustraciones):** Sufre cuando llegan facturas sorpresa de técnicos informales. Le frustra perder tiempo buscando un técnico de confianza cada vez que falla una computadora.
@@ -1434,7 +1434,7 @@ Ejemplo:
   content="width=device-width, initial-scale=1.0"
 >
 ```
-  
+
 ### 4.2.4. Searching Systems
 El sistema de búsqueda permite localizar información dentro de módulos que contienen varios registros.
 
@@ -1448,7 +1448,7 @@ Los principales criterios considerados son:
 - Tipo de problema.
 
 Cuando no existen coincidencias, el sistema informa al usuario y permite modificar los criterios utilizados.
-  
+
 ### 4.2.5. Navigation Systems
 
 La Landing Page utiliza una barra de navegación superior mediante la cual el usuario puede desplazarse entre las principales secciones.
@@ -2441,7 +2441,7 @@ erDiagram
 # Capítulo V: Product Implementation, Validation & Deployment
 
 ### 5.1. Software Configuration Management
-La Gestión de Configuración de Software (SCM) comprende las prácticas utilizadas para identificar, controlar, versionar y mantener los diferentes componentes de software de **CompuCare** durante el ciclo de vida del proyecto. 
+La Gestión de Configuración de Software (SCM) comprende las prácticas utilizadas para identificar, controlar, versionar y mantener los diferentes componentes de software de **CompuCare** durante el ciclo de vida del proyecto.
 
 #### 5.1.1. Software Development Environment Configuration
 Para cubrir el ciclo de vida completo del proyecto (ideación, diseño, desarrollo, pruebas y despliegue), el equipo ha estandarizado el siguiente entorno de desarrollo:
@@ -2558,7 +2558,7 @@ El Sprint 1 corresponde a la **Entrega 1 (AV1)** (Landing Page v1.0 e informe v1
 | compucare-api | chore/init-project | 5d6e7f8 | chore: init asp.net core web api | Estructura DDD creada en JetBrains Rider. | 2026-09-20 |
 
 ##### 5.2.1.5. Execution Evidence for Sprint Review
-Durante este Sprint se alcanzó el objetivo de desplegar la versión inicial del Landing Page y establecer la base arquitectónica del API. 
+Durante este Sprint se alcanzó el objetivo de desplegar la versión inicial del Landing Page y establecer la base arquitectónica del API.
 *   **Enlace de video de demostración:** [Enlace a Microsoft Stream del Sprint 1]
 *   *(Adjuntar aquí: Captura de pantalla del Landing Page renderizado en un navegador)*
 
