@@ -1911,37 +1911,64 @@ ServiceRequest ..> EServiceRequestStatus : estado
 
 `ServiceRequest` protege las transiciones de estado: solo el técnico asignado puede iniciar el diagnóstico o resolver la solicitud, y no puede resolverla mientras exista una cotización pendiente o rechazada.
 
-#### Modelo DDD propuesto — BC03 Subscriptions and Coverage (Core)
+#### BC03 Subscriptions and Coverage (Core)
 
 ```mermaid
 classDiagram
 direction LR
 class Plan {
-  +Guid Id
+  <<Aggregate Root>>
+  +PlanId Id
+  +string Code
   +string Name
-  +int MonthlySupportMinutes
+  +decimal Price
+  +decimal Hours
   +int PreventiveVisits
 }
 class Subscription {
-  +Guid Id
-  +Guid CompanyId
-  +Guid PlanId
-  +Activate()
-  +Renew()
-  +ConsumeHours(decimal hours, Guid operationId)
-}
-class CoveragePeriod {
-  +DateTime StartsAt
-  +DateTime EndsAt
-  +decimal IncludedHours
+  <<Aggregate Root>>
+  +SubscriptionId Id
+  +int CompanyId
+  +PlanId PlanId
+  +string PlanName
+  +decimal MonthlyHours
   +decimal UsedHours
-  +decimal AvailableHours()
+  +int PreventiveTotal
+  +int PreventiveUsed
+  +DateTime StartedAt
+  +DateTime RenewsAt
+  +string Status
+  +decimal AvailableHours
+  +decimal PercentUsed
+  +bool IsExpired
+  +Renew(Plan plan)
+  +Consume(int serviceRequestId, decimal hours) bool
+  +BookPreventive()
 }
-Subscription "1" *-- "0..*" CoveragePeriod : governs
-Subscription "0..*" --> "1" Plan : selects
+class CoverageConsumption {
+  <<Entity>>
+  +int Id
+  +int ServiceRequestId
+  +DateTime PeriodStartedAt
+  +decimal Hours
+}
+class MaintenanceVisit {
+  <<Aggregate Root>>
+  +MaintenanceVisitId Id
+  +int CompanyId
+  +SubscriptionId SubscriptionId
+  +string Date
+  +string Time
+  +List~int~ EquipmentIds
+  +string Status
+  +Includes(int equipmentId) bool
+}
+Subscription "1" *-- "0..*" CoverageConsumption : descuenta
+Subscription "0..*" --> "1" Plan : contrata
+MaintenanceVisit "0..*" --> "1" Subscription : consume visita
 ```
 
-La aplicación debe asegurar que el descuento de cobertura sea idempotente y corresponda a un registro único de trabajo.
+El descuento de horas es idempotente: `CoverageConsumption` es único por solicitud y periodo, de modo que una misma atención no se descuenta dos veces.
 
 #### BC02 Companies and Equipment (Supporting)
 
@@ -2056,79 +2083,48 @@ IPaymentGateway ..> PaymentOutcome : retorna
 
 Los pagos se cobran en la pasarela **Stripe en modo test**: `StripePaymentGateway` solo acepta llaves de prueba `sk_test_`, confirma un PaymentIntent y la cotización guarda como comprobante su identificador (`pi_...`). `PaidSimulated` se conserva solo para las cotizaciones pagadas antes de la pasarela; ambos estados se muestran como `PAID`. El mismo puerto `IPaymentGateway` cobra los planes de BC03 mediante la fachada del contexto.
 
-#### Modelo DDD propuesto — BC01 Identity and Access (Generic)
+#### BC01 Identity and Access (Generic)
 
 ```mermaid
 classDiagram
 direction LR
-class UserAccount {
-  +Guid Id
+class User {
+  <<Aggregate Root>>
+  +UserId Id
+  +int? CompanyId
+  +string Name
   +string Email
   -string PasswordHash
   +string Role
-  +ChangePassword(string newPassword)
-  +Deactivate()
+  +string Phone
+  +string Position
+  +bool Active
+  +UpdateProfile(string name, string? phone)
+  +UpdatePasswordHash(string passwordHash)
 }
-class PasswordResetRequest {
-  +Guid Id
-  +Guid UserId
+class PasswordResetToken {
+  <<Aggregate Root>>
+  +PasswordResetTokenId Id
+  +int UserId
+  -string TokenHash
   +DateTime ExpiresAt
-  +bool Used
+  +DateTime? UsedAt
+  +bool IsUsable
   +Consume()
 }
-UserAccount "1" --> "0..*" PasswordResetRequest : requests
+class UserRoles {
+  <<enumeration>>
+  sysadmin
+  technician
+  admin
+  company_manager
+  employee
+}
+User "1" <-- "0..*" PasswordResetToken : userId
+User ..> UserRoles : rol
 ```
 
-En el modelo definitivo las operaciones de hashing y generación/verificación de tokens corresponden a servicios o adaptadores seguros, no a funciones manuales de la entidad que revelen credenciales.
-
-
-El Class Diagram representa la estructura principal del dominio de CompuCare.
-
-Entre las clases consideradas se encuentran:
-
-- **User:** representa a los usuarios registrados en la plataforma.
-- **Company:** representa a las empresas que utilizan el servicio.
-- **Equipment:** representa los equipos informáticos registrados por una empresa.
-- **SupportRequest:** representa una solicitud de soporte técnico.
-- **Technician:** representa al técnico encargado de una atención.
-- **Subscription:** representa la suscripción activa de una empresa.
-- **Plan:** representa los diferentes planes disponibles.
-- **Quote:** representa una cotización adicional relacionada con una atención.
-- **ServiceHistory:** almacena el historial de servicios realizados sobre un equipo.
-
-Algunas relaciones principales son:
-
-- Una empresa puede tener varios usuarios.
-- Una empresa puede registrar varios equipos.
-- Un equipo puede tener múltiples solicitudes de soporte.
-- Una solicitud puede estar asociada a un técnico.
-- Una empresa puede contar con una suscripción activa.
-- Una solicitud puede generar una cotización.
-- Cada atención finalizada puede formar parte del historial del equipo.
-
-El diagrama permite visualizar las relaciones y responsabilidades principales antes de implementar las clases del sistema.
-
-**Presentación estratégica DDD: Core → Supporting → Generic.**
-
-#### Service Requests
-
-![CompuCare Service Requests Class Diagram](assets/clases_soporte.svg)
-
-#### Subscriptions and Coverage
-
-![CompuCare Subscriptions and Coverage Class Diagram](assets/clases_cobertura.svg)
-
-#### Companies and Equipment
-
-![CompuCare Companies and Equipment Class Diagram](assets/clases_empresa.svg)
-
-#### Quotations and Payments
-
-![CompuCare Quotations and Payments Class Diagram](assets/clases_cotizaciones.svg)
-
-#### Identity and Access
-
-![CompuCare Identity and Access Class Diagram](assets/clases_identidad.svg)
+El hash de contraseñas (BCrypt) y la emisión de tokens JWT son servicios de infraestructura (`HashingService`, `TokenService`), no operaciones de la entidad.
 
 ## 4.8. Database Design
 
@@ -2286,13 +2282,55 @@ erDiagram
     }
 ```
 
-El uso de claves foráneas permite mantener la relación entre las tablas y asegurar la consistencia de la información almacenada.
+#### Subscriptions and Coverage Database (BC03)
 
-**Presentación estratégica DDD: Core → Supporting → Generic.**
+Cada empresa tiene como máximo una suscripción (`company_id` único). El consumo de horas se registra una sola vez por solicitud y periodo.
 
-#### Service Requests Database
+```mermaid
+erDiagram
+    plans ||..o{ subscriptions : "define"
+    subscriptions ||--o{ coverage_consumptions : "descuenta"
+    subscriptions ||..o{ maintenance_visits : "cubre"
 
-![CompuCare Support Database Diagram](assets/bd_soporte.svg)
+    plans {
+        int id PK
+        string code UK
+        string name
+        decimal price
+        decimal hours
+        int preventive_visits
+    }
+    subscriptions {
+        int id PK
+        int company_id UK
+        int plan_id FK
+        string plan_name
+        decimal monthly_hours
+        decimal used_hours
+        int preventive_total
+        int preventive_used
+        datetime started_at
+        datetime renews_at
+        string status
+        string version "control de concurrencia"
+    }
+    coverage_consumptions {
+        int id PK
+        int subscription_id FK
+        int service_request_id "UK con periodo"
+        datetime period_started_at
+        decimal hours
+    }
+    maintenance_visits {
+        int id PK
+        int company_id FK
+        int subscription_id FK
+        string date
+        string time
+        string equipment_ids "JSON"
+        string status
+    }
+```
 
 #### Companies and Equipment Database (BC02)
 
@@ -2362,6 +2400,43 @@ erDiagram
     }
 ```
 
+#### Identity and Access Database (BC01)
+
+El correo es único. Los tokens de recuperación se guardan como hash y caducan; las notificaciones pertenecen al contexto genérico de Notifications.
+
+```mermaid
+erDiagram
+    users ||..o{ password_reset_tokens : "solicita"
+    users ||..o{ notifications : "recibe"
+
+    users {
+        int id PK
+        int company_id FK "nulo para personal UniLink"
+        string name
+        string email UK
+        string password_hash
+        string role
+        string phone
+        string position
+        bool active
+        datetime created_at
+        datetime updated_at
+    }
+    password_reset_tokens {
+        int id PK
+        int user_id FK
+        string token_hash UK
+        datetime expires_at
+        datetime used_at
+    }
+    notifications {
+        int id PK
+        int user_id FK
+        string message
+        bool read
+        datetime created_at
+    }
+```
 
 # Capítulo V: Product Implementation, Validation & Deployment
 
