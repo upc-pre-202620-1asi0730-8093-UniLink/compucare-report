@@ -3216,33 +3216,40 @@ El video **About-the-Team** presenta al equipo UniLink, el proceso de trabajo po
 - Vue.js. (s. f.). *Vue.js Guide*. https://vuejs.org/
 - Vue I18n. (s. f.). *Vue I18n Documentation*. https://vue-i18n.intlify.dev/
 - Vue Router. (s. f.). *Vue Router Documentation*. https://router.vuejs.org/
-- UniLink. (2026). *CompuCare Web Application* [Repositorio de software]. GitHub. https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app
-- UniLink. (2026). *CompuCare Project Report* [Repositorio de documentación]. GitHub. https://github.com/upc-pre-202620-1asi0730-8093-UniLink/report
+- UniLink. (2026). *CompuCare Landing Page* [Repositorio de software]. GitHub. https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website
+- UniLink. (2026). *CompuCare Web Application* [Repositorio de software]. GitHub. https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp
+- UniLink. (2026). *CompuCare Platform* [Repositorio de software]. GitHub. https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform
+- UniLink. (2026). *CompuCare Project Report* [Repositorio de documentación]. GitHub. https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report
 
-# Avance de Anexos
+# Anexos
 
 **Anexo A. Repositorios de código**  
-Frontend: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app  
+Frontend: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp  
 RESTful API: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform  
-Landing Page: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/landing
+Landing Page: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website  
+Informe: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report
 
-**Anexo B. Pull Request de Service Requests (BC04)**  
-https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app/pull/3
+**Anexo B. Pull Requests de Service Requests (BC04)**  
+Web App: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/pull/8  
+RESTful API: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/pull/5  
+Versión del Sprint 2: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app/pull/3
 
-**Anexo C. Pull Request de internacionalización ES/EN**  
-https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app/pull/5
+**Anexo C. Pull Requests de internacionalización ES/EN**  
+Web App: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/pull/6  
+Versión del Sprint 2: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app/pull/5
 
 **Anexo D. Pruebas funcionales**  
 [Insertar capturas: creación de tickets, asignación, intervención, cotización y compilación]
 
 **Anexo E. Despliegue**  
-Landing Page: https://upc-pre-202620-1asi0730-8093-unilink.github.io/landing/  
+Landing Page: https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/  
 Frontend Web Application: https://white-hill-0d2509f1e.6.azurestaticapps.net  
 RESTful API (URL base): `https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/api/v1`  
 Documentación de la API (Scalar): https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/scalar/v1
 
 **Anexo F. Colaboración**  
-[Insertar capturas de commits, Pull Requests y actividad del equipo]
+*Insights → Contributors* de los cuatro repositorios: [Landing Page](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/graphs/contributors) · [Web Application](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/graphs/contributors) · [RESTful API](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/graphs/contributors) · [Informe](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/graphs/contributors)  
+[Insertar capturas de *Insights → Contributors* de los cuatro repositorios y de los Pull Requests revisados]
 
 **Anexo G. Usuarios de prueba por segmento**  
 Todas las cuentas son ficticias y existen en la base de datos de Azure usada por la versión publicada ([Web App](https://white-hill-0d2509f1e.6.azurestaticapps.net)). Contraseña común: `Demo-i5kXZpR9aB!`.
