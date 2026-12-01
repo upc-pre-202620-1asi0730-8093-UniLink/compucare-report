@@ -2540,14 +2540,94 @@ Esta experiencia reforzó buenas prácticas de colaboración: mantener ramas act
 En esta sección se documenta el proceso de validación final con usuarios reales de nuestros dos segmentos objetivos: Responsables de la empresa y Empleados.
 
 #### 5.3.1. Diseño de Entrevistas
-El objetivo fue que los usuarios interactuaran con el Landing Page y la Web Application para identificar fricciones operativas.
-*   **Tarea para Administradores:** Ingresar al sistema, revisar su bolsa de horas actual, ver una cotización pendiente de un repuesto y aprobarla.
-*   **Tarea para Empleados:** Ingresar a la plataforma y reportar un problema con su computadora indicando la ubicación de su escritorio.
+
+Las entrevistas de validación comprueban si la Web Application y la Landing Page de CompuCare resuelven los problemas detectados en las entrevistas de needfinding (sección 2.2). Combinan una **prueba de usabilidad moderada**, en la que el entrevistado realiza tareas reales en la aplicación, con una **entrevista semiestructurada** sobre su experiencia.
+
+**Condiciones de la sesión**
+
+| Aspecto | Detalle |
+| :--- | :--- |
+| Duración | 20 a 30 minutos por entrevistado |
+| Modalidad | Presencial o remota (Google Meet / Microsoft Teams), con pantalla compartida |
+| Registro | Grabación en video con consentimiento del entrevistado y notas del moderador |
+| Entorno | Landing Page y Web Application publicadas, con las cuentas de prueba del Anexo G. Los pagos se hacen con las tarjetas de prueba de Stripe del Anexo H (modo test; nunca con tarjetas reales) |
+| Participantes | Al menos un entrevistado por segmento: Responsable de empresa (Segmento 1), Empleado (Segmento 2) y Técnico de soporte |
+| Roles del equipo | Un moderador guía la sesión y lee las tareas; un observador registra tiempos, errores y comentarios |
+
+**Métricas registradas por tarea**
+
+- **Éxito:** la tarea se completa sin ayuda, con ayuda o no se completa.
+- **Tiempo:** minutos y segundos desde que se lee la tarea hasta que se termina.
+- **Errores:** acciones equivocadas o pantallas visitadas por error.
+- **Facilidad percibida:** del 1 (muy difícil) al 5 (muy fácil), preguntada al final de cada tarea.
+
+**Preguntas de apertura (todos los segmentos)**
+
+1. ¿Cuál es tu rol en la empresa y cuánto tiempo llevas en él?
+2. Cuando una computadora de tu oficina falla, ¿cómo se resuelve hoy el problema?
+3. Al ver la Landing Page por primera vez, ¿qué crees que ofrece CompuCare y para quién es?
+
+**Segmento 1 — Responsable de empresa** (cuenta `admin@mype.pe`)
+
+*Escenario:* "Eres el administrador de una pequeña empresa que contrató CompuCare para el mantenimiento de sus computadoras."
+
+| N.° | Tarea | User Stories validadas |
+| :---: | :--- | :--- |
+| T1 | En la Landing Page, compara los planes y elige el que mejor se ajusta a una empresa de 10 computadoras. | US-04 |
+| T2 | Inicia sesión y dime cuántas horas de soporte y visitas preventivas te quedan este mes. | US-02, US-28 |
+| T3 | Revisa la cotización pendiente, apruébala y págala con la tarjeta de prueba de Stripe. | US-24, US-25, US-27 |
+| T4 | Registra una nueva laptop, ubícala en una sede y asígnala a un empleado. | US-10, US-11, US-33 |
+| T5 | Consulta el historial de atenciones de la impresora Epson. | US-12 |
+| T6 | Agenda un mantenimiento preventivo para la próxima semana. | US-21 |
+
+Preguntas posteriores:
+
+4. ¿La información de horas y visitas disponibles es suficiente para controlar el uso de tu plan? ¿Qué agregarías?
+5. Antes de aprobar una cotización, ¿tenías claro qué se iba a cambiar y cuánto costaba? ¿Qué te daría más confianza?
+6. ¿Te pareció seguro y claro pagar dentro de la plataforma? ¿Preferirías otro medio de pago?
+7. ¿El historial del equipo te ayudaría a decidir cuándo reemplazar una computadora? ¿Por qué?
+
+**Segmento 2 — Empleado** (cuenta `empleada@mype.pe`)
+
+*Escenario:* "Trabajas en una empresa que usa CompuCare. Tu computadora no enciende la pantalla desde esta mañana."
+
+| N.° | Tarea | User Stories validadas |
+| :---: | :--- | :--- |
+| T1 | Inicia sesión y reporta la falla de tu computadora. | US-02, US-13 |
+| T2 | Indica en qué estado está tu solicitud y quién la atenderá. | US-14 |
+| T3 | Busca una solicitud anterior que ya fue atendida. | US-16 |
+| T4 | Cancela una solicitud que todavía no tiene técnico asignado. | US-15 |
+| T5 | Cambia tu número de teléfono en tu perfil. | US-34 |
+
+Preguntas posteriores:
+
+8. ¿Reportar la falla fue más rápido que avisarle a tu jefe o buscar un técnico por tu cuenta? ¿Por qué?
+9. ¿Sentiste que el técnico tendría toda la información necesaria sin volver a preguntarte?
+10. ¿Te enteraste a tiempo de lo que pasaba con tu solicitud? ¿Cómo te gustaría recibir esos avisos?
+
+**Técnico de soporte** (cuenta `tecnico@unilink.pe`)
+
+| N.° | Tarea | User Stories validadas |
+| :---: | :--- | :--- |
+| T1 | Revisa tus asignaciones e inicia el diagnóstico de la solicitud más antigua. | US-17, US-18 |
+| T2 | Envía una cotización por un repuesto de S/ 150. | US-23 |
+| T3 | Registra el informe técnico y cierra la solicitud con 1 hora de trabajo. | US-19, US-20 |
+
+Preguntas posteriores:
+
+11. ¿El informe técnico pide la información que normalmente registras? ¿Falta o sobra algo?
+12. ¿Enviar la cotización desde la plataforma agiliza la aprobación del cliente frente a hacerlo por WhatsApp o llamada?
+
+**Preguntas de cierre (todos los segmentos)**
+
+13. Del 1 al 5, ¿qué tan fácil fue usar CompuCare en general?
+14. ¿Qué fue lo más útil y qué fue lo más confuso?
+15. Si pudieras cambiar una sola cosa, ¿cuál sería?
+16. ¿Recomendarías CompuCare a otra empresa? ¿Por qué?
 
 #### 5.3.2. Registro de Entrevistas
 
-1. **Entrevista 1 (Técnica de Soporte - Hikari):** (https://drive.google.com/file/d/168aU_BrOYqF49c9xDDXBlJQ7F55Ue7dY/view?usp=drive_link)
-   * **Resumen de Validación:** La usuaria validó positivamente la necesidad de CompuCare. Afirmó que una plataforma donde los clientes reporten la falla exacta y donde ella pueda registrar el diagnóstico, el tiempo trabajado y los repuestos, le ahorraría mucho tiempo. Destacó como crucial que la plataforma permita al cliente (Responsable de la empresa) aprobar las cotizaciones adicionales de manera formal, evitando malentendidos sobre los precios y agilizando la compra de componentes.
+Cada entrevista se registra con la misma ficha. Los problemas de usabilidad detectados se consolidan en la sección 5.3.3.
 
 2. **Entrevista de validación — Segmento 1: Responsable de empresa.** [Ver entrevista en YouTube](https://www.youtube.com/watch?v=3KDO8l-1qXE)
    * **Guion:** Se utilizó un perfil ficticio de administrador de una pequeña empresa. Las preguntas abarcan la comprensión del servicio y los planes, el acceso al panel, las horas de soporte disponibles, la aprobación de cotizaciones y el historial de equipos.
