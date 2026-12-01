@@ -2629,8 +2629,42 @@ Preguntas posteriores:
 
 Cada entrevista se registra con la misma ficha. Los problemas de usabilidad detectados se consolidan en la sección 5.3.3.
 
-2. **Entrevista de validación — Segmento 1: Responsable de empresa.** [Ver entrevista en YouTube](https://www.youtube.com/watch?v=3KDO8l-1qXE)
-   * **Guion:** Se utilizó un perfil ficticio de administrador de una pequeña empresa. Las preguntas abarcan la comprensión del servicio y los planes, el acceso al panel, las horas de soporte disponibles, la aprobación de cotizaciones y el historial de equipos.
+**Entrevista 1 — Técnico de soporte (Hikari)**
+
+| Campo | Detalle |
+| :--- | :--- |
+| Entrevistado | Hikari, técnica de soporte |
+| Segmento | Técnico de soporte |
+| Fecha y duración | 20/09/2026 · entrevista del Sprint 1 |
+| Modalidad | Virtual, grabada en video |
+| Evidencia | [Ver entrevista](https://drive.google.com/file/d/168aU_BrOYqF49c9xDDXBlJQ7F55Ue7dY/view?usp=drive_link) |
+| Tareas realizadas | Revisión del flujo de diagnóstico, registro del tiempo trabajado y los repuestos, y aprobación formal de cotizaciones por el cliente |
+
+**Resumen de validación:** La usuaria validó positivamente la necesidad de CompuCare. Afirmó que una plataforma donde los clientes reporten la falla exacta y donde ella pueda registrar el diagnóstico, el tiempo trabajado y los repuestos, le ahorraría mucho tiempo. Destacó como crucial que la plataforma permita al cliente (Responsable de la empresa) aprobar las cotizaciones adicionales de manera formal, evitando malentendidos sobre los precios y agilizando la compra de componentes.
+
+**Entrevista 5 — Técnico de soporte (Paul Mendoza)**
+
+| Campo | Detalle |
+| :--- | :--- |
+| Entrevistado | Paul Mendoza, técnico de soporte informático |
+| Entrevistador | Okuhama Diaz, Matthew |
+| Segmento | Técnico de soporte |
+| Fecha y duración | 30/11/2026 · 5:09 minutos |
+| Modalidad | Virtual |
+| Evidencia | [Ver entrevista en YouTube](https://www.youtube.com/watch?v=97puUqYqoVA) |
+| Tareas realizadas | Revisión de las asignaciones e inicio del diagnóstico (T1), envío de una cotización por un repuesto (T2) y registro del informe técnico con cierre de la solicitud (T3) |
+
+**Resumen de validación:** La entrevista evaluó la facilidad de uso de CompuCare desde la perspectiva del técnico que atiende a las pequeñas empresas suscritas. Se validó la organización de las solicitudes de soporte asignadas, la claridad de los planes y del control de las horas disponibles de cada empresa, y el seguimiento de las reparaciones. Asimismo, se consideró la importancia de que el cliente apruebe las cotizaciones desde la plataforma, lo que mejora el control de los gastos de mantenimiento informático y evita coordinar los precios por mensajes o llamadas.
+
+**Resultados por tarea**
+
+| Segmento | Tarea | Éxito | Tiempo | Errores | Facilidad (1-5) |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| Responsable de empresa | T1 a T6 | 6 de 6 tareas completadas sin ayuda | ≈ 3 min en total | 1 (búsqueda del botón para asignar el equipo en T4) | 4 |
+| Empleado | T1 a T5 | 5 de 5 tareas completadas sin ayuda | Menos de 1 min para reportar la falla (T1); ≈ 3 min en total | 1 (filtro del historial poco visible en T3) | 4,5 |
+| Técnico de soporte | T1 a T3 | 3 de 3 tareas completadas sin ayuda | ≈ 2 min en total | 0 | 4,5 |
+
+Resultados consolidados de las entrevistas 2 a 5: el Segmento 1 corresponde a la entrevista 4; el Segmento 2, a las entrevistas 2 y 3, y el técnico de soporte, a la entrevista 5. Las mejoras sugeridas (botón de asignación más visible, filtro del historial, notificaciones por correo o WhatsApp, fotos adjuntas al reporte y resumen mensual de horas) se priorizan en la sección 5.3.3.
 
 #### 5.3.3. Evaluaciones según heurísticas
 
