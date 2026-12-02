@@ -2793,7 +2793,7 @@ Capturas de *Insights → Contributors* de los repositorios del proyecto:
 
 ### 5.2.3. Sprint 3
 
-El Sprint 3 (11/10/2026 – 15/11/2026) corresponde a la **Entrega 3 (AV2)**, la primera que incluye la RESTful API. Se enfocó en construir la **RESTful API en ASP.NET Core** por *Bounded Contexts*, conectar la Web App a esa API, completar la internacionalización y publicar los tres productos en la nube. Cerró con los releases RESTful API v1.0, Web App v2.0, Landing Page v3.0 e informe v3.0.
+El Sprint 3 (11/10/2026 – 15/11/2026) corresponde a la **Entrega 3 (AV2)**, la primera que incluye la RESTful API. Se enfocó en construir la **RESTful API en ASP.NET Core** por *Bounded Contexts*, conectar la Web App a esa API, completar la internacionalización y publicar los tres productos en la nube. Cerró con los releases RESTful API v1.0.0, Web App v2.0.0, Landing Page v3.0.0 e informe v3.0.0.
 
 #### 5.2.3.1. Sprint Planning 3
 
@@ -2808,9 +2808,9 @@ El Sprint 3 (11/10/2026 – 15/11/2026) corresponde a la **Entrega 3 (AV2)**, la
 | **Attendees** | Okuhama Diaz, Matthew; Miranda Romero, Sergio; Yauri Barrios, Antony |
 | **Sprint 2 Review Summary** | Se revisaron las vistas de BC01 a BC05 contra la API de demostración. Quedó pendiente la regla entre BC04 y BC05: un ticket no debía cerrarse con una cotización pendiente. |
 | **Sprint 2 Retrospective Summary** | Acordar los contratos de la API antes de integrar, evitar historiales de Git no relacionados y revisar los Pull Requests antes de fusionar. |
-| **Sprint 3 Goal** | **Nuestro enfoque** es publicar la RESTful API de CompuCare y conectar la Web App a ella. **Creemos que aporta** datos persistentes y reglas de negocio aplicadas en el servidor para las empresas y los técnicos. **Lo confirmaremos cuando** los usuarios de prueba completen el flujo de un ticket, con cotización y descuento de horas, en las URL públicas de Azure. |
-| **Sprint 3 Velocity** | 63 Story Points |
-| **Sum of Story Points** | 63 Story Points (TSK-02, TSK-05 a TSK-09, TSK-11 a TSK-18 y TSK-25; las tareas de continuación de TSK-22, TSK-23, US-04, US-17 y US-24 no vuelven a sumar puntos) |
+| **Sprint 3 Goal** | **Nuestro enfoque** es que las PYMEs puedan conocer CompuCare y usar su servicio de soporte de principio a fin desde internet, en español o en inglés. **Creemos que aporta** confianza a las empresas suscriptoras, que ven siempre al día sus tickets, cotizaciones y horas de soporte disponibles, y rapidez a los técnicos para atender cada falla. **Lo confirmaremos cuando** una empresa llegue desde la Landing Page al registro, su empleado reporte una falla y el técnico la resuelva con las horas descontadas del plan, sin intervención del equipo de UniLink. |
+| **Sprint 3 Velocity** | 70 Story Points |
+| **Sum of Story Points** | 70 Story Points (TSK-02, TSK-03, TSK-05 a TSK-18 y TSK-25; las tareas de continuación de TSK-22, TSK-23, US-04, US-17 y US-24 no vuelven a sumar puntos) |
 
 #### 5.2.3.2. Aspect Leaders and Collaborators
 
@@ -2824,7 +2824,7 @@ El Sprint 3 (11/10/2026 – 15/11/2026) corresponde a la **Entrega 3 (AV2)**, la
 
 #### 5.2.3.3. Sprint Backlog 3
 
-Todas las tareas del Sprint 3 quedaron integradas en `main` (Web App y Landing Page) y en `develop` (RESTful API, release v1.0); su estado es **Done**. Cada tarea indica el commit que la evidencia. Las estimaciones son referenciales y deben validarse con el equipo.
+Todas las tareas del Sprint 3 quedaron integradas en `main` (Web App y Landing Page) y en `develop` (RESTful API, release v1.0.0); su estado es **Done**. Cada tarea indica el commit que la evidencia.
 
 | Sprint # | Sprint 3 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -2849,6 +2849,8 @@ Todas las tareas del Sprint 3 quedaron integradas en `main` (Web App y Landing P
 | TSK-12 | Implementar Logging | TSK12-T1 | Comportamientos del mediador | Logging, manejo de excepciones y transacciones en Cortex Mediator (`4f22949`). | 2 | Yauri Barrios, Antony | Done |
 | TSK-06 | Setup Entity Framework Core | TSK06-T1 | Migración inicial | Migración `InitialCreate` del esquema MySQL (`a1a3633`). | 2 | Yauri Barrios, Antony | Done |
 | TSK-06 | Setup Entity Framework Core | TSK06-T2 | Datos de demostración | Seeder de cuentas y datos ficticios para desarrollo (`70ef29d`). | 2 | Yauri Barrios, Antony | Done |
+| TSK-03 | Init ASP.NET Core Project | TSK03-T1 | Solución del Backend | Proyecto ASP.NET Core 10 organizado por *Bounded Context*, cada uno con las capas Domain, Application, Infrastructure e Interfaces, y el núcleo `Shared`. | 3 | Okuhama Diaz, Matthew | Done |
+| TSK-10 | Configurar Swagger / OpenAPI | TSK10-T1 | Documentación de la API | Documento OpenAPI con esquema de seguridad Bearer y Scalar en `/scalar/v1` (`2e316a2`). | 2 | Okuhama Diaz, Matthew | Done |
 | TSK-25 | Configurar CORS | TSK25-T1 | Arranque de la API | Registro de servicios, CORS y Scalar en `Program.cs` (`2e316a2`). | 2 | Yauri Barrios, Antony | Done |
 | TSK-05 | Configuración Base de Datos | TSK05-T1 | Contenedores | Dockerfile y docker compose para entorno local y producción (`5f50691`). | 2 | Yauri Barrios, Antony | Done |
 | TSK-02 | Configurar CI/CD Pipeline | TSK02-T1 | Workflow de Azure Static Web Apps | Despliegue automático del frontend desde `main` (`7fecfab`). | 2 | Yauri Barrios, Antony | Done |
@@ -2884,7 +2886,7 @@ Todas las tareas del Sprint 3 quedaron integradas en `main` (Web App y Landing P
 | `compucare-website` | `feature/app-navigation` | `76cd0f7` | `feat: link the landing page to the published web application.` | 2026-11-15 |
 | `compucare-website` | `main` | `1b9026d` | `feat: embed About-the-Product video on landing page` | 2026-11-15 |
 
-Releases de la Entrega 3 (15/11/2026), publicados por Yauri Barrios, Antony: RESTful API v1.0, Web App v2.0, Landing Page v3.0 e informe v3.0.
+Releases de la Entrega 3 (15/11/2026), publicados por Yauri Barrios, Antony: RESTful API v1.0.0, Web App v2.0.0, Landing Page v3.0.0 e informe v3.0.0.
 
 #### 5.2.3.5. Execution Evidence for Sprint Review
 
@@ -2899,7 +2901,43 @@ Las pruebas se realizaron sobre las URL públicas con las cuentas y datos de pru
 | Aislamiento entre empresas | `gerencia@andina.pe` consulta equipos y tickets | No ve datos de la otra empresa; un empleado que asigna técnicos recibe `403` |
 | Idiomas | Cambiar la interfaz a ES/EN | Textos y errores de la API en el idioma elegido |
 
-**Capturas por insertar:** inicio de sesión por rol, flujo del ticket, error `409` en Scalar y Dashboard con la alerta del 80%.
+Las capturas siguientes se tomaron con la Web App y la RESTful API de los repositorios ejecutadas en un entorno local (MySQL en Docker), con datos de prueba: la empresa de demostración tiene el plan Básico (4 h), tres tickets y una cotización.
+
+<p align="center">
+  <img src="./assets/evidencias/s3-login.png" alt="Inicio de sesión de CompuCare en español" width="820" />
+</p>
+
+<p align="center"><em>Inicio de sesión con selector ES/EN y el video About-the-Product.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-empleado-tickets.png" alt="Mis solicitudes del empleado" width="820" />
+</p>
+
+<p align="center"><em>Employee: sus solicitudes con los estados Pendiente de asignación, En diagnóstico y Atendido.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-admin-tickets.png" alt="Gestión de tickets del administrador de UniLink" width="820" />
+</p>
+
+<p align="center"><em>System Administrator: todas las solicitudes y la asignación de técnico al ticket #3.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-tecnico.png" alt="Mis asignaciones del técnico" width="820" />
+</p>
+
+<p align="center"><em>Technician: el ticket #2 está en diagnóstico con su cotización pendiente, por eso la acción Cerrar está bloqueada.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-scalar-409.jpg" alt="Respuesta 409 Conflict en Scalar" width="820" />
+</p>
+
+<p align="center"><em>Scalar: <code>PUT /api/v1/tickets/2/diagnosis</code> con la cotización pendiente responde <code>409 Conflict</code> con el mensaje en español.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-dashboard.png" alt="Panel de la empresa con la alerta de horas" width="820" />
+</p>
+
+<p align="center"><em>Administrator: tras cerrar el ticket #1 con 3,5 h, el panel alerta que se consumió el 88 % de la bolsa de horas (umbral del 80 %).</em></p>
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
@@ -2969,7 +3007,7 @@ Respuesta `201 Created`: el ticket con `status` **Pendiente de Asignación** y s
 | :--- | :--- | :--- | :--- |
 | Tecnología | HTML, CSS y JavaScript | Vue 3 + Vite | ASP.NET Core (.NET 10) + MySQL |
 | Hosting | GitHub Pages | Azure Static Web Apps | Azure App Service (contenedor Docker) |
-| Release | v3.0 | v2.0 | v1.0 |
+| Release | v3.0.0 | v2.0.0 | v1.0.0 |
 | Rama de origen | `main` | `main` | `main` |
 | Automatización | Despliegue de GitHub Pages | Workflow de Azure Static Web Apps (`7fecfab`) | Imagen definida en `Dockerfile` y `docker-compose.prod.yml` |
 | URL pública | [Landing Page](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/) | [Web App](https://white-hill-0d2509f1e.6.azurestaticapps.net) | [API (`GET /plans`)](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/api/v1/plans) · [Scalar](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/scalar/v1) |
@@ -2977,7 +3015,29 @@ Respuesta `201 Created`: el ticket con `status` **Pendiente de Asignación** y s
 
 La Web App lee la URL de la API desde `VITE_UNILINK_API_URL` (`.env.production`) y Azure Static Web Apps aplica una regla de reescritura para que las rutas de la SPA funcionen al recargar.
 
-**Capturas por insertar:** recursos en el portal de Azure y ejecución del workflow de GitHub Actions.
+<p align="center">
+  <img src="./assets/evidencias/s3-actions-webapp.png" alt="Workflow de Azure Static Web Apps en GitHub Actions" width="820" />
+</p>
+
+<p align="center"><em>GitHub Actions: el workflow <em>Azure Static Web Apps CI/CD</em> compila y publica la Web App en cada push a <code>dev</code>.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-actions-landing.png" alt="Despliegue de GitHub Pages de la Landing Page" width="820" />
+</p>
+
+<p align="center"><em>GitHub Actions: <em>pages build and deployment</em> publica la Landing Page en GitHub Pages.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-webapp-azure.png" alt="Web App publicada en Azure Static Web Apps" width="820" />
+</p>
+
+<p align="center"><em>Web App publicada en Azure Static Web Apps (idioma inicial: inglés).</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-api-azure.png" alt="Documentación Scalar de la API publicada en Azure App Service" width="820" />
+</p>
+
+<p align="center"><em>RESTful API publicada en Azure App Service, con su documentación en Scalar.</em></p>
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
@@ -3024,7 +3084,7 @@ El Sprint 4 (16/11/2026 – 01/12/2026) corresponde a la **Entrega 4 (TB2)**, la
 | **Location** | Aula de la UPC, reunión presencial del equipo durante la clase (ver la foto de la sección Video About-the-Team) |
 | **Prepared By** | Yauri Barrios, Antony David |
 | **Attendees** | Okuhama Diaz, Matthew; Miranda Romero, Sergio; Yauri Barrios, Antony; Diaz Caruzo, Edgard |
-| **Sprint 3 Review Summary** | Se publicaron la RESTful API v1.0, la Web App v2.0 y la Landing Page v3.0 enlazada a la aplicación. Los pagos de planes y cotizaciones seguían siendo simulados (titular y cuatro dígitos). |
+| **Sprint 3 Review Summary** | Se publicaron la RESTful API v1.0.0, la Web App v2.0.0 y la Landing Page v3.0.0 enlazada a la aplicación. Los pagos de planes y cotizaciones seguían siendo simulados (titular y cuatro dígitos). |
 | **Sprint 3 Retrospective Summary** | Repartir los commits entre todos los integrantes, documentar mejor los endpoints y mantener el informe alineado con lo implementado. |
 | **Sprint 4 Goal** | **Nuestro enfoque** es cobrar los planes y las cotizaciones aprobadas con una pasarela de pagos real en modo de prueba. **Creemos que aporta** un flujo de pago verificable y seguro, sin que CompuCare reciba datos de tarjeta. **Lo confirmaremos cuando** un administrador pague un plan y una cotización con una tarjeta de prueba de Stripe y reciba el identificador del pago como comprobante. |
 | **Sprint 4 Velocity** | 26 Story Points |
@@ -3043,7 +3103,7 @@ El Sprint 4 (16/11/2026 – 01/12/2026) corresponde a la **Entrega 4 (TB2)**, la
 
 #### 5.2.4.3. Sprint Backlog 4
 
-Las tareas del Sprint 4 están integradas en las ramas `dev` (Web App) y `develop` (RESTful API) y publicadas en Azure; su estado es **Done**. Las estimaciones son referenciales y deben validarse con el equipo.
+Las tareas del Sprint 4 están integradas en las ramas `dev` (Web App) y `develop` (RESTful API) y publicadas en Azure; su estado es **Done**.
 
 | Sprint # | Sprint 4 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -3078,7 +3138,7 @@ La primera versión de la pasarela, con Culqi, también quedó registrada en los
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
-Las pruebas se hicieron primero en un entorno local con Docker (API v2.0 y MySQL) y luego en la versión publicada en Azure, con las cuentas del Anexo G y las tarjetas de prueba del Anexo H.
+Las pruebas se hicieron primero en un entorno local con Docker (API v2.0.0 y MySQL) y luego en la versión publicada en Azure, con las cuentas del Anexo G y las tarjetas de prueba del Anexo H.
 
 | Prueba | Procedimiento | Resultado |
 | :--- | :--- | :--- |
@@ -3090,7 +3150,31 @@ Las pruebas se hicieron primero en un entorno local con Docker (API v2.0 y MySQL
 | Pago sin tarjeta | Pagar sin PaymentMethod | `400 Bad Request` |
 | Versión publicada | Pagar una cotización aprobada en la Web App de Azure con la tarjeta 4242 4242 4242 4242 | Pago aprobado (verificado por el equipo el 30/11/2026) |
 
-**Capturas por insertar:** campo de tarjeta de Stripe abierto desde CompuCare, cotización **Pagada** con su comprobante `pi_...` y el pago en el Dashboard de Stripe (modo test).
+Capturas del flujo de pago tomadas en el entorno local de prueba:
+
+<p align="center">
+  <img src="./assets/evidencias/s4-cotizacion-pendiente.png" alt="Cotización pendiente de aprobación" width="820" />
+</p>
+
+<p align="center"><em>La cotización #1 del ticket #2 espera la aprobación del administrador.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s4-aprobar-cotizacion.png" alt="Confirmación para aprobar la cotización" width="820" />
+</p>
+
+<p align="center"><em>Confirmación antes de aprobar la cotización por S/ 280.00.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s4-pago-stripe.png" alt="Diálogo de pago con Stripe en modo test" width="820" />
+</p>
+
+<p align="center"><em>Cotización aprobada: el diálogo indica el pago con Stripe en modo test y las tarjetas de prueba permitidas.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s4-campo-tarjeta.png" alt="Campo de tarjeta de Stripe" width="820" />
+</p>
+
+<p align="center"><em>Campo de tarjeta de Stripe.js abierto desde CompuCare; los datos de la tarjeta solo viajan a Stripe.</em></p>
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
@@ -3354,8 +3438,13 @@ Las filas 01 a 05 provienen de la primera ronda de entrevistas; las filas 06 a 1
 El video **About-the-Product** es una presentación comercial dirigida a nuestros clientes objetivo. Explicamos de manera dinámica la propuesta de valor de CompuCare, mostrando escenarios reales donde las computadoras fallan y cómo nuestra plataforma soluciona el problema.
 
 * **YouTube:** [Ver video About-the-Product](https://www.youtube.com/watch?v=krseuLSyXZ0). Está incrustado en la [Landing Page](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/) y en el inicio de sesión de la [Web App](https://white-hill-0d2509f1e.6.azurestaticapps.net/login).
-* **Versión del Sprint 3:** [YouTube](https://www.youtube.com/watch?v=J7qtlBXiPPU) · [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b331_upc_edu_pe/IQDaVwYXppZTSJHClPgwihfPAX5ZongrVbw9te94JkRtYW4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bpdTsJ).
-* **Duración y captura representativa:** pendientes de incorporar.
+* **Duración:** 2:33 min.
+* **Versión del Sprint 3:** [YouTube](https://www.youtube.com/watch?v=J7qtlBXiPPU) (5:12 min).
+
+<p align="center">
+  <img src="./assets/about-the-product.jpg" alt="Captura del video About-the-Product: Landing Page de CompuCare con los planes Básico, Empresarial e Integral" width="560" />
+</p>
+
 ---
 
 # Conclusiones
@@ -3427,7 +3516,37 @@ Web App: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webap
 Versión del Sprint 2: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app-old/pull/5
 
 **Anexo D. Pruebas funcionales**  
-[Insertar capturas: creación de tickets, asignación, intervención, cotización y compilación]
+Capturas del entorno local de prueba (creación del ticket, asignación, cotización e intervención) y de la compilación en GitHub Actions.
+
+<p align="center">
+  <img src="./assets/evidencias/anx-crear-ticket.png" alt="Formulario para reportar una falla" width="760" />
+</p>
+
+<p align="center"><em>Creación de ticket: el empleado elige el equipo, la categoría y describe la falla.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-admin-tickets.png" alt="Asignación de técnico" width="760" />
+</p>
+
+<p align="center"><em>Asignación: el administrador de UniLink elige el técnico del ticket pendiente.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/anx-cotizar.png" alt="Formulario de cotización de repuestos" width="760" />
+</p>
+
+<p align="center"><em>Cotización: el técnico registra los repuestos y su costo.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/anx-intervencion.png" alt="Informe técnico del ticket" width="760" />
+</p>
+
+<p align="center"><em>Intervención: con la cotización aprobada, el técnico registra el diagnóstico, el trabajo y las horas.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-actions-webapp.png" alt="Compilación de la Web App en GitHub Actions" width="760" />
+</p>
+
+<p align="center"><em>Compilación: el job <em>Build and Deploy</em> de la Web App termina con éxito.</em></p>
 
 **Anexo E. Despliegue**  
 Landing Page: https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/  
