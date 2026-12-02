@@ -57,35 +57,25 @@ Proyecto<br>
 
 El trabajo colaborativo se documenta a partir del historial de los cuatro repositorios de la organización **upc-pre-202620-1asi0730-8093-UniLink** en GitHub: ramas de trabajo, commits y Pull Requests.
 
-**Método.** Las cifras corresponden a *Insights → Contributors* de GitHub al cierre del TB2, en la rama por defecto (`main`) de cada repositorio, e incluyen los commits del informe final integrados con el PR #29: [Landing Page](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/graphs/contributors), [Web Application](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/graphs/contributors), [RESTful API](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/graphs/contributors) e [Informe](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/graphs/contributors). GitHub no cuenta los commits de merge. Cuentas de GitHub: `@KazeKesh` es Yauri Barrios, Antony; `@okudiaz124`, Okuhama Diaz, Matthew; `@SergioM1r` y `@dym4njiroo` (en el informe), Miranda Romero, Sergio, y `@Dan-trax`, Diaz Caruzo, Edgard. No se cuentan los commits de personas que ya no integran el equipo (`@AldairRamos13` y `@LEFEROX`).
+**Método.** Las capturas corresponden a *Insights → Contributors* de GitHub (periodo *Last 3 months*, que cubre todo el desarrollo) al cierre del TB2, en la rama por defecto (`main`) de cada repositorio, e incluyen los commits del informe final integrados con el PR #29: [Landing Page](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/graphs/contributors), [Web Application](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/graphs/contributors), [RESTful API](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/graphs/contributors) e [Informe](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/graphs/contributors). GitHub no cuenta los commits de merge. Cuentas de GitHub: `@KazeKesh` es Yauri Barrios, Antony; `@okudiaz124`, Okuhama Diaz, Matthew; `@SergioM1r` y `@dym4njiroo` (en el informe), Miranda Romero, Sergio, y `@Dan-trax`, Diaz Caruzo, Edgard. En las capturas también aparecen `@AldairRamos13` y `@LEFEROX`, personas que ya no integran el equipo.
 
-### Commits por integrante y repositorio
+### Insights → Contributors por repositorio
 
-| Integrante | Landing Page | Web Application | RESTful API | Informe | Total |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Okuhama Diaz, Matthew | 7 | 12 | 14 | 55 | **88** |
-| Yauri Barrios, Antony | 2 | 29 | 18 | 38 | **87** |
-| Miranda Romero, Sergio | 2 | 12 | 10 | 13 | **37** |
-| Diaz Caruzo, Edgard | 8 | 9 | 11 | 6 | **34** |
-| **Total** | **19** | **62** | **53** | **112** | **246** |
+**Landing Page** (`compucare-website`)
 
-### Líneas agregadas / eliminadas por integrante
+![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
 
-| Integrante | Landing Page | Web Application | RESTful API | Informe |
-| :--- | :---: | :---: | :---: | :---: |
-| Okuhama Diaz, Matthew | +610 / −13 | +4 694 / −3 | +3 037 / −0 | +1 906 / −543 |
-| Yauri Barrios, Antony | +19 / −16 | +6 030 / −279 | +4 147 / −184 | +1 489 / −478 |
-| Miranda Romero, Sergio | +11 / −1 | +3 165 / −0 | +5 599 / −0 | +128 / −24 |
-| Diaz Caruzo, Edgard | +22 / −10 | +1 305 / −15 | +219 / −8 | +284 / −26 |
+**Web Application** (`compucare-webapp`)
 
-### Commits por entrega (todos los repositorios)
+![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
 
-| Integrante | AV1 (Sprint 1) | TB1 (Sprint 2) | AV2 (Sprint 3) | TB2 (Sprint 4) | Total |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Okuhama Diaz, Matthew | 33 | 3 | 19 | 33 | **88** |
-| Yauri Barrios, Antony | 8 | 3 | 6 | 70 | **87** |
-| Miranda Romero, Sergio | 5 | 2 | 6 | 24 | **37** |
-| Diaz Caruzo, Edgard | — | — | — | 34 | **34** |
+**RESTful API** (`compucare-platform`)
+
+![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+
+**Informe** (`compucare-report`)
+
+![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
 
 ### Pull Requests verificables
 
@@ -108,7 +98,7 @@ El trabajo colaborativo se documenta a partir del historial de los cuatro reposi
 | [PR #21](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/pull/21) | Informe | Okuhama Diaz, Matthew | Documentación del Sprint 2, conclusiones y anexos |
 | [PR #29](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/pull/29) | Informe | Los cuatro integrantes | Informe final del TB2: perfiles, modelos por *Bounded Context*, Sprints 3 y 4, entrevistas de validación y anexos |
 
-**Observación:** los cuatro integrantes registran commits en los cuatro repositorios. En el informe, cada integrante documentó su propio perfil, su entrevista de validación y las secciones de los *Bounded Contexts* y sprints que lideró. Las capturas de *Insights → Contributors* de cada repositorio se adjuntan en el Anexo F.
+**Observación:** los cuatro integrantes registran commits en los cuatro repositorios. En el informe, cada integrante documentó su propio perfil, su entrevista de validación y las secciones de los *Bounded Contexts* y sprints que lideró. Los enlaces a *Insights → Contributors* de cada repositorio también se listan en el Anexo F.
 
 ---
 
@@ -2578,7 +2568,23 @@ El repositorio del Landing Page se publicó en **GitHub Pages** a partir de la r
 * URL pública: [https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/)
 
 ##### 5.2.1.8. Team Collaboration Insights during Sprint
-*(Placeholder: Insertar captura de los "Insights / Contributors" de GitHub mostrando el gráfico de commits del equipo)*.
+Capturas de *Insights → Contributors* de los repositorios del proyecto:
+
+**Landing Page** (`compucare-website`)
+
+![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+
+**Web Application** (`compucare-webapp`)
+
+![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+
+**RESTful API** (`compucare-platform`)
+
+![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+
+**Informe** (`compucare-report`)
+
+![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
 
 ---
 
@@ -2775,7 +2781,23 @@ También se identificó una dificultad de integración derivada de repositorios 
 
 Esta experiencia reforzó buenas prácticas de colaboración: mantener ramas actualizadas, preservar respaldos locales, hacer revisiones antes de fusionar, ejecutar pruebas de compilación y separar los cambios de desarrollo de las configuraciones y datos de demostración.
 
-**Evidencia pendiente:** capturas del historial de Pull Requests, contribuciones por integrante y comentarios de revisión.
+Capturas de *Insights → Contributors* de los repositorios del proyecto:
+
+**Landing Page** (`compucare-website`)
+
+![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+
+**Web Application** (`compucare-webapp`)
+
+![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+
+**RESTful API** (`compucare-platform`)
+
+![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+
+**Informe** (`compucare-report`)
+
+![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
 
 ---
 
@@ -2976,9 +2998,25 @@ La Web App lee la URL de la API desde `VITE_UNILINK_API_URL` (`.env.production`)
 | Yauri Barrios, Antony | 1 | 19 | 38 | 5 | 63 |
 | Miranda Romero, Sergio | 0 | 0 | 8 | 6 | 14 |
 
-El backend se organizó con una rama `feature/*` por *Bounded Context* (`feature/iam`, `feature/companies`, `feature/service-requests`, `feature/subscriptions`, `feature/quotations` y `feature/notifications`) que se fusionó en `develop` y luego en `main` con el release v1.0. En la Web App, las vistas de BC01, BC02, BC03 y BC05 se entregaron como *handoff* para revisión entre pares (`chore(team-bc0X)`), antes de su traducción e integración.
+El backend se organizó con una rama `feature/*` por *Bounded Context* (`feature/iam`, `feature/companies`, `feature/service-requests`, `feature/subscriptions`, `feature/quotations` y `feature/notifications`) que se fusionó en `develop` y luego en `main` con el release v1.0.0. En la Web App, las vistas de BC01, BC02, BC03 y BC05 se entregaron como *handoff* para revisión entre pares (`chore(team-bc0X)`), antes de su traducción e integración.
 
-**Capturas por insertar:** *Insights → Contributors* de `compucare-platform-old` y `compucare-web-app-old` para el periodo del sprint.
+Capturas de *Insights → Contributors* de los repositorios del proyecto:
+
+**Landing Page** (`compucare-website`)
+
+![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+
+**Web Application** (`compucare-webapp`)
+
+![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+
+**RESTful API** (`compucare-platform`)
+
+![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+
+**Informe** (`compucare-report`)
+
+![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
 
 ---
 
@@ -3115,16 +3153,23 @@ La base de datos MySQL no requirió migraciones nuevas: el esquema es el mismo d
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-En el Sprint 4 (TB2) los cuatro integrantes registraron commits en `compucare-webapp`, `compucare-platform`, `compucare-website` y `compucare-report`, mediante ramas `feature/*` fusionadas con Pull Requests. Diaz Caruzo, Edgard aportó las piezas de la pasarela de pagos y las mejoras de la Landing Page; Miranda Romero, Sergio, el nuevo video About-the-Product, y Yauri Barrios, Antony, el cambio de proveedor a Stripe y la publicación en Azure. En el informe, las secciones se registraron en la rama `docs/final-report`, integrada con el PR #29; Yauri Barrios, Antony subió también las secciones de Miranda Romero, Sergio. Cifras de *Insights → Contributors* al cierre del TB2:
+En el Sprint 4 (TB2) los cuatro integrantes registraron commits en `compucare-webapp`, `compucare-platform`, `compucare-website` y `compucare-report`, mediante ramas `feature/*` fusionadas con Pull Requests. Diaz Caruzo, Edgard aportó las piezas de la pasarela de pagos y las mejoras de la Landing Page; Miranda Romero, Sergio, el nuevo video About-the-Product, y Yauri Barrios, Antony, el cambio de proveedor a Stripe y la publicación en Azure. En el informe, las secciones se registraron en la rama `docs/final-report`, integrada con el PR #29; Yauri Barrios, Antony subió también las secciones de Miranda Romero, Sergio. Capturas de *Insights → Contributors* al cierre del TB2:
 
-| Integrante | Landing Page | Web Application | RESTful API | Informe | Total TB2 |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Okuhama Diaz, Matthew | 0 | 12 | 14 | 7 | 33 |
-| Yauri Barrios, Antony | 1 | 29 | 18 | 22 | 70 |
-| Miranda Romero, Sergio | 2 | 12 | 10 | 0 | 24 |
-| Diaz Caruzo, Edgard | 8 | 9 | 11 | 6 | 34 |
+**Landing Page** (`compucare-website`)
 
-**Capturas por insertar:** *Insights → Contributors* de `compucare-webapp`, `compucare-platform`, `compucare-website` y `compucare-report`.
+![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+
+**Web Application** (`compucare-webapp`)
+
+![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+
+**RESTful API** (`compucare-platform`)
+
+![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+
+**Informe** (`compucare-report`)
+
+![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
 
 ---
 
@@ -3402,7 +3447,22 @@ Documentación de la API (Scalar): https://compucare-platform-f0brhkh5eff7b5d4.w
 
 **Anexo F. Colaboración**  
 *Insights → Contributors* de los cuatro repositorios: [Landing Page](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/graphs/contributors) · [Web Application](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/graphs/contributors) · [RESTful API](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/graphs/contributors) · [Informe](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/graphs/contributors)  
-[Insertar capturas de *Insights → Contributors* de los cuatro repositorios y de los Pull Requests revisados]
+
+**Landing Page** (`compucare-website`)
+
+![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+
+**Web Application** (`compucare-webapp`)
+
+![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+
+**RESTful API** (`compucare-platform`)
+
+![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+
+**Informe** (`compucare-report`)
+
+![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
 
 **Anexo G. Usuarios de prueba por segmento**  
 Todas las cuentas son ficticias y existen en la base de datos de Azure usada por la versión publicada ([Web App](https://white-hill-0d2509f1e.6.azurestaticapps.net)). Contraseña común: `Demo-i5kXZpR9aB!`.
