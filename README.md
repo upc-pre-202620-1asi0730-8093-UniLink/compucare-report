@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="./assets/upc-logo.png" alt="Logo de la Universidad Peruana de Ciencias Aplicadas" width="65" />
+<img src="./assets/upc-logo.png" alt="Logo de la Universidad Peruana de Ciencias Aplicadas" width="90" />
 
-<p><strong>Universidad Peruana de Ciencias Aplicadas</strong><br>
-<strong>Carrera de Ingeniería de Software</strong></p>
+<p>Universidad Peruana de Ciencias Aplicadas<br>
+Carrera de Ingeniería de Software</p>
 
 <p><strong>1ASI0730</strong><br>
 <strong>Aplicaciones Web</strong><br>
 NRC<br>
 <strong>8093</strong></p>
 
-<h2>Informe del Trabajo Final</h2>
+<h3>Informe del Trabajo Final</h3>
 
 <p>Docente<br>
 <strong>Bautista Ubillús, Efrain Ricardo</strong></p>
@@ -20,14 +20,23 @@ NRC<br>
 Proyecto<br>
 <strong>CompuCare</strong></p>
 
-<p><strong>Integrantes</strong><br>
-Okuhama Diaz, Matthew Shinko — u202419311<br>
-Yauri Barrios, Antony David — u202214499<br>
-Miranda Romero, Sergio Luis — u20231B331<br>
-Diaz Caruzo, Edgard Daniel — u202323911</p>
+<p><strong>Integrantes</strong></p>
 
-<p><strong>Período 202620</strong><br>
-<strong>Noviembre de 2026</strong></p>
+<table>
+<thead>
+<tr><th align="left">Código</th><th align="left">Apellidos y Nombres</th></tr>
+</thead>
+<tbody>
+<tr><td>u202419311</td><td>Okuhama Diaz, Matthew Shinko</td></tr>
+<tr><td>u202214499</td><td>Yauri Barrios, Antony David</td></tr>
+<tr><td>u20231B331</td><td>Miranda Romero, Sergio Luis</td></tr>
+<tr><td>u202323911</td><td>Diaz Caruzo, Edgard Daniel</td></tr>
+</tbody>
+</table>
+
+<p><strong>Período 202620</strong></p>
+
+<p><strong>Diciembre 2026</strong></p>
 
 </div>
 
