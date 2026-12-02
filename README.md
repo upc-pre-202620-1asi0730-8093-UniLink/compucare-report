@@ -1068,7 +1068,7 @@ Se ordenaron los eventos siguiendo tres escenarios representativos. En el **fluj
 | :--- | :--- |
 | Atención correctiva | Falla reportada → Ticket registrado → Técnico asignado → Diagnóstico iniciado → Atención registrada |
 | Suscripción | Empresa registrada → Plan seleccionado → Suscripción activada → Cobertura consultada → Horas consumidas |
-| Servicio adicional | Diagnóstico realizado → Cotización generada → Aprobación o rechazo → Pago simulado cuando corresponda |
+| Servicio adicional | Diagnóstico realizado → Cotización generada → Aprobación o rechazo → Pago con Stripe en modo test cuando corresponda |
 
 La espera de aprobación de cotizaciones y los límites de cobertura son puntos de decisión del proceso, no simples elementos de interfaz.
 
@@ -1087,7 +1087,7 @@ En esta fase se distinguen actores, comandos y reglas que desencadenan los event
 | Técnico | Generar cotización | Debe estar asignado al ticket | Cotización generada |
 | Administrador empresarial | Aprobar/rechazar cotización | Debe pertenecer a su empresa y estar pendiente | Cotización resuelta |
 
-**Punto de mejora identificado:** el servidor de demostración no impide cerrar una solicitud solo por existir una cotización todavía pendiente; esa validación de negocio debe definirse y probarse antes del backend definitivo.
+**Regla de negocio identificada:** una solicitud no puede cerrarse mientras su cotización esté pendiente o rechazada. El servidor de demostración del Sprint 2 no la aplicaba; la RESTful API la aplica desde el Sprint 3 y responde `409 Conflict` (ver 5.2.3.5).
 
 <img src="assets/Capitulo II/big-picture-assets/big-picture-event-storming-CLOSE.PNG" />
 
@@ -1102,6 +1102,7 @@ El resultado conceptual se organiza de acuerdo con los *Bounded Contexts* y sus 
 | **Supporting** | **BC02 — Companies and Equipment** | Empresas, empleados vinculados, equipos y ubicaciones |
 | **Supporting** | **BC05 — Quotations and Payments** | Cotizaciones de servicios adicionales y pagos con la pasarela Stripe en modo test |
 | **Generic** | **BC01 — Identity and Access** | Identidad, autenticación, autorización y recuperación de acceso |
+| **Generic** | **Notifications** | Avisos internos que BC04 y BC05 generan para los usuarios |
 
 Esta clasificación expresa la diferenciación de negocio: la atención técnica y su cobertura por suscripción constituyen el núcleo del servicio. No modifica los códigos BC ni los identificadores de historias.
 
@@ -1111,23 +1112,32 @@ Esta clasificación expresa la diferenciación de negocio: la atención técnica
 
 El *Ubiquitous Language* reúne los términos que el equipo debe utilizar consistentemente en los modelos, conversaciones, historias de usuario y código.
 
-| Término | Significado dentro de CompuCare | Contexto |
+| Term | Significado dentro de CompuCare | Bounded Context |
 | :--- | :--- | :--- |
-| Empresa suscriptora (*Company*) | Organización que contrata soporte y registra sus equipos | BC02 |
-| Responsable empresarial (*Company Manager*) | Usuario autorizado para gestionar la empresa y aprobar gastos adicionales | BC01 / BC02 |
-| Empleado (*Employee*) | Persona de la empresa que utiliza un equipo y registra incidencias | BC01 / BC02 |
-| Equipo (*Equipment*) | Activo informático identificado, registrado y asociado con una empresa | BC02 |
-| Ubicación (*Location*) | Sede o escritorio donde está instalado un equipo | BC02 |
-| Plan (*Plan*) | Oferta de cobertura, horas y mantenimientos preventivos | BC03 |
-| Suscripción (*Subscription*) | Contratación de un plan por una empresa durante un período | BC03 |
-| Bolsa de horas (*Support Hours*) | Cantidad mensual de horas de soporte incluidas en el plan | BC03 |
-| Ticket (*Service Request*) | Solicitud de atención relacionada con una incidencia o equipo | BC04 |
-| Asignación (*Assignment*) | Vínculo entre un ticket y el técnico responsable | BC04 |
-| Diagnóstico (*Diagnosis*) | Resultado técnico de la evaluación de la falla | BC04 |
-| Intervención (*Work Log*) | Registro del trabajo realizado y tiempo empleado | BC04 |
-| Cotización (*Quotation*) | Propuesta de cobro por repuestos o servicios adicionales | BC05 |
-| Aprobación (*Approval*) | Decisión del responsable empresarial sobre una cotización | BC05 |
-| Pago en modo test (*Test-mode Payment*) | Cobro con una tarjeta de prueba en la pasarela Stripe en modo test (llaves `pk_test_` / `sk_test_`), sin transacción bancaria real | BC05 |
+| **User** | Cuenta de acceso a la plataforma, identificada por su correo y con un único rol. | BC01 Identity and Access |
+| **Administrator** | Cuenta principal de la empresa, creada al registrarla en CompuCare. Gestiona equipos, ubicaciones y empleados, y aprueba o rechaza cotizaciones. | BC01 Identity and Access |
+| **Company Manager** | Responsable de la empresa con los mismos permisos de gestión que el *Administrator*. | BC01 Identity and Access |
+| **Employee** | Persona de la empresa que usa un equipo y registra *Service Requests* cuando falla. | BC01 Identity and Access |
+| **Technician** | Técnico de UniLink que atiende solo los *Service Requests* que tiene asignados. | BC01 Identity and Access |
+| **System Administrator** | Administrador de UniLink que gestiona a los técnicos y asigna los *Service Requests*. | BC01 Identity and Access |
+| **Password Reset Token** | Código temporal enviado por correo para recuperar la contraseña. | BC01 Identity and Access |
+| **Company** | Organización que contrata un plan de soporte y registra sus equipos. | BC02 Companies and Equipment |
+| **Location** | Sede u oficina de la *Company* donde están instalados sus equipos. | BC02 Companies and Equipment |
+| **Equipment** | Computadora registrada por la *Company*; su estado es *Operational* o *InRepair*. | BC02 Companies and Equipment |
+| **Equipment Assignment** | Registro histórico de cada cambio de *Employee* responsable de un *Equipment*. | BC02 Companies and Equipment |
+| **Plan** | Oferta de soporte con precio mensual, horas de soporte y visitas preventivas incluidas. | BC03 Subscriptions and Coverage |
+| **Subscription** | Contratación de un *Plan* por una *Company*, con sus *Monthly Hours*, horas usadas y fecha de renovación. | BC03 Subscriptions and Coverage |
+| **Monthly Hours** | Horas de soporte que incluye la *Subscription* en cada periodo mensual. | BC03 Subscriptions and Coverage |
+| **Coverage Consumption** | Descuento de horas de la *Subscription* por un *Service Request* atendido. | BC03 Subscriptions and Coverage |
+| **Maintenance Visit** | Visita de mantenimiento preventivo programada sobre uno o más equipos de la *Company*. | BC03 Subscriptions and Coverage |
+| **Service Request** | Ticket que registra un *Employee* sobre un *Equipment*. Pasa por los estados *PendingAssignment*, *Assigned*, *InDiagnosis*, *Resolved* o *Cancelled*. | BC04 Service Requests |
+| **Diagnosis** | Resultado de la evaluación técnica de la falla, registrado por el *Technician*. | BC04 Service Requests |
+| **Work Hours** | Horas de trabajo que el *Technician* registra al atender un *Service Request*. | BC04 Service Requests |
+| **Timeline Entry** | Paso del historial de un *Service Request*, con su estado y fecha. | BC04 Service Requests |
+| **Quotation** | Propuesta de cobro por repuestos o servicios adicionales, formada por *Quotation Lines*. Sus estados son *Pending*, *Approved*, *Rejected* o *Paid*. | BC05 Quotations and Payments |
+| **Approval** | Decisión del *Administrator* o del *Company Manager* de aprobar o rechazar una *Quotation*. | BC05 Quotations and Payments |
+| **Test-mode Payment** | Pago de una *Quotation* con una tarjeta de prueba en la pasarela Stripe en modo test (llaves `pk_test_` / `sk_test_`), sin transacción bancaria real. | BC05 Quotations and Payments |
+| **Notification** | Mensaje interno que recibe un *User* cuando cambia algo que le concierne. | Notifications |
 
 # Capítulo III: Requirements Specification
 
@@ -1675,6 +1685,7 @@ Siguiendo las observaciones de la revisión docente, el diseño se presenta en e
 | **Supporting Domain** | **BC02 — Companies and Equipment** | Aporta el inventario de activos y el contexto empresarial necesario. |
 | **Supporting Domain** | **BC05 — Quotations and Payments** | Gestiona excepciones comerciales y los pagos con tarjeta de prueba en la pasarela Stripe (modo test). |
 | **Generic Domain** | **BC01 — Identity and Access** | Proporciona los mecanismos transversales de acceso y roles. |
+| **Generic Domain** | **Notifications** | Registra los avisos internos que consultan los usuarios: ticket asignado al técnico, alerta del 80 % de horas y cotización emitida o aprobada. |
 
 ### 4.6.1. Design-Level Event Storming
 
@@ -1716,13 +1727,13 @@ flowchart LR
     V4 --> R["Modelo de lectura: estado e historial"]
 ```
 
-**Reglas y excepciones a revisar:** un ticket cancelado no debe recibir nuevas asignaciones; el empleado solo puede reportar un equipo propio; el técnico solo actúa sobre sus asignaciones; una cotización pendiente de aprobación no debería permitir completar trabajos adicionales que dependan de dicha aprobación. Esta última regla es una mejora pendiente, no una funcionalidad verificada en la API de demostración.
+**Reglas del agregado:** un ticket cancelado no recibe nuevas asignaciones; el empleado solo puede reportar un equipo que tiene asignado; el técnico solo actúa sobre sus asignaciones; y un ticket con una cotización pendiente o rechazada no puede cerrarse. La RESTful API aplica estas reglas en `ServiceRequest` y responde `409 Conflict` cuando se incumplen.
 
 ![CompuCare Support Attention Event Storming](assets/eventstorm_atencion.svg)
 
 #### Core — Alta y renovación de suscripción (BC03)
 
-La empresa selecciona un plan, se activa la suscripción y se asigna la cobertura mensual. El consumo de horas y la reserva de mantenimientos deben reflejarse en el panel de administración. En el alcance académico los pagos son simulados.
+La empresa selecciona un plan, se activa la suscripción y se asigna la cobertura mensual. El consumo de horas y los mantenimientos agendados se muestran en el Dashboard de la empresa. El cobro del plan y de cada renovación se realiza con tarjetas de prueba en la pasarela Stripe (modo test).
 
 ![CompuCare Company Registration Event Storming](assets/eventstorm_alta.svg)
 
@@ -1746,123 +1757,93 @@ flowchart LR
     A2 --> RM["Modelo de lectura: inventario, historial y estado por tickets abiertos"]
 ```
 
-**Reglas y excepciones a revisar:** no se puede asignar un equipo a un empleado de otra empresa; un equipo no puede registrarse con un número de serie ya existente; la ubicación de un equipo debe pertenecer a la misma empresa; el estado del equipo no se edita a mano, se obtiene de sus tickets abiertos.
+**Reglas del agregado:** no se puede asignar un equipo a un empleado de otra empresa; un equipo no puede registrarse con un número de serie ya existente; la ubicación de un equipo debe pertenecer a la misma empresa; el estado del equipo no se edita a mano, se obtiene de sus tickets abiertos.
 
 #### Supporting — Cotización de servicio adicional (BC05)
 
-El técnico registra una cotización vinculada al ticket. El responsable empresarial puede aprobarla o rechazarla. El registro del pago es simulado; antes de cerrar una atención deben comprobarse las autorizaciones necesarias.
+El técnico registra una cotización vinculada al ticket. El responsable empresarial puede aprobarla o rechazarla, y paga la cotización aprobada con una tarjeta de prueba en la pasarela Stripe (modo test). El ticket solo puede cerrarse cuando su cotización está aprobada o pagada.
 
 ![CompuCare Additional Service Event Storming](assets/eventstorm_adicional.svg)
 
-**Evidencia pendiente de incorporar:** enlace al tablero colaborativo original del EventStorming, participantes y capturas del proceso de refinamiento. Los diagramas del informe representan el modelo documentado, no prueban por sí solos la realización del taller.
+El modelo parte del *Big Picture EventStorming* de la sección 2.4 y se contrastó con el código de la RESTful API: cada agregado, comando y regla de esta sección existe en `compucare-platform`.
 
 ### 4.6.2. Software Architecture Context Diagram
-El Software Architecture Context Diagram representa a CompuCare como el sistema central y muestra su interacción con los principales actores externos.
 
-Los actores identificados son:
+El diagrama de contexto (C4, nivel 1) muestra a CompuCare como el sistema central, rodeado de las personas que lo usan y de los sistemas externos con los que se integra.
 
-- **Cliente empresarial:** administra la información de su empresa y consulta los servicios contratados.
-- **Empleado:** registra solicitudes de soporte relacionadas con los equipos que utiliza.
-- **Técnico:** revisa solicitudes asignadas, registra diagnósticos y actualiza el estado de las atenciones.
-- **Administrador de CompuCare:** gestiona usuarios, técnicos, empresas, planes y operaciones generales del sistema.
-
-Todos estos actores interactúan con la plataforma web de CompuCare para realizar las operaciones correspondientes a su rol.
-The following context diagram represents the main external actors and systems that interact with CompuCare.
+- **Visitante:** conoce el servicio y los planes en la Landing Page.
+- **Administrator / Company Manager:** registra la empresa, contrata y renueva el plan, gestiona sedes, equipos y empleados, y aprueba, rechaza o paga cotizaciones.
+- **Employee:** reporta fallas de los equipos que tiene asignados y sigue el estado de sus tickets.
+- **Technician:** diagnostica y resuelve los tickets que tiene asignados y emite cotizaciones.
+- **System Administrator (UniLink):** asigna técnicos y supervisa todos los tickets y cotizaciones.
+- **Stripe (modo test):** pasarela de pagos externa para el cobro de planes, renovaciones y cotizaciones con tarjetas de prueba.
+- **Servidor de correo SMTP:** envía las contraseñas temporales y los correos de recuperación de acceso.
 
 ![CompuCare System Context Diagram](assets/c4_contexto.svg)
+
 ### 4.6.3. Software Architecture Container Diagrams
 
-El diagrama C4 de nivel 2 diferencia los **contenedores ejecutables** y los sistemas externos. En particular, la Landing Page **no** se agrupa con la aplicación Vue; se despliega de manera independiente y su llamado a la acción conduce al inicio de sesión de la Web Application.
+El diagrama de contenedores (C4, nivel 2) presenta las unidades de despliegue independientes de CompuCare y cómo se comunican. La Landing Page se publica por separado y sus llamados a la acción llevan al registro y al login de la Web Application. La Web Application y la RESTful API se organizan por los mismos *Bounded Contexts*, de modo que cada módulo del frontend consume los endpoints de su contexto en la API.
 
-| Elemento | Tecnología | Responsabilidad | Estado |
+| Contenedor o sistema | Tecnología | Responsabilidad | Despliegue |
 | :--- | :--- | :--- | :--- |
-| Landing Page | HTML5, CSS3, JavaScript | Información del servicio, precios y enlaces de acceso | Implementada en `compucare-website` y publicada en [GitHub Pages](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/) |
-| Frontend Web Application | Vue 3, Vite, JavaScript, Pinia, PrimeVue | Interfaz de los distintos roles y flujos de los BC | Implementada en `compucare-webapp` y publicada en [Azure Static Web Apps](https://white-hill-0d2509f1e.6.azurestaticapps.net) |
-| RESTful Web Services | ASP.NET Core 10, C# 14 | Controladores, casos de uso y reglas de dominio de los siete *Bounded Contexts* | Implementada en `compucare-platform` y publicada en [Azure App Service](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/scalar/v1) |
-| Base de datos relacional | MySQL mediante EF Core | Almacenamiento persistente de empresas, equipos, tickets, coberturas y pagos simulados | Implementada; la cadena de conexión se inyecta por variable de entorno |
-| Servicio externo de notificaciones | Servicio de correo o API de terceros | Entrega de notificaciones y recuperación de acceso | Integración propuesta; hoy las notificaciones son internas (BC Notifications) |
-| Servidor de demostración | Node.js, JSON Server y `db.json` | Pruebas locales del frontend durante el desarrollo | Apoyo local; la versión publicada consume la API ASP.NET Core |
+| Landing Page | HTML5, CSS3, JavaScript | Información del servicio, planes, video About-the-Product y enlaces de acceso | [GitHub Pages](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/) (`compucare-website`) |
+| Web Application | Vue 3, Vite, JavaScript, Pinia, PrimeVue | Módulos `iam`, `equipment`, `subscriptions`, `service-requests` y `quotations`, uno por *Bounded Context*, más `shared` | [Azure Static Web Apps](https://white-hill-0d2509f1e.6.azurestaticapps.net) (`compucare-webapp`) |
+| RESTful API | ASP.NET Core 10, C# 14, EF Core | Seis *Bounded Contexts* (BC01 a BC05 y Notifications) más el núcleo compartido `Shared` | [Azure App Service](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/scalar/v1) (`compucare-platform`) |
+| Base de datos | MySQL mediante EF Core | Persistencia de los agregados de cada *Bounded Context* | Azure; la cadena de conexión se inyecta por variable de entorno |
+| Pasarela de pagos Stripe | Stripe.js y API de PaymentIntents en modo test | Cobro de planes, renovaciones y cotizaciones con tarjetas de prueba | Servicio externo; llaves `pk_test_` / `sk_test_`, sin almacenar datos de tarjeta |
+| Servidor de correo SMTP | SMTP (`System.Net.Mail`) | Contraseñas temporales y recuperación de acceso | Servicio externo usado por `EmailService` en BC01 |
 
-La comunicación entre la SPA y la API se realiza por HTTPS y JSON. El navegador no debe conectarse directamente a la base de datos. El sistema de correo es externo a CompuCare. La API ASP.NET Core ya está implementada y publicada en Azure, por lo que la tabla refleja el estado desplegado de cada contenedor.
+La Web Application se comunica con la RESTful API por HTTPS con JSON y un token JWT; el navegador nunca accede a la base de datos. Stripe.js crea en el navegador el PaymentMethod de prueba y la API confirma el cobro con la llave secreta de prueba.
 
 ![CompuCare Container Diagram](assets/c4_contenedores.svg)
 
 ### 4.6.4. Software Architecture Components Diagrams
 
-Un C4 de nivel 3 descompone **un contenedor específico** en componentes y explica sus responsabilidades. Se describen los componentes del frontend Vue y los de la API ASP.NET Core, que implementa esta estructura por *Bounded Context* en el repositorio `compucare-platform`.
+Los diagramas de componentes (C4, nivel 3) descomponen cada contenedor. En la RESTful API se presenta un diagrama por *Bounded Context*, en orden **Core → Supporting → Generic**. Todos siguen las mismas capas DDD del repositorio `compucare-platform`:
 
-#### Frontend Web Application — contenedor implementado
+- **Interfaces:** controladores REST y la fachada ACL (`I…ContextFacade`) que el contexto expone a los demás.
+- **Application:** servicios de comandos y de consultas, y los servicios de salida (`External…Service`) que consumen la fachada de otro contexto.
+- **Domain:** agregados, entidades y contratos de repositorio.
+- **Infrastructure:** repositorios EF Core y adaptadores de servicios externos (JWT, BCrypt, SMTP, Stripe).
 
-El frontend está organizado por los cinco *Bounded Contexts* como módulos de interfaz. Las vistas solicitan operaciones mediante clases API propias de cada módulo y un cliente HTTP compartido. La autorización efectiva deberá ser verificada siempre por el backend.
+Los contextos solo se comunican por sus fachadas ACL y guardan las referencias a otros contextos como identificadores, nunca como objetos. `Shared` aporta el `AppDbContext`, la Unidad de Trabajo, los comportamientos del mediador y el manejador global de errores.
 
-```mermaid
-flowchart LR
-    Router["Vue Router · role guards"]
-    IAM["IAM · views y store"]
-    EQ["Equipment · views"]
-    SUB["Subscriptions · views"]
-    TKT["Service Requests · views"]
-    QTE["Quotations · views"]
-    Gateway["API clients de cada BC"]
-    Axios["BaseApi · Axios"]
-    Backend["REST API"]
-    Router --> IAM
-    Router --> EQ
-    Router --> SUB
-    Router --> TKT
-    Router --> QTE
-    IAM --> Gateway
-    EQ --> Gateway
-    SUB --> Gateway
-    TKT --> Gateway
-    QTE --> Gateway
-    Gateway --> Axios
-    Axios --> Backend
-```
+#### RESTful API — BC04 Service Requests (Core)
 
-#### Landing Page — contenedor implementado
+![CompuCare BC04 Service Requests Components Diagram](assets/c4_componentes_operacion.svg)
 
-El contenedor público usa HTML, CSS y JavaScript para mostrar el servicio, las coberturas y los planes, alternar ES/EN y dirigir al usuario al login de la aplicación. Sus vistas de demostración no deben confundirse con una API de producción.
+#### RESTful API — BC03 Subscriptions and Coverage (Core)
 
-#### Backend ASP.NET Core — contenedor implementado
+![CompuCare BC03 Subscriptions and Coverage Components Diagram](assets/c4_componentes_suscripcion.svg)
 
-La API aplica DDD por BC con las capas *Interfaces*, *Application*, *Domain* e *Infrastructure*, separando la exposición HTTP de la orquestación de casos de uso, las reglas de negocio y la persistencia. Está implementada en `compucare-platform` y publicada en Azure App Service.
+#### RESTful API — BC02 Companies and Equipment (Supporting)
 
-**Core: BC04 Service Requests y BC03 Subscriptions and Coverage**
+![CompuCare BC02 Companies and Equipment Components Diagram](assets/c4_componentes_companies.svg)
 
-![CompuCare Operations Components Diagram](assets/c4_componentes_operacion.svg)
+#### RESTful API — BC05 Quotations and Payments (Supporting)
 
-![CompuCare Subscription Components Diagram](assets/c4_componentes_suscripcion.svg)
+![CompuCare BC05 Quotations and Payments Components Diagram](assets/c4_componentes_quotations.svg)
 
-**Supporting: BC02 Companies and Equipment y BC05 Quotations and Payments**
+#### RESTful API — BC01 Identity and Access (Generic)
 
-```mermaid
-flowchart TB
-    CA["Company & Equipment Controllers"] --> AH["Company/Equipment Application Handlers"]
-    AH --> AA["Company and Equipment Aggregates"]
-    AH --> AR["Company/Equipment Repository Ports"]
-    AR -. "implementa" .-> EF["EF Core Repositories"]
+![CompuCare BC01 Identity and Access Components Diagram](assets/c4_componentes_iam.svg)
 
-    CQ["Quotation Controllers"] --> QH["Quotation Application Handlers"]
-    QH --> QA["Quotation Aggregate"]
-    QH --> QR["Quotation Repository Port"]
-    QR -. "implementa" .-> QEF["EF Core Repositories"]
-    QH --> TicketPort["ServiceRequest validation port"]
-```
+#### RESTful API — Notifications (Generic)
 
-**Generic: BC01 Identity and Access**
+![CompuCare Notifications Components Diagram](assets/c4_componentes_notifications.svg)
 
-```mermaid
-flowchart TB
-    AuthC["Auth Controller"] --> AuthA["IAM Application Handlers"]
-    AuthA --> AuthD["UserAccount aggregate / access policies"]
-    AuthA --> AuthR["IUserRepository / password verification ports"]
-    AuthR -. "implementa" .-> AuthI["EF Core and secure identity adapters"]
-    AuthA --> MailPort["Notification port"]
-    MailPort -. "implementa" .-> Mail["External notification adapter"]
-```
+#### Web Application
 
-**Regla transversal de dependencia:** `Domain` no referencia `Infrastructure` ni `Interfaces`; `Application` depende de `Domain` y puertos abstractos; `Infrastructure` implementa esos puertos; `Interfaces` expone los casos de uso. Las integraciones entre BC pasan por contratos, no por acceso indiscriminado a los agregados de otro contexto.
+El frontend tiene un módulo por *Bounded Context* con las capas `presentation` (vistas y rutas), `application` (stores de Pinia) e `infrastructure` (clientes de la API sobre `BaseApi`). Vue Router aplica guardas por rol y el módulo `quotations` carga Stripe.js para crear el PaymentMethod de prueba.
+
+![CompuCare Web Application Components Diagram](assets/c4_componentes_webapp.svg)
+
+#### Landing Page
+
+El sitio estático separa el contenido (HTML y CSS responsive) de la interacción (cambio de idioma ES/EN con atributos ARIA y llamados a la acción hacia la Web Application). El video About-the-Product se incrusta desde YouTube.
+
+![CompuCare Landing Page Components Diagram](assets/c4_componentes_landing.svg)
 
 ## 4.7. Software Object-Oriented Design
 El diseño orientado a objetos de CompuCare representa las principales entidades del dominio y las relaciones existentes entre ellas.
