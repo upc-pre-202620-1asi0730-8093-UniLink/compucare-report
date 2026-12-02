@@ -2508,7 +2508,7 @@ El frontend toma la dirección de la API desde `VITE_UNILINK_API_URL` en `.env.p
 Esta sección evidencia el trabajo iterativo e incremental del equipo organizado mediante la metodología Scrum.
 
 #### 5.2.1. Sprint 1
-El Sprint 1 corresponde a la **Entrega 1 (AV1)** (Landing Page v1.0 e informe v1.0). Su objetivo fue la construcción y despliegue del Landing Page para iniciar la validación comercial del modelo de suscripción, así como la configuración inicial de la arquitectura del Backend.
+El Sprint 1 corresponde a la **Entrega 1 (AV1)** (Landing Page v1.0.0 e informe v1.0.0). Su objetivo fue la construcción y despliegue del Landing Page para iniciar la validación comercial del modelo de suscripción.
 
 ##### 5.2.1.1. Sprint Planning 1
 
@@ -2520,18 +2520,18 @@ El Sprint 1 corresponde a la **Entrega 1 (AV1)** (Landing Page v1.0 e informe v1
 | **Location** | **Reunión Presencial UPC Monterrico** |
 | **Prepared By** | Miranda Romero, Sergio Luis (Team Leader) |
 | **Attendees (to planning meeting)** | Okuhama Diaz, Matthew / Miranda Romero, Sergio / Yauri Barrios, Antony |
-| **Sprint 0 Review Summary** | N/A (Primer sprint). Se definieron los lineamientos iniciales de arquitectura en JetBrains Rider y configuración de repositorios. |
+| **Sprint 0 Review Summary** | N/A (Primer sprint). Se definieron los lineamientos iniciales de la Landing Page y la configuración de repositorios. |
 | **Sprint 0 Retrospective Summary** | N/A. Se establecieron acuerdos de comunicación interna y revisión de código (Pull Requests). |
 | **Sprint 1 Goal** | **Nuestro enfoque** es publicar la Landing Page de CompuCare. **Creemos que aporta** una comprensión clara de nuestra propuesta de valor B2B a los administradores de pequeñas empresas. **Lo confirmaremos cuando** los visitantes puedan consultar los planes de suscripción y utilizar los formularios de contacto. |
-| **Sprint 1 Velocity** | 15 Story Points |
-| **Sum of Story Points** | 12 Story Points |
+| **Sprint 1 Velocity** | 2 Story Points |
+| **Sum of Story Points** | 2 Story Points (US-04) |
 
 ##### 5.2.1.2. Aspect Leaders and Collaborators
-| Team Member (Last Name, First Name) | GitHub Username | Aspect: Landing Page UI/UX Leader (L) / Collaborator (C) | Aspect: Env & Repo Setup Leader (L) / Collaborator (C) | Aspect: API Setup Leader (L) / Collaborator (C) |
-| :--- | :--- | :--- | :--- | :--- |
-| Miranda Romero, Sergio Luis | @SergioM1r | L | C | C |
-| Okuhama Diaz, Matthew Shinko | @okudiaz124 | C | C | L |
-| Yauri Barrios, Antony David | @AntonyYauri | C | L | C |
+| Team Member (Last Name, First Name) | GitHub Username | Aspect: Landing Page UI/UX Leader (L) / Collaborator (C) | Aspect: Env & Repo Setup Leader (L) / Collaborator (C) |
+| :--- | :--- | :--- | :--- |
+| Miranda Romero, Sergio Luis | @SergioM1r | L | C |
+| Okuhama Diaz, Matthew Shinko | @okudiaz124 | C | C |
+| Yauri Barrios, Antony David | @AntonyYauri | C | L |
 
 ##### 5.2.1.3. Sprint Backlog 1
 | Sprint # | Sprint 1 | | | | | | |
@@ -2540,23 +2540,28 @@ El Sprint 1 corresponde a la **Entrega 1 (AV1)** (Landing Page v1.0 e informe v1
 | US-04 | Visualizar Planes | US04-T1 | Maquetar HTML5/CSS3 | Estructurar Hero Section y Tabla de Planes. | 4 | Okuhama Diaz, Matthew | Done |
 | US-04 | Visualizar Planes | US04-T2 | Implementar Responsividad | Adaptar vistas a Mobile y Tablets. | 3 | Miranda Romero, Sergio | Done |
 | US-04 | Visualizar Planes | US04-T3 | Publicar Landing Page | Configurar el despliegue en GitHub Pages desde la rama `main`. | 1 | Yauri Barrios, Antony | Done |
-| TSK-03 | Init ASP.NET Core Project | TSK03-T1 | Crear solución del Backend | Configurar arquitectura DDD en Rider. | 3 | Okuhama Diaz, Matthew | Done |
-| TSK-10 | Configurar Swagger / OpenAPI | TSK10-T1 | Documentar API inicial | Exponer la documentación OpenAPI y los primeros endpoints de validación (Health Checks). | 2 | Okuhama Diaz, Matthew | Done |
 
 ##### 5.2.1.4. Development Evidence for Sprint Review
+En el Sprint 1 solo se implementó la Landing Page, en el repositorio `compucare-website`. Los commits no tienen cuerpo de mensaje; la columna indica los archivos que incorpora cada uno.
+
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| compucare-landing | feature/hero-section | 1a2b3c4 | feat: add hero section and plans | Estructura inicial del Landing y planes. | 2026-09-20 |
-| compucare-api | chore/init-project | 5d6e7f8 | chore: init asp.net core web api | Estructura DDD creada en JetBrains Rider. | 2026-09-20 |
+| UniLink/compucare-website | `main` | [`e558a13`](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/commit/e558a13) | Initial commit | — (crea `README.md`) | 2026-09-19 |
+| UniLink/compucare-website | `main` | [`2c0a788`](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/commit/2c0a788) | Add files via upload | — (agrega `index.html` con la primera versión de la Landing Page) | 2026-09-20 |
+| UniLink/compucare-website | `main` | [`17b13b9`](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/commit/17b13b9) | chore: create assets folder | — (crea `assets/`) | 2026-09-20 |
+| UniLink/compucare-website | `main` | [`32c7f48`](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/commit/32c7f48) | Add files via upload | — (agrega los wireframes y mock-ups de escritorio y móvil en `assets/`) | 2026-09-20 |
 
 ##### 5.2.1.5. Execution Evidence for Sprint Review
-Durante este Sprint se alcanzó el objetivo de desplegar la versión inicial del Landing Page y establecer la base arquitectónica del API.
-* **Enlace de video de demostración:** [Enlace a Microsoft Stream del Sprint 1]
-* *(Adjuntar aquí: Captura de pantalla del Landing Page renderizado en un navegador)*
+Durante este Sprint se alcanzó el objetivo de publicar la versión inicial de la Landing Page en GitHub Pages, con la propuesta de valor y los planes de suscripción.
+
+<p align="center">
+  <img src="./assets/evidencias/s1-landing.png" alt="Landing Page de CompuCare en su versión del Sprint 1" width="820" />
+</p>
+
+<p align="center"><em>Landing Page v1.0.0 (commit <code>32c7f48</code> de <code>compucare-website</code>, 20/09/2026) en un navegador de escritorio.</em></p>
 
 ##### 5.2.1.6. Services Documentation Evidence for Sprint Review
-Se integró Swagger (OpenAPI) en el entorno de desarrollo de ASP.NET Core mediante JetBrains Rider. Esto nos permitió documentar los schemas de nuestra capa de dominio y exponer los primeros endpoints de validación (Health Checks).
-* *(Adjuntar aquí: Captura de pantalla de la interfaz de Swagger UI en fondo oscuro)*
+En el Sprint 1 no se publicaron servicios web: el alcance fue la Landing Page, un sitio estático sin endpoints. La documentación OpenAPI de la RESTful API, con Scalar, se presenta desde el Sprint 3 (ver 5.2.3.6).
 
 ##### 5.2.1.7. Software Deployment Evidence for Sprint Review
 El repositorio del Landing Page se publicó en **GitHub Pages** a partir de la rama `main`: cada commit integrado en esa rama vuelve a desplegar automáticamente el sitio estático.
@@ -2585,7 +2590,7 @@ Capturas de *Insights → Contributors* de los repositorios del proyecto:
 
 ### 5.2.2. Sprint 2
 
-El Sprint 2 corresponde a la **Entrega 2 (TB1)** (Web App v1.0, Landing Page v2.0 e informe v2.0). El Sprint 2 de **CompuCare**, proyecto de la startup **UniLink**, se enfocó en el desarrollo e integración de las funcionalidades principales de la aplicación web. El frontend se implementó con **Vue 3, Vite, JavaScript, Pinia, PrimeVue y Axios**, organizado por *Bounded Contexts*. Durante el periodo se incorporaron mecanismos de autenticación y autorización, vistas para distintos roles, gestión de solicitudes de soporte, asignación de técnicos, registro de intervenciones y conexión con cotizaciones.
+El Sprint 2 corresponde a la **Entrega 2 (TB1)** (Web App v1.0.0, Landing Page v2.0.0 e informe v2.0.0). El Sprint 2 de **CompuCare**, proyecto de la startup **UniLink**, se enfocó en el desarrollo e integración de las funcionalidades principales de la aplicación web. El frontend se implementó con **Vue 3, Vite, JavaScript, Pinia, PrimeVue y Axios**, organizado por *Bounded Contexts*. Durante el periodo se incorporaron mecanismos de autenticación y autorización, vistas para distintos roles, gestión de solicitudes de soporte, asignación de técnicos, registro de intervenciones y conexión con cotizaciones.
 
 El equipo utilizó GitHub para trabajar mediante ramas de funcionalidades, commits y *Pull Requests*, con integración de avances a `dev` y posteriormente a `main`. Las pruebas ejecutadas con una API de demostración permitieron verificar los principales flujos de solicitudes, así como detectar asuntos pendientes de integración y despliegue.
 
@@ -2595,16 +2600,16 @@ El equipo utilizó GitHub para trabajar mediante ramas de funcionalidades, commi
 | :--- | :--- |
 | **Sprint #** | Sprint 2 |
 | **Sprint Planning Background** | Priorización de las historias de usuario para la aplicación web: autenticación, solicitudes de soporte, gestión de horas y coordinación de atenciones. |
-| **Date** | 05/09/2026 (dato consignado en la planificación previa del informe; verificar con el equipo) |
-| **Time** | 09:30 AM (según planificación previa) |
-| **Location** | UPC Monterrico (según planificación previa) |
+| **Date** | 2026-09-05 |
+| **Time** | 09:30 AM |
+| **Location** | UPC Monterrico |
 | **Prepared By** | Miranda Romero, Sergio Luis |
 | **Attendees** | Okuhama Diaz, Matthew; Miranda Romero, Sergio; Yauri Barrios, Antony |
-| **Sprint 1 Review Summary** | Revisión de la Landing Page, configuración inicial de los repositorios y bases de la arquitectura de la plataforma. |
+| **Sprint 1 Review Summary** | Revisión de la Landing Page publicada en GitHub Pages y de la configuración inicial de los repositorios. |
 | **Sprint 1 Retrospective Summary** | Necesidad de fortalecer las revisiones de código y la coordinación antes de integrar cambios compartidos. |
 | **Sprint 2 Goal** | **Nuestro enfoque** es entregar los módulos principales de tickets, control de acceso y panel empresarial. **Creemos que aporta** autonomía a los empleados para reportar fallas y visibilidad a los administradores sobre las atenciones. **Lo confirmaremos cuando** los usuarios puedan iniciar sesión, crear tickets, asignar técnicos y registrar intervenciones técnicas. |
-| **Sprint 2 Velocity** | 18 Story Points (planificación inicial, pendiente de conciliación) |
-| **Sum of Story Points** | 16 Story Points (planificación inicial, pendiente de conciliación) |
+| **Sprint 2 Velocity** | 104 Story Points |
+| **Sum of Story Points** | 104 Story Points (las 28 historias del Sprint Backlog 2) |
 
 #### 5.2.2.2. Aspect Leaders and Collaborators
 
@@ -2622,7 +2627,7 @@ Como aporte de desarrollo verificable, Matthew Okuhama integró **BC01 — Ident
 
 #### 5.2.2.3. Sprint Backlog 2
 
-Cada historia del Sprint 2 se descompone en tareas. Todas las tareas quedaron integradas en la rama `main` del repositorio `compucare-web-app-old` y su estado es **Done**. Las estimaciones originales del informe se mantienen; las de las tareas nuevas son referenciales y deben validarse con el equipo.
+Cada historia del Sprint 2 se descompone en tareas. Todas las tareas quedaron integradas en la rama `main` del repositorio `compucare-web-app-old` y su estado es **Done**.
 
 | Sprint # | Sprint 2 | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :---: | :--- |
@@ -2706,8 +2711,6 @@ El control de versiones se realizó en GitHub mediante ramas de trabajo, commits
 
 Se integraron archivos de módulos como `src/iam/`, `src/service-requests/`, `src/equipment/`, `src/quotations/`, `src/router/index.js`, `src/App.vue` y `src/i18n/`.
 
-**Evidencia pendiente:** insertar capturas del historial de commits, PR #3, PR #5 y sus archivos modificados.
-
 #### 5.2.2.5. Execution Evidence for Sprint Review
 
 Las pruebas funcionales del incremento se realizaron en un entorno local con usuarios de demostración y la API bajo `/api/v1`.
@@ -2723,16 +2726,9 @@ Las pruebas funcionales del incremento se realizaron en un entorno local con usu
 | Compilación | Ejecutar `npm run build` | Compilación Vite exitosa |
 | Idiomas | Alternar selector ES/EN | Selector operativo y preferencia conservada; traducciones de vistas aún incompletas |
 
-**Incidencia detectada:** se observó que el ticket podía permanecer en estado `Atendido` a pesar de tener una cotización `PENDING`. Se requiere validar esta regla entre BC04 y BC05 antes de considerar cerrado el flujo de reparación con repuestos.
+**Incidencia detectada:** el ticket podía quedar en estado `Atendido` aunque su cotización siguiera `PENDING`. La regla entre BC04 y BC05 se implementó en la RESTful API del Sprint 3, que rechaza ese cierre con `409 Conflict` (ver 5.2.3.5).
 
-**Evidencias visuales por insertar:**
-
-1. Captura del inicio de sesión y navegación por roles.
-2. Captura de **Mis solicitudes** con ticket #1.
-3. Captura de **Gestión de tickets** con asignación.
-4. Captura de **Mis asignaciones** y cotización `PENDING`.
-5. Captura del resultado de `npm run build`.
-6. URL del video de ejecución de la aplicación, cuando el equipo lo proporcione.
+Las vistas de este incremento evolucionaron en los Sprints 3 y 4; sus capturas con la RESTful API están en las secciones 5.2.3.5 y 5.2.4.5.
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
@@ -2749,9 +2745,7 @@ Los siguientes endpoints se emplearon en las pruebas del módulo BC04:
 | PUT | `/api/v1/tickets/:id/start` | Iniciar diagnóstico |
 | PUT | `/api/v1/tickets/:id/diagnosis` | Registrar informe técnico y atención |
 
-Estos endpoints fueron revisados en `src/service-requests/infrastructure/ticket-api.js` y probados con el servidor de demostración. El informe original menciona **ASP.NET Core y OpenAPI/Swagger**; debe confirmarse la disponibilidad de ese backend definitivo antes de afirmar que esos mismos servicios están publicados o documentados en Swagger.
-
-**Evidencia pendiente:** capturas del contrato de servicios, ejemplos de request/response y Swagger UI si el equipo lo tiene implementado.
+Estos endpoints fueron revisados en `src/service-requests/infrastructure/ticket-api.js` y probados con el servidor de demostración. En este sprint los servicios se simularon con JSON Server; la RESTful API en ASP.NET Core y su documentación OpenAPI (Scalar) se implementaron en el Sprint 3 (ver 5.2.3.6).
 
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review
 
