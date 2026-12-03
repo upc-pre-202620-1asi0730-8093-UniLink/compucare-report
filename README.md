@@ -1655,7 +1655,7 @@ https://white-hill-0d2509f1e.6.azurestaticapps.net
 
 ## 4.6. Domain-Driven Software Architecture
 
-**Documento de referencia DDD:** [Mapa de contextos, agregados, capas y pruebas de aceptación](docs/ddd-architecture.md). Este documento distingue la arquitectura planeada del código actualmente implementado.
+**Documento de referencia DDD:** [Mapa de contextos, agregados, capas y pruebas de aceptación](docs/ddd-architecture.md). Este documento resume el mapa de contextos, los agregados, las capas implementadas en `compucare-platform` y las pruebas de aceptación.
 
 La arquitectura de CompuCare se organiza tomando como referencia los principios de Domain-Driven Design (DDD).
 
