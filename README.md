@@ -1052,11 +1052,12 @@ Los eventos se expresan en pasado para describir hechos del dominio. La identifi
 
 | Flujo de negocio | Eventos del dominio identificados |
 | :--- | :--- |
-| Enterprise Onboarding | Company registered; account owner registered; subscription activated |
-| Inventory | Equipment registered; equipment assigned to employee; location updated |
-| Help Desk | Support request registered; technician assigned; diagnostics recorded; intervention completed |
-| Coverage | Support hours consumed; coverage threshold reached; preventive maintenance scheduled |
-| Quotes | Quote generated; quote approved or rejected; test payment recorded |
+| Alta empresarial | Empresa registrada; responsable registrado; suscripción activada |
+| Inventario | Equipo registrado; equipo asignado a empleado; ubicación actualizada |
+| Mesa de ayuda | Solicitud de soporte registrada; técnico asignado; diagnóstico registrado; atención finalizada |
+| Cobertura | Horas de soporte consumidas; umbral de cobertura alcanzado; mantenimiento preventivo agendado |
+| Cotizaciones | Cotización generada; cotización aprobada o rechazada; pago de prueba registrado |
+
 <img src="assets/Capitulo II/big-picture-assets/big-picture-event-storming-OPEN.PNG" />
 
 ### 2.4.2. Fase 2: Exploración y Línea de Tiempo (Explore)
@@ -1065,9 +1066,9 @@ Se ordenaron los eventos siguiendo tres escenarios representativos. En el **fluj
 
 | Escenario | Secuencia de referencia |
 | :--- | :--- |
-| Corrective Support | Issue reported → Ticket registered → Technician assigned → Diagnostics started → Intervention recorded |
-| Subscription | Company registered → Plan selected → Subscription activated → Coverage checked → Hours consumed |
-| Additional Service | Diagnostics completed → Quote generated → Approval or rejection → Stripe payment in test mode when applicable |
+| Atención correctiva | Falla reportada → Ticket registrado → Técnico asignado → Diagnóstico iniciado → Atención registrada |
+| Suscripción | Empresa registrada → Plan seleccionado → Suscripción activada → Cobertura consultada → Horas consumidas |
+| Servicio adicional | Diagnóstico realizado → Cotización generada → Aprobación o rechazo → Pago con Stripe en modo test cuando corresponda |
 
 La espera de aprobación de cotizaciones y los límites de cobertura son puntos de decisión del proceso, no simples elementos de interfaz.
 
@@ -1079,12 +1080,12 @@ En esta fase se distinguen actores, comandos y reglas que desencadenan los event
 
 | Actor o iniciador | Comando | Regla o condición relevante | Evento esperado |
 | :--- | :--- | :--- | :--- |
-| Employee | Report incident | The equipment must be assigned to the user | Request registered |
-| UniLink Administrator | Assign technician | The ticket must be pending and the selected user must be a technician | Technician assigned |
-| Technician | Start diagnostics | The request must be assigned to the technician | Diagnostics started |
-| Technician | Record intervention | Requires diagnostics, work performed, and positive hours | Intervention recorded |
-| Technician | Generate quote | Must be assigned to the ticket | Quote generated |
-| Company Administrator | Approve/reject quote | Must belong to their company and be pending | Quote resolved |
+| Empleado | Registrar incidencia | El equipo debe estar asignado al usuario | Solicitud registrada |
+| Administrador UniLink | Asignar técnico | El ticket debe estar pendiente y el usuario seleccionado debe ser técnico | Técnico asignado |
+| Técnico | Iniciar diagnóstico | La solicitud debe estar asignada al técnico | Diagnóstico iniciado |
+| Técnico | Registrar intervención | Requiere diagnóstico, trabajo realizado y horas positivas | Atención registrada |
+| Técnico | Generar cotización | Debe estar asignado al ticket | Cotización generada |
+| Administrador empresarial | Aprobar/rechazar cotización | Debe pertenecer a su empresa y estar pendiente | Cotización resuelta |
 
 **Regla de negocio identificada:** una solicitud no puede cerrarse mientras su cotización esté pendiente o rechazada. El servidor de demostración del Sprint 2 no la aplicaba; la RESTful API la aplica desde el Sprint 3 y responde `409 Conflict` (ver 5.2.3.5).
 
