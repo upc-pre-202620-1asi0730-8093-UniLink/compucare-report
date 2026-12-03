@@ -63,19 +63,19 @@ El trabajo colaborativo se documenta a partir del historial de los cuatro reposi
 
 **Landing Page** (`compucare-website`)
 
-![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+<p align="center"><img src="./assets/insights/insights-compucare-website.png" alt="Insights → Contributors de compucare-website" width="400"></p>
 
 **Web Application** (`compucare-webapp`)
 
-![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+<p align="center"><img src="./assets/insights/insights-compucare-webapp.png" alt="Insights → Contributors de compucare-webapp" width="490"></p>
 
 **RESTful API** (`compucare-platform`)
 
-![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+<p align="center"><img src="./assets/insights/insights-compucare-platform.png" alt="Insights → Contributors de compucare-platform" width="490"></p>
 
 **Informe** (`compucare-report`)
 
-![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
+<p align="center"><img src="./assets/insights/insights-compucare-report.png" alt="Insights → Contributors de compucare-report" width="400"></p>
 
 ### Pull Requests verificables
 
@@ -2572,19 +2572,19 @@ Capturas de *Insights → Contributors* de los repositorios del proyecto:
 
 **Landing Page** (`compucare-website`)
 
-![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+<p align="center"><img src="./assets/insights/insights-compucare-website.png" alt="Insights → Contributors de compucare-website" width="400"></p>
 
 **Web Application** (`compucare-webapp`)
 
-![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+<p align="center"><img src="./assets/insights/insights-compucare-webapp.png" alt="Insights → Contributors de compucare-webapp" width="490"></p>
 
 **RESTful API** (`compucare-platform`)
 
-![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+<p align="center"><img src="./assets/insights/insights-compucare-platform.png" alt="Insights → Contributors de compucare-platform" width="490"></p>
 
 **Informe** (`compucare-report`)
 
-![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
+<p align="center"><img src="./assets/insights/insights-compucare-report.png" alt="Insights → Contributors de compucare-report" width="400"></p>
 
 ---
 
@@ -2774,19 +2774,19 @@ Capturas de *Insights → Contributors* de los repositorios del proyecto:
 
 **Landing Page** (`compucare-website`)
 
-![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+<p align="center"><img src="./assets/insights/insights-compucare-website.png" alt="Insights → Contributors de compucare-website" width="400"></p>
 
 **Web Application** (`compucare-webapp`)
 
-![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+<p align="center"><img src="./assets/insights/insights-compucare-webapp.png" alt="Insights → Contributors de compucare-webapp" width="490"></p>
 
 **RESTful API** (`compucare-platform`)
 
-![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+<p align="center"><img src="./assets/insights/insights-compucare-platform.png" alt="Insights → Contributors de compucare-platform" width="490"></p>
 
 **Informe** (`compucare-report`)
 
-![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
+<p align="center"><img src="./assets/insights/insights-compucare-report.png" alt="Insights → Contributors de compucare-report" width="400"></p>
 
 ---
 
@@ -3053,19 +3053,19 @@ Capturas de *Insights → Contributors* de los repositorios del proyecto:
 
 **Landing Page** (`compucare-website`)
 
-![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+<p align="center"><img src="./assets/insights/insights-compucare-website.png" alt="Insights → Contributors de compucare-website" width="400"></p>
 
 **Web Application** (`compucare-webapp`)
 
-![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+<p align="center"><img src="./assets/insights/insights-compucare-webapp.png" alt="Insights → Contributors de compucare-webapp" width="490"></p>
 
 **RESTful API** (`compucare-platform`)
 
-![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+<p align="center"><img src="./assets/insights/insights-compucare-platform.png" alt="Insights → Contributors de compucare-platform" width="490"></p>
 
 **Informe** (`compucare-report`)
 
-![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
+<p align="center"><img src="./assets/insights/insights-compucare-report.png" alt="Insights → Contributors de compucare-report" width="400"></p>
 
 ---
 
@@ -3230,19 +3230,19 @@ En el Sprint 4 (TB2) los cuatro integrantes registraron commits en `compucare-we
 
 **Landing Page** (`compucare-website`)
 
-![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+<p align="center"><img src="./assets/insights/insights-compucare-website.png" alt="Insights → Contributors de compucare-website" width="400"></p>
 
 **Web Application** (`compucare-webapp`)
 
-![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+<p align="center"><img src="./assets/insights/insights-compucare-webapp.png" alt="Insights → Contributors de compucare-webapp" width="490"></p>
 
 **RESTful API** (`compucare-platform`)
 
-![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+<p align="center"><img src="./assets/insights/insights-compucare-platform.png" alt="Insights → Contributors de compucare-platform" width="490"></p>
 
 **Informe** (`compucare-report`)
 
-![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
+<p align="center"><img src="./assets/insights/insights-compucare-report.png" alt="Insights → Contributors de compucare-report" width="400"></p>
 
 ---
 
@@ -3559,19 +3559,19 @@ Documentación de la API (Scalar): https://compucare-platform-f0brhkh5eff7b5d4.w
 
 **Landing Page** (`compucare-website`)
 
-![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+<p align="center"><img src="./assets/insights/insights-compucare-website.png" alt="Insights → Contributors de compucare-website" width="400"></p>
 
 **Web Application** (`compucare-webapp`)
 
-![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+<p align="center"><img src="./assets/insights/insights-compucare-webapp.png" alt="Insights → Contributors de compucare-webapp" width="490"></p>
 
 **RESTful API** (`compucare-platform`)
 
-![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+<p align="center"><img src="./assets/insights/insights-compucare-platform.png" alt="Insights → Contributors de compucare-platform" width="490"></p>
 
 **Informe** (`compucare-report`)
 
-![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
+<p align="center"><img src="./assets/insights/insights-compucare-report.png" alt="Insights → Contributors de compucare-report" width="400"></p>
 
 **Anexo G. Usuarios de prueba por segmento**  
 Todas las cuentas son ficticias y existen en la base de datos de Azure usada por la versión publicada ([Web App](https://white-hill-0d2509f1e.6.azurestaticapps.net)). Contraseña común: `Demo-i5kXZpR9aB!`.
