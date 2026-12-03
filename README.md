@@ -3439,7 +3439,6 @@ El video **About-the-Product** es una presentación comercial dirigida a nuestro
 
 * **YouTube:** [Ver video About-the-Product](https://www.youtube.com/watch?v=krseuLSyXZ0). Está incrustado en la [Landing Page](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/) y en el inicio de sesión de la [Web App](https://white-hill-0d2509f1e.6.azurestaticapps.net/login).
 * **Duración:** 2:33 min.
-* **Versión del Sprint 3:** [YouTube](https://www.youtube.com/watch?v=J7qtlBXiPPU) (5:12 min).
 
 <p align="center">
   <img src="./assets/about-the-product.jpg" alt="Captura del video About-the-Product: Landing Page de CompuCare con los planes Básico, Empresarial e Integral" width="560" />
