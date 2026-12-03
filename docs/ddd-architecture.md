@@ -90,35 +90,23 @@ Eventos: `UserRegistered`, `UserAuthenticated`, `AccessRecoveryRequested`, `Pass
 
 ## 4. Arquitectura en capas del backend ASP.NET Core
 
-**Objetivo de diseño, todavía pendiente de implementar como API definitiva:**
+**Estructura implementada en la RESTful API (`compucare-platform`):**
 
 ```text
-src/
-  CompuCare.Api/                  # Interfaces / Presentation
-  CompuCare.Shared/               # Primitivas mínimas y contratos compartidos
-  CompuCare.Iam/
-    Domain/                       # Aggregates, Entities, Value Objects, Domain Events, Policies
-    Application/                  # Commands, Queries, Handlers, DTOs, Ports
-    Infrastructure/               # EF Core, Repositories, Identity adapters
-  CompuCare.CompaniesEquipment/
-    Domain/
-    Application/
-    Infrastructure/
-  CompuCare.SubscriptionsCoverage/
-    Domain/
-    Application/
-    Infrastructure/
-  CompuCare.ServiceRequests/
-    Domain/
-    Application/
-    Infrastructure/
-  CompuCare.QuotationsPayments/
-    Domain/
-    Application/
-    Infrastructure/
-tests/
-  CompuCare.UnitTests/
-  CompuCare.IntegrationTests/
+CompuCare.Platform/
+  Shared/              # AppDbContext, Unidad de Trabajo, comportamientos del mediador y manejador global de errores
+  Iam/                 # BC01 Identity and Access
+  Companies/           # BC02 Companies and Equipment
+  Subscriptions/       # BC03 Subscriptions and Coverage
+  ServiceRequests/     # BC04 Service Requests
+  Quotations/          # BC05 Quotations and Payments
+  Notifications/       # Avisos internos generados por BC04 y BC05
+    Domain/            # (en cada contexto) Agregados, entidades, value objects y contratos de repositorio
+    Application/       # Servicios de comandos y consultas, y servicios de salida hacia otros contextos
+    Infrastructure/    # Repositorios EF Core y adaptadores externos (JWT, BCrypt, SMTP, Stripe)
+    Interfaces/        # Controladores REST y fachada ACL del contexto
+  Migrations/          # Migración InitialCreate de EF Core (MySQL)
+  Resources/           # Mensajes de error en español e inglés
 ```
 
 ### Dirección de dependencias
@@ -126,7 +114,7 @@ tests/
 - `Domain` no referencia HTTP, Vue, EF Core, controladores ni repositorios concretos.
 - `Application` organiza casos de uso, transacciones y puertos; depende de `Domain` y contratos abstractos.
 - `Infrastructure` implementa repositorios, persistencia, autenticación externa, notificaciones y adaptadores.
-- `Api` expone endpoints, traduce errores del dominio a respuestas HTTP y configura la inyección de dependencias.
+- `Interfaces` expone los endpoints REST y la fachada ACL del contexto; el manejador global de errores de `Shared` traduce los errores del dominio a respuestas HTTP.
 - El frontend Vue está separado por módulos funcionales, pero no debe implementar reglas de negocio como sustituto del servidor.
 - Para operaciones que afectan varios agregados se define una política de aplicación, evento de integración o transacción explícita. No se simula atomicidad entre BC sin implementar ese mecanismo.
 
@@ -146,15 +134,15 @@ flowchart TB
 
 | Requisito | Evidencia encontrada | Estado |
 | --- | --- | --- |
-| SPA por módulos/BC | `src/iam`, `src/equipment`, `src/subscriptions`, `src/service-requests`, `src/quotations` | Base estructural presente |
-| Cliente HTTP por módulo | `iam-api.js`, `equipment-api.js`, `subscription-api.js`, `ticket-api.js`, `quotation-api.js` | Presente |
-| Autorización en interfaz | Guardas de Vue Router por `meta.roles` | Presente; no sustituye validación servidor |
-| API para demostración | `server/server.js` con Node y JSON Server | Solo desarrollo |
-| API definitiva ASP.NET Core / C# | Repositorio separado no encontrado | Pendiente de verificar/implementar |
-| Persistencia definitiva | La demo usa `server/db.json`; diagramas proyectan relacional | Pendiente |
-| Regla de cotización pendiente | El cierre actual comprueba `t.paused`, no todas las cotizaciones pendientes | Pendiente de corrección |
-| Roles | Vue permite también `company_manager`; la demo maneja principalmente `admin` para responsables | Requiere unificar contrato |
-| i18n ES/EN | Selector implementado; idioma inicial configurado en inglés | Pendiente auditoría de todas las vistas |
+| SPA por módulos/BC | `src/iam`, `src/equipment`, `src/subscriptions`, `src/service-requests`, `src/quotations` en `compucare-webapp` | Implementado |
+| Cliente HTTP por módulo | `iam-api.js`, `equipment-api.js`, `subscription-api.js`, `ticket-api.js`, `quotation-api.js` | Implementado |
+| Autorización en interfaz | Guardas de Vue Router por `meta.roles`; la RESTful API valida los roles en el servidor | Implementado |
+| API para demostración | `server/server.js` con Node y JSON Server | Usada en el Sprint 2; reemplazada por la RESTful API desde el Sprint 3 |
+| API definitiva ASP.NET Core / C# | `compucare-platform` (ASP.NET Core 10, C# 14, EF Core), publicada en Azure App Service | Implementado |
+| Persistencia definitiva | MySQL mediante EF Core, con la migración `InitialCreate` | Implementado |
+| Regla de cotización pendiente | La API responde `409 Conflict` al cerrar un ticket con una cotización pendiente o rechazada | Implementado (Sprint 3) |
+| Roles | Contrato único `UserRoles`: `sysadmin`, `technician`, `admin`, `company_manager` y `employee` | Implementado |
+| i18n ES/EN | Selector ES/EN en todas las vistas; idioma inicial en inglés; errores de la API en el idioma elegido | Implementado |
 
 ## 6. Pruebas de aceptación DDD prioritarias
 
