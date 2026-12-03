@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="736" viewBox="0 0 1500 736" role="img" aria-label="Componentes de la Web Application">
+<rect width="1500" height="736" fill="#FFFFFF"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#586A73"/></marker></defs>
+<text x="36" y="42" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#123037">C4 · Nivel 3 · Web Application (Vue 3)</text>
+<text x="36" y="72" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#123037">Componentes del frontend, organizados en un módulo por Bounded Context con capas presentation, application e infrastructure.</text>
+<rect x="36" y="188" width="1060" height="478" rx="14" fill="none" stroke="#7FA88B" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="50" y="658" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#3E6B4B">Contenedor: Web Application · Vue 3 · Vite · Pinia · PrimeVue · vue-i18n</text>
+<rect x="164.0" y="88" width="300" height="58" rx="9" fill="#E8EEF3" stroke="#8A9EAB" stroke-width="1.5"/>
+<text x="314.0" y="114.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">Navegador del usuario</text>
+<text x="314.0" y="135.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">desktop y móvil</text>
+<path d="M272.0 146 L272.0 214.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="282.0" y="176" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#123037">HTTPS</text>
+<text x="52" y="271.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Presentation</text>
+<rect x="164.0" y="214.0" width="216.0" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="272.0" y="255.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">Vue Router</text>
+<text x="272.0" y="276.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">rutas por módulo y guardas</text>
+<text x="272.0" y="292.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">por rol</text>
+<rect x="396.0" y="214.0" width="216.0" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="504.0" y="237.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">iam · equipment ·</text>
+<text x="504.0" y="256.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">subscriptions</text>
+<text x="504.0" y="277.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">vistas sign-in, empleados,</text>
+<text x="504.0" y="293.75" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">equipos, sedes, dashboard,</text>
+<text x="504.0" y="310.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">plan</text>
+<rect x="628.0" y="214.0" width="216.0" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="736.0" y="245.5" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">service-requests ·</text>
+<text x="736.0" y="264.5" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">quotations</text>
+<text x="736.0" y="285.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">vistas de tickets por rol y</text>
+<text x="736.0" y="302.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">cotizaciones</text>
+<rect x="860.0" y="214.0" width="216.0" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="968.0" y="255.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">shared</text>
+<text x="968.0" y="276.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">layout, header, footer,</text>
+<text x="968.0" y="292.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">LanguageSwitcher</text>
+<rect x="1200" y="238.0" width="270" height="56" rx="9" fill="#DDEFE2" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="1335.0" y="263.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">Landing Page</text>
+<text x="1335.0" y="283.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">enlace de regreso al sitio</text>
+<path d="M1076.0 266.0 L1116 266.0 L1116 266.0 L1200 266.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="260.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">Enlace</text>
+<text x="52" y="409.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Application</text>
+<rect x="164" y="352.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="289.0" y="393.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">Pinia stores</text>
+<text x="289.0" y="414.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">iam · equipment · subscription ·</text>
+<text x="289.0" y="430.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">ticket · quotation</text>
+<rect x="430" y="352.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="555.0" y="401.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">useStripePayment</text>
+<text x="555.0" y="422.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">flujo de pago en modo test</text>
+<path d="M289.0 318.0 L289.0 352.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="52" y="564.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Infrastructure</text>
+<rect x="164" y="507.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="289.0" y="556.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">BaseApi · BaseEndpoint</text>
+<text x="289.0" y="577.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">Axios con token JWT</text>
+<rect x="430" y="507.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="555.0" y="539.75" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">API clients por módulo</text>
+<text x="555.0" y="560.75" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">iam-api, equipment-api,</text>
+<text x="555.0" y="577.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">subscription-api, ticket-api,</text>
+<text x="555.0" y="593.75" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">quotation-api</text>
+<rect x="696" y="507.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="821.0" y="556.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">stripe-checkout</text>
+<text x="821.0" y="577.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">carga Stripe.js con pk_test_</text>
+<path d="M289.0 456.0 L289.0 507.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1200" y="498.0" width="270" height="56" rx="9" fill="#DDEFE2" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="1335.0" y="523.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">RESTful API</text>
+<text x="1335.0" y="543.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">ASP.NET Core · /api/v1</text>
+<path d="M946 559.0 L1116 559.0 L1116 526.0 L1200 526.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="520.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">HTTPS · JSON</text>
+<rect x="1200" y="564.0" width="270" height="56" rx="9" fill="#E4E4E4" stroke="#8A8A8A" stroke-width="1.5"/>
+<text x="1335.0" y="589.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">Stripe (modo test)</text>
+<text x="1335.0" y="609.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">Stripe.js · PaymentMethod</text>
+<path d="M946 559.0 L1116 559.0 L1116 592.0 L1200 592.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="586.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">HTTPS</text>
+<rect x="36" y="694" width="16" height="16" rx="3" fill="#E3F5E8" stroke="#7FA88B"/>
+<text x="58" y="707" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Componente</text>
+<rect x="150.0" y="694" width="16" height="16" rx="3" fill="#FFF4D6" stroke="#C9A94F"/>
+<text x="172.0" y="707" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Modelo de dominio</text>
+<rect x="315.8" y="694" width="16" height="16" rx="3" fill="#EAF2FB" stroke="#7E9BB8"/>
+<text x="337.8" y="707" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Puerto / ACL</text>
+<rect x="444.6" y="694" width="16" height="16" rx="3" fill="#EEF1F4" stroke="#8A9EAB"/>
+<text x="466.6" y="707" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Otro Bounded Context</text>
+<rect x="632.6" y="694" width="16" height="16" rx="3" fill="#E4E4E4" stroke="#8A8A8A"/>
+<text x="654.6" y="707" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Sistema externo</text>
+</svg>

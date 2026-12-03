@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="598" viewBox="0 0 1500 598" role="img" aria-label="Componentes de la Landing Page">
+<rect width="1500" height="598" fill="#FFFFFF"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#586A73"/></marker></defs>
+<text x="36" y="42" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#123037">C4 · Nivel 3 · Landing Page</text>
+<text x="36" y="72" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#123037">Componentes del sitio estático publicado en GitHub Pages.</text>
+<rect x="36" y="188" width="1060" height="340" rx="14" fill="none" stroke="#7FA88B" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="50" y="520" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#3E6B4B">Contenedor: Landing Page · HTML5 · CSS3 · JavaScript</text>
+<rect x="164" y="88" width="300" height="58" rx="9" fill="#E8EEF3" stroke="#8A9EAB" stroke-width="1.5"/>
+<text x="314.0" y="114.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">Visitante</text>
+<text x="314.0" y="135.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">navegador desktop o móvil</text>
+<path d="M289.0 146 L289.0 214.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="299.0" y="176" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#123037">HTTPS</text>
+<text x="52" y="271.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Contenido</text>
+<rect x="164" y="214.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="289.0" y="255.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">index.html</text>
+<text x="289.0" y="276.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">secciones de inicio, planes, video</text>
+<text x="289.0" y="292.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">About-the-Product y About UniLink</text>
+<rect x="430" y="214.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="555.0" y="263.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">Estilos CSS</text>
+<text x="555.0" y="284.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">diseño responsive</text>
+<text x="52" y="426.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Interacción</text>
+<rect x="164" y="369.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="289.0" y="418.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">Script de idioma ES/EN</text>
+<text x="289.0" y="439.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">textos i18n y atributos ARIA</text>
+<rect x="430" y="369.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="555.0" y="410.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">Llamados a la acción</text>
+<text x="555.0" y="431.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">botones hacia el registro y el</text>
+<text x="555.0" y="447.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">login de la Web App</text>
+<path d="M289.0 318.0 L289.0 369.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1200" y="360.0" width="270" height="56" rx="9" fill="#DDEFE2" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="1335.0" y="385.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">Web Application</text>
+<text x="1335.0" y="405.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">login y registro</text>
+<path d="M680 421.0 L1116 421.0 L1116 388.0 L1200 388.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="382.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">Enlace</text>
+<rect x="1200" y="426.0" width="270" height="56" rx="9" fill="#E4E4E4" stroke="#8A8A8A" stroke-width="1.5"/>
+<text x="1335.0" y="451.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">YouTube</text>
+<text x="1335.0" y="471.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">video About-the-Product</text>
+<path d="M680 421.0 L1116 421.0 L1116 454.0 L1200 454.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="448.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">iframe</text>
+<rect x="36" y="556" width="16" height="16" rx="3" fill="#E3F5E8" stroke="#7FA88B"/>
+<text x="58" y="569" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Componente</text>
+<rect x="150.0" y="556" width="16" height="16" rx="3" fill="#FFF4D6" stroke="#C9A94F"/>
+<text x="172.0" y="569" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Modelo de dominio</text>
+<rect x="315.8" y="556" width="16" height="16" rx="3" fill="#EAF2FB" stroke="#7E9BB8"/>
+<text x="337.8" y="569" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Puerto / ACL</text>
+<rect x="444.6" y="556" width="16" height="16" rx="3" fill="#EEF1F4" stroke="#8A9EAB"/>
+<text x="466.6" y="569" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Otro Bounded Context</text>
+<rect x="632.6" y="556" width="16" height="16" rx="3" fill="#E4E4E4" stroke="#8A8A8A"/>
+<text x="654.6" y="569" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Sistema externo</text>
+</svg>

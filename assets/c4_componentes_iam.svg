@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="908" viewBox="0 0 1500 908" role="img" aria-label="Componentes de BC01 Identity and Access">
+<rect width="1500" height="908" fill="#FFFFFF"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#586A73"/></marker></defs>
+<text x="36" y="42" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#123037">C4 · Nivel 3 · BC01 Identity and Access (Generic)</text>
+<text x="36" y="72" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#123037">Componentes del contexto Iam en la RESTful API: registro de empresas, inicio de sesión, empleados, técnicos y recuperación de acceso.</text>
+<rect x="36" y="188" width="1060" height="650" rx="14" fill="none" stroke="#7FA88B" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="50" y="830" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#3E6B4B">Contenedor: RESTful API · ASP.NET Core 10 · C# 14</text>
+<rect x="164.0" y="88" width="300" height="58" rx="9" fill="#DDEFE2" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="314.0" y="114.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">Web Application</text>
+<text x="314.0" y="135.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">Vue 3 · vistas y store del contexto</text>
+<path d="M248.8 146 L248.8 214.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="258.8" y="176" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#123037">HTTPS · JSON · JWT</text>
+<text x="52" y="271.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Interfaces</text>
+<rect x="164.0" y="214.0" width="169.6" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="248.8" y="253.0" font-family="Arial,Helvetica,sans-serif" font-size="11.0" font-weight="700" text-anchor="middle" fill="#123037">AuthenticationController</text>
+<text x="248.8" y="270.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">sign-up, sign-in,</text>
+<text x="248.8" y="286.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">forgot/reset password</text>
+<rect x="349.6" y="214.0" width="169.6" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="434.40000000000003" y="255.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">UsersController</text>
+<text x="434.40000000000003" y="276.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">perfil y cambio de</text>
+<text x="434.40000000000003" y="292.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">contraseña</text>
+<rect x="535.2" y="214.0" width="169.6" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="620.0" y="254.25" font-family="Arial,Helvetica,sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#123037">EmployeesController</text>
+<text x="620.0" y="273.75" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">alta y listado de</text>
+<text x="620.0" y="290.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">empleados</text>
+<rect x="720.8" y="214.0" width="169.6" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="805.5999999999999" y="261.75" font-family="Arial,Helvetica,sans-serif" font-size="12.0" font-weight="700" text-anchor="middle" fill="#123037">TechniciansController</text>
+<text x="805.5999999999999" y="279.75" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">técnicos activos</text>
+<rect x="906.4" y="214.0" width="169.6" height="104" rx="9" fill="#EAF2FB" stroke="#7E9BB8" stroke-width="1.5"/>
+<text x="991.1999999999999" y="255.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">IIamContextFacade</text>
+<text x="991.1999999999999" y="276.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">ACL expuesta a otros</text>
+<text x="991.1999999999999" y="292.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">contextos</text>
+<text x="52" y="426.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Application</text>
+<rect x="164.0" y="369.0" width="216.0" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="272.0" y="410.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">UserCommandService</text>
+<text x="272.0" y="431.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">registra empresa, usuarios y</text>
+<text x="272.0" y="447.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">contraseñas</text>
+<rect x="396.0" y="369.0" width="216.0" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="504.0" y="417.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="#123037">PasswordResetCommandService</text>
+<text x="504.0" y="435.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">emite y canjea el token</text>
+<rect x="628.0" y="369.0" width="216.0" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="736.0" y="410.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">UserQueryService</text>
+<text x="736.0" y="431.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">consulta usuarios por rol y</text>
+<text x="736.0" y="447.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">empresa</text>
+<rect x="860.0" y="369.0" width="216.0" height="104" rx="9" fill="#EAF2FB" stroke="#7E9BB8" stroke-width="1.5"/>
+<text x="968.0" y="410.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">Outbound ACL</text>
+<text x="968.0" y="431.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">ExternalCompanyService ·</text>
+<text x="968.0" y="447.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">ExternalSubscriptionService</text>
+<path d="M272.0 318.0 L272.0 369.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1200" y="360.0" width="270" height="56" rx="9" fill="#EEF1F4" stroke="#8A9EAB" stroke-width="1.5"/>
+<text x="1335.0" y="385.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">BC02 Companies and Equipment</text>
+<text x="1335.0" y="405.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">crea la Company al registrarse</text>
+<path d="M1076.0 421.0 L1116 421.0 L1116 388.0 L1200 388.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="382.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">ACL</text>
+<rect x="1200" y="426.0" width="270" height="56" rx="9" fill="#EEF1F4" stroke="#8A9EAB" stroke-width="1.5"/>
+<text x="1335.0" y="451.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">BC03 Subscriptions and Coverage</text>
+<text x="1335.0" y="471.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">activa la Subscription del plan</text>
+<path d="M1076.0 421.0 L1116 421.0 L1116 454.0 L1200 454.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="448.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">ACL</text>
+<text x="52" y="581.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Domain</text>
+<rect x="164" y="524.0" width="250" height="104" rx="9" fill="#FFF4D6" stroke="#C9A94F" stroke-width="1.5"/>
+<text x="289.0" y="573.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">User</text>
+<text x="289.0" y="594.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">Aggregate Root · rol y empresa</text>
+<rect x="430" y="524.0" width="250" height="104" rx="9" fill="#FFF4D6" stroke="#C9A94F" stroke-width="1.5"/>
+<text x="555.0" y="573.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">PasswordResetToken</text>
+<text x="555.0" y="594.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">Aggregate Root · token temporal</text>
+<rect x="696" y="524.0" width="250" height="104" rx="9" fill="#EAF2FB" stroke="#7E9BB8" stroke-width="1.5"/>
+<text x="821.0" y="563.75" font-family="Arial,Helvetica,sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#123037">IUserRepository ·</text>
+<text x="821.0" y="581.25" font-family="Arial,Helvetica,sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#123037">IPasswordResetTokenRepository</text>
+<text x="821.0" y="600.75" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">contratos de persistencia</text>
+<path d="M289.0 473.0 L289.0 524.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="52" y="736.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Infrastructure</text>
+<rect x="164.0" y="679.0" width="216.0" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="272.0" y="718.0" font-family="Arial,Helvetica,sans-serif" font-size="11.0" font-weight="700" text-anchor="middle" fill="#123037">RequestAuthorizationMiddleware</text>
+<text x="272.0" y="735.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">valida JWT y rol de cada</text>
+<text x="272.0" y="751.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">solicitud</text>
+<rect x="396.0" y="679.0" width="216.0" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="504.0" y="718.75" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">TokenService ·</text>
+<text x="504.0" y="737.75" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">HashingService</text>
+<text x="504.0" y="758.75" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">JWT y BCrypt</text>
+<rect x="628.0" y="679.0" width="216.0" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="736.0" y="718.75" font-family="Arial,Helvetica,sans-serif" font-size="12.0" font-weight="700" text-anchor="middle" fill="#123037">UserRepository ·</text>
+<text x="736.0" y="734.75" font-family="Arial,Helvetica,sans-serif" font-size="12.0" font-weight="700" text-anchor="middle" fill="#123037">PasswordResetTokenRepository</text>
+<text x="736.0" y="752.75" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">EF Core</text>
+<rect x="860.0" y="679.0" width="216.0" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="968.0" y="720.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">EmailService</text>
+<text x="968.0" y="741.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">SmtpSettings ·</text>
+<text x="968.0" y="757.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">System.Net.Mail</text>
+<path d="M272.0 628.0 L272.0 679.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1200" y="670.0" width="270" height="56" rx="9" fill="#E4E4E4" stroke="#8A8A8A" stroke-width="1.5"/>
+<text x="1335.0" y="695.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">Base de datos MySQL</text>
+<text x="1335.0" y="715.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">EF Core · tablas del contexto</text>
+<path d="M1076.0 731.0 L1116 731.0 L1116 698.0 L1200 698.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="692.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">EF Core</text>
+<rect x="1200" y="736.0" width="270" height="56" rx="9" fill="#E4E4E4" stroke="#8A8A8A" stroke-width="1.5"/>
+<text x="1335.0" y="761.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">Servidor de correo SMTP</text>
+<text x="1335.0" y="781.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">contraseñas temporales</text>
+<path d="M1076.0 731.0 L1116 731.0 L1116 764.0 L1200 764.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="758.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">SMTP</text>
+<rect x="36" y="866" width="16" height="16" rx="3" fill="#E3F5E8" stroke="#7FA88B"/>
+<text x="58" y="879" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Componente</text>
+<rect x="150.0" y="866" width="16" height="16" rx="3" fill="#FFF4D6" stroke="#C9A94F"/>
+<text x="172.0" y="879" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Modelo de dominio</text>
+<rect x="315.8" y="866" width="16" height="16" rx="3" fill="#EAF2FB" stroke="#7E9BB8"/>
+<text x="337.8" y="879" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Puerto / ACL</text>
+<rect x="444.6" y="866" width="16" height="16" rx="3" fill="#EEF1F4" stroke="#8A9EAB"/>
+<text x="466.6" y="879" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Otro Bounded Context</text>
+<rect x="632.6" y="866" width="16" height="16" rx="3" fill="#E4E4E4" stroke="#8A8A8A"/>
+<text x="654.6" y="879" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Sistema externo</text>
+</svg>

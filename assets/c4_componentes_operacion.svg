@@ -1,1 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="900" viewBox="0 0 1160 900"><rect width="1160" height="900" fill="#FFFFFF"/><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#50636A"/></marker></defs><text x="25" y="35" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#112D35">C4 · Nivel 3 · Operación del servicio</text><rect x="360" y="85" width="440" height="90" rx="10" fill="#C7F1C8" stroke="#CAD5D4"/><text x="378" y="120" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#112D35">TicketController</text><text x="378" y="154" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#112D35">Recibe HTTP y valida acceso</text><rect x="360" y="255" width="440" height="100" rx="10" fill="#C7F1C8" stroke="#CAD5D4"/><text x="378" y="290" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#112D35">TicketService</text><text x="378" y="324" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#112D35">Orquesta el caso de uso</text><rect x="40" y="455" width="440" height="100" rx="10" fill="#C7F1C8" stroke="#CAD5D4"/><text x="58" y="490" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#112D35">TicketAggregate</text><text x="58" y="524" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#112D35">Valida estados y asignación</text><rect x="680" y="455" width="440" height="100" rx="10" fill="#C7F1C8" stroke="#CAD5D4"/><text x="698" y="490" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#112D35">CoveragePort</text><text x="698" y="524" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#112D35">Reserva saldo del periodo</text><rect x="40" y="695" width="440" height="100" rx="10" fill="#C7F1C8" stroke="#CAD5D4"/><text x="58" y="730" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#112D35">QuotationPort</text><text x="58" y="764" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#112D35">Verifica aprobación de extras</text><rect x="680" y="695" width="440" height="100" rx="10" fill="#C7F1C8" stroke="#CAD5D4"/><text x="698" y="730" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#112D35">TicketRepository</text><text x="698" y="764" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#112D35">Persiste solicitudes y trabajo</text><path d="M580,175 L580,255" fill="none" stroke="#50636A" stroke-width="2" marker-end="url(#arrow)"/><text x="595" y="215" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#112D35">Invoca</text><path d="M520,355 L520,400 L260,400 L260,455" fill="none" stroke="#50636A" stroke-width="2" marker-end="url(#arrow)"/><text x="290" y="391" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#112D35">Aplica reglas</text><path d="M640,355 L640,400 L900,400 L900,455" fill="none" stroke="#50636A" stroke-width="2" marker-end="url(#arrow)"/><text x="710" y="391" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#112D35">Coordina</text><path d="M360,305 L15,305 L15,745 L40,745" fill="none" stroke="#50636A" stroke-width="2" marker-end="url(#arrow)"/><text x="50" y="640" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#112D35">Verifica</text><path d="M800,305 L1140,305 L1140,745 L1120,745" fill="none" stroke="#50636A" stroke-width="2" marker-end="url(#arrow)"/><text x="935" y="640" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#112D35">Persiste</text><text x="25" y="860" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#112D35">Todos los componentes pertenecen a la API de CompuCare. Las flechas indican dependencias.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1072" viewBox="0 0 1500 1072" role="img" aria-label="Componentes de BC04 Service Requests">
+<rect width="1500" height="1072" fill="#FFFFFF"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#586A73"/></marker></defs>
+<text x="36" y="42" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#123037">C4 · Nivel 3 · BC04 Service Requests (Core)</text>
+<text x="36" y="72" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#123037">Componentes del contexto ServiceRequests: reporte de fallas, asignación de técnicos, diagnóstico, cierre y línea de tiempo.</text>
+<rect x="36" y="188" width="1060" height="814" rx="14" fill="none" stroke="#7FA88B" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="50" y="994" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#3E6B4B">Contenedor: RESTful API · ASP.NET Core 10 · C# 14</text>
+<rect x="164" y="88" width="300" height="58" rx="9" fill="#DDEFE2" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="314.0" y="114.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">Web Application</text>
+<text x="314.0" y="135.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">Vue 3 · vistas y store del contexto</text>
+<path d="M289.0 146 L289.0 214.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="299.0" y="176" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#123037">HTTPS · JSON · JWT</text>
+<text x="52" y="271.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Interfaces</text>
+<rect x="164" y="214.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="289.0" y="255.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">ServiceRequestsController</text>
+<text x="289.0" y="276.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">reportar, asignar, diagnosticar,</text>
+<text x="289.0" y="292.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">resolver, cancelar</text>
+<rect x="430" y="214.0" width="250" height="104" rx="9" fill="#EAF2FB" stroke="#7E9BB8" stroke-width="1.5"/>
+<text x="555.0" y="262.5" font-family="Arial,Helvetica,sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#123037">IServiceRequestsContextFacade</text>
+<text x="555.0" y="282.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">ACL expuesta a BC02 y BC05</text>
+<text x="52" y="525.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Application</text>
+<rect x="164" y="468.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="289.0" y="508.5" font-family="Arial,Helvetica,sans-serif" font-size="14.0" font-weight="700" text-anchor="middle" fill="#123037">ServiceRequestCommandService</text>
+<text x="289.0" y="528.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">orquesta las transiciones del</text>
+<text x="289.0" y="545.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">ticket</text>
+<rect x="430" y="468.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="555.0" y="509.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">ServiceRequestQueryService</text>
+<text x="555.0" y="530.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">tickets según el rol ·</text>
+<text x="555.0" y="546.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">ServiceRequestDetailsBuilder</text>
+<rect x="696" y="468.0" width="250" height="104" rx="9" fill="#EAF2FB" stroke="#7E9BB8" stroke-width="1.5"/>
+<text x="821.0" y="500.75" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">Outbound ACL</text>
+<text x="821.0" y="521.75" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">External*Service: User, Equipment,</text>
+<text x="821.0" y="538.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">Subscription, Quotation y</text>
+<text x="821.0" y="554.75" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">Notification</text>
+<path d="M289.0 318.0 L289.0 468.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1200" y="360.0" width="270" height="56" rx="9" fill="#EEF1F4" stroke="#8A9EAB" stroke-width="1.5"/>
+<text x="1335.0" y="385.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">BC01 Identity and Access</text>
+<text x="1335.0" y="405.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">técnico y solicitante</text>
+<path d="M946 520.0 L1116 520.0 L1116 388.0 L1200 388.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="382.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">ACL</text>
+<rect x="1200" y="426.0" width="270" height="56" rx="9" fill="#EEF1F4" stroke="#8A9EAB" stroke-width="1.5"/>
+<text x="1335.0" y="451.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">BC02 Companies and Equipment</text>
+<text x="1335.0" y="471.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">equipo asignado</text>
+<path d="M946 520.0 L1116 520.0 L1116 454.0 L1200 454.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="448.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">ACL</text>
+<rect x="1200" y="492.0" width="270" height="56" rx="9" fill="#EEF1F4" stroke="#8A9EAB" stroke-width="1.5"/>
+<text x="1335.0" y="517.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">BC03 Subscriptions and Coverage</text>
+<text x="1335.0" y="537.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">descuenta horas</text>
+<path d="M946 520.0 L1116 520.0 L1116 520.0 L1200 520.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="514.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">ACL</text>
+<rect x="1200" y="558.0" width="270" height="56" rx="9" fill="#EEF1F4" stroke="#8A9EAB" stroke-width="1.5"/>
+<text x="1335.0" y="583.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">BC05 Quotations and Payments</text>
+<text x="1335.0" y="603.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">cotización resuelta</text>
+<path d="M946 520.0 L1116 520.0 L1116 586.0 L1200 586.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="580.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">ACL</text>
+<rect x="1200" y="624.0" width="270" height="56" rx="9" fill="#EEF1F4" stroke="#8A9EAB" stroke-width="1.5"/>
+<text x="1335.0" y="649.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">Notifications</text>
+<text x="1335.0" y="669.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">avisos al usuario</text>
+<path d="M946 520.0 L1116 520.0 L1116 652.0 L1200 652.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="646.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">ACL</text>
+<text x="52" y="779.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Domain</text>
+<rect x="164" y="722.0" width="250" height="104" rx="9" fill="#FFF4D6" stroke="#C9A94F" stroke-width="1.5"/>
+<text x="289.0" y="771.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">ServiceRequest</text>
+<text x="289.0" y="792.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">Aggregate Root · estados y reglas</text>
+<rect x="430" y="722.0" width="250" height="104" rx="9" fill="#FFF4D6" stroke="#C9A94F" stroke-width="1.5"/>
+<text x="555.0" y="771.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">TimelineEntry</text>
+<text x="555.0" y="792.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">Entity · historial de estados</text>
+<rect x="696" y="722.0" width="250" height="104" rx="9" fill="#EAF2FB" stroke="#7E9BB8" stroke-width="1.5"/>
+<text x="821.0" y="771.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">IServiceRequestRepository</text>
+<text x="821.0" y="792.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">contrato de persistencia</text>
+<path d="M289.0 572.0 L289.0 722.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="52" y="917.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Infrastructure</text>
+<rect x="164" y="860.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="289.0" y="909.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">ServiceRequestRepository</text>
+<text x="289.0" y="930.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">EF Core</text>
+<path d="M289.0 826.0 L289.0 860.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1200" y="884.0" width="270" height="56" rx="9" fill="#E4E4E4" stroke="#8A8A8A" stroke-width="1.5"/>
+<text x="1335.0" y="909.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">Base de datos MySQL</text>
+<text x="1335.0" y="929.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">EF Core · tablas del contexto</text>
+<path d="M414 912.0 L1116 912.0 L1116 912.0 L1200 912.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="906.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">EF Core</text>
+<rect x="36" y="1030" width="16" height="16" rx="3" fill="#E3F5E8" stroke="#7FA88B"/>
+<text x="58" y="1043" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Componente</text>
+<rect x="150.0" y="1030" width="16" height="16" rx="3" fill="#FFF4D6" stroke="#C9A94F"/>
+<text x="172.0" y="1043" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Modelo de dominio</text>
+<rect x="315.8" y="1030" width="16" height="16" rx="3" fill="#EAF2FB" stroke="#7E9BB8"/>
+<text x="337.8" y="1043" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Puerto / ACL</text>
+<rect x="444.6" y="1030" width="16" height="16" rx="3" fill="#EEF1F4" stroke="#8A9EAB"/>
+<text x="466.6" y="1043" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Otro Bounded Context</text>
+<rect x="632.6" y="1030" width="16" height="16" rx="3" fill="#E4E4E4" stroke="#8A8A8A"/>
+<text x="654.6" y="1043" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Sistema externo</text>
+</svg>
