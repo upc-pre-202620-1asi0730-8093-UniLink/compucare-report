@@ -22,7 +22,7 @@ Proyecto<br>
 
 <p><strong>Integrantes</strong></p>
 
-<table>
+<table align="center">
 <thead>
 <tr><th align="left">Código</th><th align="left">Apellidos y Nombres</th></tr>
 </thead>
