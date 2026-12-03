@@ -1106,7 +1106,7 @@ El resultado conceptual se organiza de acuerdo con los *Bounded Contexts* y sus 
 
 Esta clasificación expresa la diferenciación de negocio: la atención técnica y su cobertura por suscripción constituyen el núcleo del servicio. No modifica los códigos BC ni los identificadores de historias.
 
-<img src="assets/Capitulo II/big-picture-assets/big-picture-event-storming-FINAL-LANDSCAPE.PNG" />
+<img src="assets/Capitulo II/big-picture-assets/big-picture-event-storming-FINAL-LANDSCAPE.png" />
 
 ### 2.5. Ubiquitous Language
 
