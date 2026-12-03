@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="./assets/upc-logo.png" alt="Logo de la Universidad Peruana de Ciencias Aplicadas" width="65" />
+<img src="./assets/upc-logo.png" alt="Logo de la Universidad Peruana de Ciencias Aplicadas" width="90" />
 
-<p><strong>Universidad Peruana de Ciencias Aplicadas</strong><br>
-<strong>Carrera de Ingeniería de Software</strong></p>
+<p>Universidad Peruana de Ciencias Aplicadas<br>
+Carrera de Ingeniería de Software</p>
 
 <p><strong>1ASI0730</strong><br>
 <strong>Aplicaciones Web</strong><br>
 NRC<br>
 <strong>8093</strong></p>
 
-<h2>Informe del Trabajo Final</h2>
+<h3>Informe del Trabajo Final</h3>
 
 <p>Docente<br>
 <strong>Bautista Ubillús, Efrain Ricardo</strong></p>
@@ -20,14 +20,23 @@ NRC<br>
 Proyecto<br>
 <strong>CompuCare</strong></p>
 
-<p><strong>Integrantes</strong><br>
-Okuhama Diaz, Matthew Shinko — u202419311<br>
-Yauri Barrios, Antony David — u202214499<br>
-Miranda Romero, Sergio Luis — u20231B331<br>
-Diaz Caruzo, Edgard Daniel — u202323911</p>
+<p><strong>Integrantes</strong></p>
 
-<p><strong>Período 202620</strong><br>
-<strong>Noviembre de 2026</strong></p>
+<table>
+<thead>
+<tr><th align="left">Código</th><th align="left">Apellidos y Nombres</th></tr>
+</thead>
+<tbody>
+<tr><td>u202419311</td><td>Okuhama Diaz, Matthew Shinko</td></tr>
+<tr><td>u202214499</td><td>Yauri Barrios, Antony David</td></tr>
+<tr><td>u20231B331</td><td>Miranda Romero, Sergio Luis</td></tr>
+<tr><td>u202323911</td><td>Diaz Caruzo, Edgard Daniel</td></tr>
+</tbody>
+</table>
+
+<p><strong>Período 202620</strong></p>
+
+<p><strong>Diciembre 2026</strong></p>
 
 </div>
 
@@ -37,10 +46,10 @@ Diaz Caruzo, Edgard Daniel — u202323911</p>
 
 | Versión | Fecha | Autor | Descripción de modificación |
 | :---: | :---: | :--- | :--- |
-| **1.0** | 20/09/2026 | Yauri Barrios, Antony | **Entrega 1 – AV1 (Sprint 1).** Primera versión del informe junto con la Landing Page v1.0: Capítulo I (startup, problemática y 5W2H, Lean UX Process y segmentos objetivo), Capítulo II (competidores, entrevistas y needfinding), Capítulo III (user stories y product backlog), Student Outcome y Sprint 1 (configuración de repositorios con GitFlow y Conventional Commits). |
-| **2.0** | 10/10/2026 | Yauri Barrios, Antony | **Entrega 2 – TB1 (Sprint 2).** Se incorpora la Web App v1.0 (BC01 a BC05 con API de demostración) y la Landing Page v2.0. El informe agrega el Capítulo IV (guías de estilo, arquitectura de información, diseño UX/UI y arquitectura DDD) y el Sprint 2. |
-| **3.0** | 15/11/2026 | Yauri Barrios, Antony | **Entrega 3 – AV2 (Sprint 3).** Se incorpora la RESTful API v1.0 junto con la Web App v2.0 y la Landing Page v3.0. El informe atiende las observaciones de la Entrega 2: carátula compacta, Bounded Contexts por dominios, Big Picture y Design-Level EventStorming, lenguaje ubicuo, C4, modelo de base de datos, Sprint Goals en español, repositorios, releases y despliegues en Azure, y el Sprint 3. |
-| **4.0** | 30/11/2026 | Yauri Barrios, Antony | **Entrega 4 – TB2 (Sprint 4).** Pasarela de pagos Stripe en modo test en la RESTful API v2.0 (v2.1), la Web App v3.0 (v3.1) y la Landing Page v4.0. El informe alinea las user stories con la Web App y atiende las observaciones de la Entrega 3: carátula sin tabla, estadísticas de colaboración, Hypothesis Statements en español, diagramas de clases y ERD, Sprint 4, documentación de endpoints, guion de las entrevistas de validación, conclusiones y anexos con usuarios de prueba. Se incorporan las entrevistas de validación de los cuatro integrantes, el video About-the-Team y el repositorio pasa a llamarse `compucare-report`. Se incorpora Diaz Caruzo, Edgard al equipo. |
+| **1.0.0** | 20/09/2026 | Yauri Barrios, Antony | **Entrega 1 – AV1 (Sprint 1).** Primera versión del informe junto con la Landing Page v1.0.0: Capítulo I (startup, problemática y 5W2H, Lean UX Process y segmentos objetivo), Capítulo II (competidores, entrevistas y needfinding), Capítulo III (user stories y product backlog), Student Outcome y Sprint 1 (configuración de repositorios con GitFlow y Conventional Commits). |
+| **2.0.0** | 10/10/2026 | Yauri Barrios, Antony | **Entrega 2 – TB1 (Sprint 2).** Se incorpora la Web App v1.0.0 (BC01 a BC05 con API de demostración) y la Landing Page v2.0.0. El informe agrega el Capítulo IV (guías de estilo, arquitectura de información, diseño UX/UI y arquitectura DDD) y el Sprint 2. |
+| **3.0.0** | 15/11/2026 | Yauri Barrios, Antony | **Entrega 3 – AV2 (Sprint 3).** Se incorpora la RESTful API v1.0.0 junto con la Web App v2.0.0 y la Landing Page v3.0.0. El informe atiende las observaciones de la Entrega 2: carátula compacta, Bounded Contexts por dominios, Big Picture y Design-Level EventStorming, lenguaje ubicuo, C4, modelo de base de datos, Sprint Goals en español, repositorios, releases y despliegues en Azure, y el Sprint 3. |
+| **4.0.0** | 02/12/2026 | Yauri Barrios, Antony | **Entrega 4 – TB2 (Sprint 4).** Pasarela de pagos Stripe en modo test en la RESTful API v2.0.0, la Web App v3.0.0 y la Landing Page v4.0.0. El informe alinea las user stories con la Web App y atiende las observaciones de la Entrega 3: carátula sin tabla, estadísticas de colaboración, Hypothesis Statements en español, diagramas de clases y ERD, Sprint 4, documentación de endpoints, guion de las entrevistas de validación, conclusiones y anexos con usuarios de prueba. Se incorporan las entrevistas de validación de los cuatro integrantes, el video About-the-Team y el repositorio pasa a llamarse `compucare-report`. Se incorpora Diaz Caruzo, Edgard al equipo. Tras la revisión del TB2: carátula con la estructura requerida; capturas de *Insights → Contributors*; Problem Statement y tabla de hipótesis según *Lean UX* (3.ª ed.); Ubiquitous Language en inglés; escenarios adicionales en las user stories; enlace del prototipo a la Web App; diagramas C4 de contexto, contenedores y componentes alineados a los Bounded Contexts; Sprint 3 Goal orientado al negocio; capturas de ejecución y despliegue en lugar de notas pendientes; duración y captura del video About-the-Product. |
 
 ---
 
@@ -48,35 +57,25 @@ Diaz Caruzo, Edgard Daniel — u202323911</p>
 
 El trabajo colaborativo se documenta a partir del historial de los cuatro repositorios de la organización **upc-pre-202620-1asi0730-8093-UniLink** en GitHub: ramas de trabajo, commits y Pull Requests.
 
-**Método.** Las cifras corresponden a *Insights → Contributors* de GitHub al cierre del TB2, en la rama por defecto (`main`) de cada repositorio, e incluyen los commits del informe final integrados con el PR #29: [Landing Page](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/graphs/contributors), [Web Application](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/graphs/contributors), [RESTful API](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/graphs/contributors) e [Informe](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/graphs/contributors). GitHub no cuenta los commits de merge. Cuentas de GitHub: `@KazeKesh` es Yauri Barrios, Antony; `@okudiaz124`, Okuhama Diaz, Matthew; `@SergioM1r` y `@dym4njiroo` (en el informe), Miranda Romero, Sergio, y `@Dan-trax`, Diaz Caruzo, Edgard. No se cuentan los commits de personas que ya no integran el equipo (`@AldairRamos13` y `@LEFEROX`).
+**Método.** Las capturas corresponden a *Insights → Contributors* de GitHub (periodo *Last 3 months*, que cubre todo el desarrollo) al cierre del TB2, en la rama por defecto (`main`) de cada repositorio, e incluyen los commits del informe final integrados con el PR #29: [Landing Page](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/graphs/contributors), [Web Application](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/graphs/contributors), [RESTful API](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/graphs/contributors) e [Informe](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/graphs/contributors). GitHub no cuenta los commits de merge. Cuentas de GitHub: `@KazeKesh` es Yauri Barrios, Antony; `@okudiaz124`, Okuhama Diaz, Matthew; `@SergioM1r` y `@dym4njiroo` (en el informe), Miranda Romero, Sergio, y `@Dan-trax`, Diaz Caruzo, Edgard. En las capturas también aparecen `@AldairRamos13` y `@LEFEROX`, personas que ya no integran el equipo.
 
-### Commits por integrante y repositorio
+### Insights → Contributors por repositorio
 
-| Integrante | Landing Page | Web Application | RESTful API | Informe | Total |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Okuhama Diaz, Matthew | 7 | 12 | 14 | 55 | **88** |
-| Yauri Barrios, Antony | 2 | 29 | 18 | 38 | **87** |
-| Miranda Romero, Sergio | 2 | 12 | 10 | 13 | **37** |
-| Diaz Caruzo, Edgard | 8 | 9 | 11 | 6 | **34** |
-| **Total** | **19** | **62** | **53** | **112** | **246** |
+**Landing Page** (`compucare-website`)
 
-### Líneas agregadas / eliminadas por integrante
+![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
 
-| Integrante | Landing Page | Web Application | RESTful API | Informe |
-| :--- | :---: | :---: | :---: | :---: |
-| Okuhama Diaz, Matthew | +610 / −13 | +4 694 / −3 | +3 037 / −0 | +1 906 / −543 |
-| Yauri Barrios, Antony | +19 / −16 | +6 030 / −279 | +4 147 / −184 | +1 489 / −478 |
-| Miranda Romero, Sergio | +11 / −1 | +3 165 / −0 | +5 599 / −0 | +128 / −24 |
-| Diaz Caruzo, Edgard | +22 / −10 | +1 305 / −15 | +219 / −8 | +284 / −26 |
+**Web Application** (`compucare-webapp`)
 
-### Commits por entrega (todos los repositorios)
+![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
 
-| Integrante | AV1 (Sprint 1) | TB1 (Sprint 2) | AV2 (Sprint 3) | TB2 (Sprint 4) | Total |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Okuhama Diaz, Matthew | 33 | 3 | 19 | 33 | **88** |
-| Yauri Barrios, Antony | 8 | 3 | 6 | 70 | **87** |
-| Miranda Romero, Sergio | 5 | 2 | 6 | 24 | **37** |
-| Diaz Caruzo, Edgard | — | — | — | 34 | **34** |
+**RESTful API** (`compucare-platform`)
+
+![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+
+**Informe** (`compucare-report`)
+
+![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
 
 ### Pull Requests verificables
 
@@ -99,7 +98,7 @@ El trabajo colaborativo se documenta a partir del historial de los cuatro reposi
 | [PR #21](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/pull/21) | Informe | Okuhama Diaz, Matthew | Documentación del Sprint 2, conclusiones y anexos |
 | [PR #29](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/pull/29) | Informe | Los cuatro integrantes | Informe final del TB2: perfiles, modelos por *Bounded Context*, Sprints 3 y 4, entrevistas de validación y anexos |
 
-**Observación:** los cuatro integrantes registran commits en los cuatro repositorios. En el informe, cada integrante documentó su propio perfil, su entrevista de validación y las secciones de los *Bounded Contexts* y sprints que lideró. Las capturas de *Insights → Contributors* de cada repositorio se adjuntan en el Anexo F.
+**Observación:** los cuatro integrantes registran commits en los cuatro repositorios. En el informe, cada integrante documentó su propio perfil, su entrevista de validación y las secciones de los *Bounded Contexts* y sprints que lideró. Los enlaces a *Insights → Contributors* de cada repositorio también se listan en el Anexo F.
 
 ---
 
@@ -239,8 +238,8 @@ El curso contribuye al cumplimiento del Student Outcome ABET:
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 | :--- | :--- | :--- |
-| **Trabaja en equipo para proporcionar liderazgo en forma conjunta** | **Miranda Romero, Sergio**<br>*AV1*<br>• Coordinó la definición del problema de TI en PYMEs y redactó el análisis 5W2H.<br>• Delimitó el alcance del MVP a la aplicación web, sin componentes móviles.<br>*TB1*<br>• Actualizó las User Stories, agregó las Technical Stories y reformuló los Hypothesis Statements.<br>*AV2*<br>• Lideró el Big Picture Event Storming en sus cuatro fases y el lenguaje ubicuo.<br>*TB2*<br>• Lideró en la RESTful API los contextos BC01 Identity and Access y BC03 Subscriptions, y la migración inicial de la base de datos.<br><br>**Yauri Barrios, Antony**<br>*AV1*<br>• Participó en la definición y organización del análisis de competidores.<br>• Contribuyó en la elaboración de los apartados de entrevistas, needfinding y herramientas de análisis UX.<br>• Coordinó con el equipo la organización de la información y evidencias del Capítulo 2.<br>*TB1*<br>• Actualizó el registro de entrevistas del Capítulo 2 y los perfiles del equipo.<br>*AV2*<br>• Lideró la primera versión de la RESTful API y su despliegue en Azure App Service y Azure Static Web Apps.<br>• Elaboró el Design-Level Event Storming del BC02.<br>*TB2*<br>• Lideró el cambio de la pasarela de pagos de Culqi a Stripe en modo test y la publicación de los releases de cada entrega.<br><br>**Okuhama Diaz, Matthew**<br>*AV1*<br>• Asumió el rol de Aspect Leader en la publicación de la Landing Page del Sprint 1.<br>• Definió las convenciones de control de versiones con GitFlow y Conventional Commits.<br>*TB1*<br>• Lideró la documentación del Sprint 2, las conclusiones, la bibliografía y los anexos.<br>*AV2*<br>• Lideró la atención de las observaciones docentes sobre DDD, EventStorming, C4 y el modelo de base de datos.<br>*TB2*<br>• Lideró el *shared kernel* de la Web App y de la RESTful API, y el contexto BC04 Service Requests en ambos.<br><br>**Diaz Caruzo, Edgard**<br>*TB2*<br>• Lideró el puerto y el adaptador de la pasarela de pagos en la RESTful API y su integración en la Web App.<br>• Lideró las mejoras de la Landing Page v4.0: acciones del hero, panel de demostración y footer. | • El liderazgo compartido permitió acotar el proyecto a un MVP web enfocado y viable desde el AV1.<br><br>• Rotar el liderazgo por *Bounded Context* en el AV2 y el TB2 permitió que cada integrante sea responsable de una parte del dominio en la Web App y en la RESTful API.<br><br>• Separar la pasarela de pagos en un puerto permitió cambiar de proveedor en el TB2 sin afectar el trabajo de los demás. |
-| **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos.** | **Miranda Romero, Sergio**<br>*AV1*<br>• Planificó las entregas del Capítulo 1 y guió la elaboración de los supuestos e hipótesis Lean UX.<br>• Consolidó el Lean UX Canvas v2 priorizando los 2 segmentos de usuario clave.<br>• Elaboró los Impact Maps de ambos segmentos.<br>*TB1*<br>• Coordinó con el equipo el alineamiento de las historias del backlog con el Capítulo III.<br>*AV2*<br>• Documentó con fotos y descripciones cada fase del EventStorming para que el equipo validara el modelo del dominio.<br>*TB2*<br>• Implementó el BC02, la internacionalización ES/EN y la API de demostración de la Web App.<br>• Grabó y publicó el nuevo video About-the-Product en la Landing Page.<br>• Actualizó en el informe las user stories, el product backlog, los modelos de BC01 y BC03 y registró su entrevista de validación del Segmento 2.<br><br>**Yauri Barrios, Antony**<br>*AV1*<br>• Organizó y desarrolló contenido correspondiente a competidores, entrevistas y needfinding.<br>• Elaboró herramientas de análisis como User Personas, User Task Matrix, User Journey Mapping y Empathy Mapping.<br>• Coordinó la integración de los resultados obtenidos en las diferentes actividades del Capítulo 2.<br>*TB1*<br>• Integró los avances de los compañeros en el informe y en la Web App.<br>*AV2*<br>• Corrigió la carátula y actualizó los repositorios, releases y despliegues del informe.<br>• Enlazó la Landing Page con la aplicación web publicada.<br>*TB2*<br>• Implementó el BC01 y el BC03 en la Web App, y el BC02 y el BC05 en la RESTful API.<br>• Revisó e integró mediante Pull Requests los aportes de todos los integrantes.<br>• Integró el informe final: estadísticas de colaboración, repositorios y releases, Sprint 3, anexos y su entrevista de validación del Segmento 1.<br><br>**Okuhama Diaz, Matthew**<br>*AV1*<br>• Estructuró y documentó las tareas del Sprint Backlog 1, organizando las evidencias de ejecución y colaboración.<br>• Elaboró los diagramas del Capítulo IV: wireframes, mock-ups, user flows, C4, clases y base de datos.<br>• Facilitó el trabajo paralelo del equipo mediante GitFlow y la gestión de permisos en GitHub.<br>*TB1*<br>• Desarrolló el BC04 Service Requests en la Web App y actualizó la Landing Page v2.0.<br>*AV2*<br>• Integró la interfaz bilingüe de la Web App y el video About-the-Product en la Landing Page.<br>*TB2*<br>• Implementó el BC05 en la Web App y el contexto de notificaciones en la RESTful API.<br>• Redactó en el informe el guion de validación, la entrevista del técnico de soporte, los resultados por tarea, el Student Outcome y las conclusiones.<br><br>**Diaz Caruzo, Edgard**<br>*TB2*<br>• Se integró al equipo en el TB2 y desarrolló el pago de cotizaciones, renovación y registro en la pasarela de pruebas.<br>• Documentó la configuración de las llaves de prueba y los endpoints de pago.<br>• Documentó en el informe su perfil, el Sprint 4, el modelo de BC05, su entrevista de validación del Segmento 2 y los hallazgos según heurísticas. | • La planificación por entrega permitió cumplir los entregables del AV1, TB1, AV2 y TB2 con un release de cada producto.<br><br>• La estandarización temprana de los entornos de desarrollo y de GitFlow facilitó el cumplimiento de las metas técnicas sin conflictos de código.<br><br>• La revisión por Pull Requests en el TB2 permitió integrar al nuevo integrante y repartir los commits entre los cuatro miembros del equipo. |
+| **Trabaja en equipo para proporcionar liderazgo en forma conjunta** | **Miranda Romero, Sergio**<br>*AV1*<br>• Coordinó la definición del problema de TI en PYMEs y redactó el análisis 5W2H.<br>• Delimitó el alcance del MVP a la aplicación web, sin componentes móviles.<br>*TB1*<br>• Actualizó las User Stories, agregó las Technical Stories y reformuló los Hypothesis Statements.<br>*AV2*<br>• Lideró el Big Picture Event Storming en sus cuatro fases y el lenguaje ubicuo.<br>*TB2*<br>• Lideró en la RESTful API los contextos BC01 Identity and Access y BC03 Subscriptions, y la migración inicial de la base de datos.<br><br>**Yauri Barrios, Antony**<br>*AV1*<br>• Participó en la definición y organización del análisis de competidores.<br>• Contribuyó en la elaboración de los apartados de entrevistas, needfinding y herramientas de análisis UX.<br>• Coordinó con el equipo la organización de la información y evidencias del Capítulo 2.<br>*TB1*<br>• Actualizó el registro de entrevistas del Capítulo 2 y los perfiles del equipo.<br>*AV2*<br>• Lideró la primera versión de la RESTful API y su despliegue en Azure App Service y Azure Static Web Apps.<br>• Elaboró el Design-Level Event Storming del BC02.<br>*TB2*<br>• Lideró el cambio de la pasarela de pagos de Culqi a Stripe en modo test y la publicación de los releases de cada entrega.<br><br>**Okuhama Diaz, Matthew**<br>*AV1*<br>• Asumió el rol de Aspect Leader en la publicación de la Landing Page del Sprint 1.<br>• Definió las convenciones de control de versiones con GitFlow y Conventional Commits.<br>*TB1*<br>• Lideró la documentación del Sprint 2, las conclusiones, la bibliografía y los anexos.<br>*AV2*<br>• Lideró la atención de las observaciones docentes sobre DDD, EventStorming, C4 y el modelo de base de datos.<br>*TB2*<br>• Lideró el *shared kernel* de la Web App y de la RESTful API, y el contexto BC04 Service Requests en ambos.<br><br>**Diaz Caruzo, Edgard**<br>*TB2*<br>• Lideró el puerto y el adaptador de la pasarela de pagos en la RESTful API y su integración en la Web App.<br>• Lideró las mejoras de la Landing Page v4.0.0: acciones del hero, panel de demostración y footer. | • El liderazgo compartido permitió acotar el proyecto a un MVP web enfocado y viable desde el AV1.<br><br>• Rotar el liderazgo por *Bounded Context* en el AV2 y el TB2 permitió que cada integrante sea responsable de una parte del dominio en la Web App y en la RESTful API.<br><br>• Separar la pasarela de pagos en un puerto permitió cambiar de proveedor en el TB2 sin afectar el trabajo de los demás. |
+| **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos.** | **Miranda Romero, Sergio**<br>*AV1*<br>• Planificó las entregas del Capítulo 1 y guió la elaboración de los supuestos e hipótesis Lean UX.<br>• Consolidó el Lean UX Canvas v2 priorizando los 2 segmentos de usuario clave.<br>• Elaboró los Impact Maps de ambos segmentos.<br>*TB1*<br>• Coordinó con el equipo el alineamiento de las historias del backlog con el Capítulo III.<br>*AV2*<br>• Documentó con fotos y descripciones cada fase del EventStorming para que el equipo validara el modelo del dominio.<br>*TB2*<br>• Implementó el BC02, la internacionalización ES/EN y la API de demostración de la Web App.<br>• Grabó y publicó el nuevo video About-the-Product en la Landing Page.<br>• Actualizó en el informe las user stories, el product backlog, los modelos de BC01 y BC03 y registró su entrevista de validación del Segmento 2.<br><br>**Yauri Barrios, Antony**<br>*AV1*<br>• Organizó y desarrolló contenido correspondiente a competidores, entrevistas y needfinding.<br>• Elaboró herramientas de análisis como User Personas, User Task Matrix, User Journey Mapping y Empathy Mapping.<br>• Coordinó la integración de los resultados obtenidos en las diferentes actividades del Capítulo 2.<br>*TB1*<br>• Integró los avances de los compañeros en el informe y en la Web App.<br>*AV2*<br>• Corrigió la carátula y actualizó los repositorios, releases y despliegues del informe.<br>• Enlazó la Landing Page con la aplicación web publicada.<br>*TB2*<br>• Implementó el BC01 y el BC03 en la Web App, y el BC02 y el BC05 en la RESTful API.<br>• Revisó e integró mediante Pull Requests los aportes de todos los integrantes.<br>• Integró el informe final: estadísticas de colaboración, repositorios y releases, Sprint 3, anexos y su entrevista de validación del Segmento 1.<br><br>**Okuhama Diaz, Matthew**<br>*AV1*<br>• Estructuró y documentó las tareas del Sprint Backlog 1, organizando las evidencias de ejecución y colaboración.<br>• Elaboró los diagramas del Capítulo IV: wireframes, mock-ups, user flows, C4, clases y base de datos.<br>• Facilitó el trabajo paralelo del equipo mediante GitFlow y la gestión de permisos en GitHub.<br>*TB1*<br>• Desarrolló el BC04 Service Requests en la Web App y actualizó la Landing Page v2.0.0.<br>*AV2*<br>• Integró la interfaz bilingüe de la Web App y el video About-the-Product en la Landing Page.<br>*TB2*<br>• Implementó el BC05 en la Web App y el contexto de notificaciones en la RESTful API.<br>• Redactó en el informe el guion de validación, la entrevista del técnico de soporte, los resultados por tarea, el Student Outcome y las conclusiones.<br><br>**Diaz Caruzo, Edgard**<br>*TB2*<br>• Se integró al equipo en el TB2 y desarrolló el pago de cotizaciones, renovación y registro en la pasarela de pruebas.<br>• Documentó la configuración de las llaves de prueba y los endpoints de pago.<br>• Documentó en el informe su perfil, el Sprint 4, el modelo de BC05, su entrevista de validación del Segmento 2 y los hallazgos según heurísticas. | • La planificación por entrega permitió cumplir los entregables del AV1, TB1, AV2 y TB2 con un release de cada producto.<br><br>• La estandarización temprana de los entornos de desarrollo y de GitFlow facilitó el cumplimiento de las metas técnicas sin conflictos de código.<br><br>• La revisión por Pull Requests en el TB2 permitió integrar al nuevo integrante y repartir los commits entre los cuatro miembros del equipo. |
 
 ---
 
@@ -369,7 +368,12 @@ Desarrollar e implementar una aplicación web multi-rol que permita a las PYMEs 
 ### 1.2.2. Lean UX Process
 #### 1.2.2.1. Lean UX Problem Statements
 
-Las pequeñas y medianas empresas enfrentan una baja productividad y costos imprevistos debido a la falta de trazabilidad y organización en el soporte técnico de sus computadoras. Hemos observado que los administradores no cuentan con visibilidad sobre el estado de sus reparaciones ni sobre el consumo exacto del plan contratado.
+* **Estado actual:** el soporte técnico informático de las pequeñas y medianas empresas (PYMEs) se ha centrado principalmente en técnicos independientes y atenciones de emergencia, coordinados por canales informales. Hemos observado que los administradores no tienen visibilidad sobre el estado de sus reparaciones ni sobre el consumo exacto del plan contratado, lo que genera baja productividad y costos imprevistos.
+* **Cómo atenderá la brecha nuestro producto:** CompuCare centralizará en una plataforma web de suscripción las solicitudes de soporte, el saldo de horas y mantenimientos del plan, la aprobación de cotizaciones adicionales y el historial técnico de cada equipo.
+* **Enfoque inicial:** los responsables de las empresas suscriptoras (dueños, administradores y gerentes) y sus empleados, que reportan las fallas de sus equipos.
+* **Criterios de éxito:** sabremos que tenemos éxito cuando veamos un incremento del 25% en la tasa de renovación mensual de suscripciones y una reducción del 40% en el tiempo promedio entre la emisión de una cotización adicional y su aprobación o rechazo.
+
+**¿Cómo podríamos** ofrecer a las PYMEs una plataforma web transparente que centralice las atenciones técnicas y el saldo de su plan, de modo que renueven su suscripción y aprueben las cotizaciones adicionales en menos tiempo?
 
 #### 1.2.2.2. Lean UX Assumptions
 
@@ -419,6 +423,15 @@ Las pequeñas y medianas empresas enfrentan una baja productividad y costos impr
   * **si** los técnicos de soporte y los administradores de las empresas
   * **obtienen** la posibilidad de consultar las intervenciones pasadas asociadas al código o número de serie de cada computadora, sin tener que explicar las fallas desde cero
   * **con** un historial web por equipo.
+
+**Tabla de hipótesis.** Cada fila combina los cuadros 2 (*Business outcomes*), 3 (*Users*), 4 (*User benefits*) y 5 (*Solution ideas*) del Lean UX Canvas, según la plantilla *"Creemos que [resultado de negocio] se logrará si [usuario] obtiene [beneficio] con [funcionalidad]"*.
+
+| N.° | Creemos que lograremos (resultado de negocio) | si (usuario) | obtiene (beneficio) | con (funcionalidad) |
+| :---: | :--- | :--- | :--- | :--- |
+| H1 | Un aumento del 25% en la tasa de renovación mensual de suscripciones | Los administradores de las empresas | Conocer los planes de soporte y completar su registro e inicio de sesión sin fricciones | Landing Page y panel de presentación |
+| H2 | Mayor retención de clientes y rentabilidad sostenida por la transparencia del servicio | Los administradores de las empresas | Saber con exactitud y en tiempo real cuántas horas de soporte y mantenimientos preventivos les quedan en el mes | Panel web de control de consumo (Dashboard) |
+| H3 | Una reducción del 40% en el tiempo entre la emisión de una cotización adicional y su aprobación o rechazo | Los administradores de las empresas | Revisar, aprobar o rechazar con transparencia los gastos en repuestos antes del trabajo técnico | Módulo web de cotizaciones adicionales |
+| H4 | Una atención técnica más rápida y mayor satisfacción que impulse las renovaciones mensuales | Los técnicos de soporte y los administradores de las empresas | Consultar las intervenciones pasadas de cada computadora sin explicar las fallas desde cero | Historial web por equipo |
 
 #### 1.2.2.4. Lean UX Canvas
 
@@ -1055,7 +1068,7 @@ Se ordenaron los eventos siguiendo tres escenarios representativos. En el **fluj
 | :--- | :--- |
 | Atención correctiva | Falla reportada → Ticket registrado → Técnico asignado → Diagnóstico iniciado → Atención registrada |
 | Suscripción | Empresa registrada → Plan seleccionado → Suscripción activada → Cobertura consultada → Horas consumidas |
-| Servicio adicional | Diagnóstico realizado → Cotización generada → Aprobación o rechazo → Pago simulado cuando corresponda |
+| Servicio adicional | Diagnóstico realizado → Cotización generada → Aprobación o rechazo → Pago con Stripe en modo test cuando corresponda |
 
 La espera de aprobación de cotizaciones y los límites de cobertura son puntos de decisión del proceso, no simples elementos de interfaz.
 
@@ -1074,7 +1087,7 @@ En esta fase se distinguen actores, comandos y reglas que desencadenan los event
 | Técnico | Generar cotización | Debe estar asignado al ticket | Cotización generada |
 | Administrador empresarial | Aprobar/rechazar cotización | Debe pertenecer a su empresa y estar pendiente | Cotización resuelta |
 
-**Punto de mejora identificado:** el servidor de demostración no impide cerrar una solicitud solo por existir una cotización todavía pendiente; esa validación de negocio debe definirse y probarse antes del backend definitivo.
+**Regla de negocio identificada:** una solicitud no puede cerrarse mientras su cotización esté pendiente o rechazada. El servidor de demostración del Sprint 2 no la aplicaba; la RESTful API la aplica desde el Sprint 3 y responde `409 Conflict` (ver 5.2.3.5).
 
 <img src="assets/Capitulo II/big-picture-assets/big-picture-event-storming-CLOSE.PNG" />
 
@@ -1089,6 +1102,7 @@ El resultado conceptual se organiza de acuerdo con los *Bounded Contexts* y sus 
 | **Supporting** | **BC02 — Companies and Equipment** | Empresas, empleados vinculados, equipos y ubicaciones |
 | **Supporting** | **BC05 — Quotations and Payments** | Cotizaciones de servicios adicionales y pagos con la pasarela Stripe en modo test |
 | **Generic** | **BC01 — Identity and Access** | Identidad, autenticación, autorización y recuperación de acceso |
+| **Generic** | **Notifications** | Avisos internos que BC04 y BC05 generan para los usuarios |
 
 Esta clasificación expresa la diferenciación de negocio: la atención técnica y su cobertura por suscripción constituyen el núcleo del servicio. No modifica los códigos BC ni los identificadores de historias.
 
@@ -1098,23 +1112,32 @@ Esta clasificación expresa la diferenciación de negocio: la atención técnica
 
 El *Ubiquitous Language* reúne los términos que el equipo debe utilizar consistentemente en los modelos, conversaciones, historias de usuario y código.
 
-| Término | Significado dentro de CompuCare | Contexto |
+| Term | Significado dentro de CompuCare | Bounded Context |
 | :--- | :--- | :--- |
-| Empresa suscriptora (*Company*) | Organización que contrata soporte y registra sus equipos | BC02 |
-| Responsable empresarial (*Company Manager*) | Usuario autorizado para gestionar la empresa y aprobar gastos adicionales | BC01 / BC02 |
-| Empleado (*Employee*) | Persona de la empresa que utiliza un equipo y registra incidencias | BC01 / BC02 |
-| Equipo (*Equipment*) | Activo informático identificado, registrado y asociado con una empresa | BC02 |
-| Ubicación (*Location*) | Sede o escritorio donde está instalado un equipo | BC02 |
-| Plan (*Plan*) | Oferta de cobertura, horas y mantenimientos preventivos | BC03 |
-| Suscripción (*Subscription*) | Contratación de un plan por una empresa durante un período | BC03 |
-| Bolsa de horas (*Support Hours*) | Cantidad mensual de horas de soporte incluidas en el plan | BC03 |
-| Ticket (*Service Request*) | Solicitud de atención relacionada con una incidencia o equipo | BC04 |
-| Asignación (*Assignment*) | Vínculo entre un ticket y el técnico responsable | BC04 |
-| Diagnóstico (*Diagnosis*) | Resultado técnico de la evaluación de la falla | BC04 |
-| Intervención (*Work Log*) | Registro del trabajo realizado y tiempo empleado | BC04 |
-| Cotización (*Quotation*) | Propuesta de cobro por repuestos o servicios adicionales | BC05 |
-| Aprobación (*Approval*) | Decisión del responsable empresarial sobre una cotización | BC05 |
-| Pago en modo test (*Test-mode Payment*) | Cobro con una tarjeta de prueba en la pasarela Stripe en modo test (llaves `pk_test_` / `sk_test_`), sin transacción bancaria real | BC05 |
+| **User** | Cuenta de acceso a la plataforma, identificada por su correo y con un único rol. | BC01 Identity and Access |
+| **Administrator** | Cuenta principal de la empresa, creada al registrarla en CompuCare. Gestiona equipos, ubicaciones y empleados, y aprueba o rechaza cotizaciones. | BC01 Identity and Access |
+| **Company Manager** | Responsable de la empresa con los mismos permisos de gestión que el *Administrator*. | BC01 Identity and Access |
+| **Employee** | Persona de la empresa que usa un equipo y registra *Service Requests* cuando falla. | BC01 Identity and Access |
+| **Technician** | Técnico de UniLink que atiende solo los *Service Requests* que tiene asignados. | BC01 Identity and Access |
+| **System Administrator** | Administrador de UniLink que gestiona a los técnicos y asigna los *Service Requests*. | BC01 Identity and Access |
+| **Password Reset Token** | Código temporal enviado por correo para recuperar la contraseña. | BC01 Identity and Access |
+| **Company** | Organización que contrata un plan de soporte y registra sus equipos. | BC02 Companies and Equipment |
+| **Location** | Sede u oficina de la *Company* donde están instalados sus equipos. | BC02 Companies and Equipment |
+| **Equipment** | Computadora registrada por la *Company*; su estado es *Operational* o *InRepair*. | BC02 Companies and Equipment |
+| **Equipment Assignment** | Registro histórico de cada cambio de *Employee* responsable de un *Equipment*. | BC02 Companies and Equipment |
+| **Plan** | Oferta de soporte con precio mensual, horas de soporte y visitas preventivas incluidas. | BC03 Subscriptions and Coverage |
+| **Subscription** | Contratación de un *Plan* por una *Company*, con sus *Monthly Hours*, horas usadas y fecha de renovación. | BC03 Subscriptions and Coverage |
+| **Monthly Hours** | Horas de soporte que incluye la *Subscription* en cada periodo mensual. | BC03 Subscriptions and Coverage |
+| **Coverage Consumption** | Descuento de horas de la *Subscription* por un *Service Request* atendido. | BC03 Subscriptions and Coverage |
+| **Maintenance Visit** | Visita de mantenimiento preventivo programada sobre uno o más equipos de la *Company*. | BC03 Subscriptions and Coverage |
+| **Service Request** | Ticket que registra un *Employee* sobre un *Equipment*. Pasa por los estados *PendingAssignment*, *Assigned*, *InDiagnosis*, *Resolved* o *Cancelled*. | BC04 Service Requests |
+| **Diagnosis** | Resultado de la evaluación técnica de la falla, registrado por el *Technician*. | BC04 Service Requests |
+| **Work Hours** | Horas de trabajo que el *Technician* registra al atender un *Service Request*. | BC04 Service Requests |
+| **Timeline Entry** | Paso del historial de un *Service Request*, con su estado y fecha. | BC04 Service Requests |
+| **Quotation** | Propuesta de cobro por repuestos o servicios adicionales, formada por *Quotation Lines*. Sus estados son *Pending*, *Approved*, *Rejected* o *Paid*. | BC05 Quotations and Payments |
+| **Approval** | Decisión del *Administrator* o del *Company Manager* de aprobar o rechazar una *Quotation*. | BC05 Quotations and Payments |
+| **Test-mode Payment** | Pago de una *Quotation* con una tarjeta de prueba en la pasarela Stripe en modo test (llaves `pk_test_` / `sk_test_`), sin transacción bancaria real. | BC05 Quotations and Payments |
+| **Notification** | Mensaje interno que recibe un *User* cuando cambia algo que le concierne. | Notifications |
 
 # Capítulo III: Requirements Specification
 
@@ -1138,40 +1161,40 @@ El *Ubiquitous Language* reúne los términos que el equipo debe utilizar consis
 
 | Epic / Story ID | Título | Descripción | Criterios de Aceptación | Relacionado con |
 | :--- | :--- | :--- | :--- | :--- |
-| **US-01** | Registro de Admin MYPE | **Como** Admin MYPE,<br>**quiero** registrarme con mi correo corporativo,<br>**para** crear la cuenta de mi empresa. | **Escenario 1 (Éxito):**<br>- **Dado** un formulario válido,<br>- **Cuando** el usuario envía los datos,<br>- **Entonces** se crea la cuenta y recibe un correo de confirmación.<br><br>**Escenario 2 (Fallo):**<br>- **Dado** un correo ya registrado,<br>- **Cuando** intenta registrarse,<br>- **Entonces** el sistema muestra el error "El correo ya está en uso". | EP-01 |
-| **US-02** | Inicio de Sesión | **Como** Usuario,<br>**quiero** iniciar sesión con credenciales,<br>**para** acceder a mi panel según mi rol. | **Escenario 1 (Éxito):**<br>- **Dado** credenciales correctas,<br>- **Cuando** presiona "Ingresar",<br>- **Entonces** es redirigido al dashboard correspondiente a su rol.<br><br>**Escenario 2 (Fallo):**<br>- **Dado** una contraseña incorrecta,<br>- **Cuando** intenta ingresar,<br>- **Entonces** ve el mensaje "Credenciales inválidas". | EP-01 |
-| **US-03** | Recuperación de Password | **Como** Usuario,<br>**quiero** restablecer mi contraseña con un token al correo,<br>**para** recuperar mi acceso. | **Escenario 1 (Envío de enlace):**<br>- **Dado** un correo válido en el sistema,<br>- **Cuando** solicita recuperación,<br>- **Entonces** recibe un link seguro con vigencia de 15 min.<br><br>**Escenario 2 (Token expirado):**<br>- **Dado** un enlace de recuperación antiguo,<br>- **Cuando** intenta cambiar la clave,<br>- **Entonces** el sistema deniega el cambio por caducidad. | EP-01 |
+| **US-01** | Registro de Admin MYPE | **Como** Admin MYPE,<br>**quiero** registrarme con mi correo corporativo,<br>**para** crear la cuenta de mi empresa. | **Escenario 1 (Registro de la empresa):**<br>- **Dado** un formulario válido,<br>- **Cuando** el usuario envía los datos,<br>- **Entonces** se crea la cuenta y recibe un correo de confirmación.<br><br>**Escenario 2 (Correo ya registrado):**<br>- **Dado** un correo ya registrado,<br>- **Cuando** intenta registrarse,<br>- **Entonces** el sistema muestra el error "El correo ya está en uso".<br><br>**Escenario 3 (RUC ya registrado):**<br>- **Dado** el RUC de una empresa que ya tiene cuenta en CompuCare,<br>- **Cuando** envía el formulario de registro,<br>- **Entonces** el sistema indica que el RUC ya está registrado y no crea la empresa.<br><br>**Escenario 4 (Contraseña muy corta):**<br>- **Dado** una contraseña de menos de seis caracteres,<br>- **Cuando** intenta registrarse,<br>- **Entonces** el sistema pide una contraseña de al menos seis caracteres. | EP-01 |
+| **US-02** | Inicio de Sesión | **Como** Usuario,<br>**quiero** iniciar sesión con credenciales,<br>**para** acceder a mi panel según mi rol. | **Escenario 1 (Acceso según el rol):**<br>- **Dado** credenciales correctas,<br>- **Cuando** presiona "Ingresar",<br>- **Entonces** es redirigido al dashboard correspondiente a su rol.<br><br>**Escenario 2 (Credenciales inválidas):**<br>- **Dado** una contraseña incorrecta,<br>- **Cuando** intenta ingresar,<br>- **Entonces** ve el mensaje "Credenciales inválidas". | EP-01 |
+| **US-03** | Recuperación de Password | **Como** Usuario,<br>**quiero** restablecer mi contraseña con un token al correo,<br>**para** recuperar mi acceso. | **Escenario 1 (Envío de enlace):**<br>- **Dado** un correo válido en el sistema,<br>- **Cuando** solicita recuperación,<br>- **Entonces** recibe un link seguro con vigencia de 15 min.<br><br>**Escenario 2 (Token expirado):**<br>- **Dado** un enlace de recuperación antiguo,<br>- **Cuando** intenta cambiar la clave,<br>- **Entonces** el sistema deniega el cambio por caducidad.<br><br>**Escenario 3 (Nueva contraseña inválida):**<br>- **Dado** un token de recuperación vigente,<br>- **Cuando** ingresa una nueva contraseña de menos de seis caracteres,<br>- **Entonces** el sistema no la acepta y pide al menos seis caracteres. | EP-01 |
 | **US-04** | Visualizar Planes | **Como** Visitante,<br>**quiero** ver los planes en el Landing Page,<br>**para** evaluar costos y coberturas. | **Escenario 1 (Vista Desktop):**<br>- **Dado** que navega a la sección de precios,<br>- **Cuando** la pantalla carga,<br>- **Entonces** visualiza 3 tarjetas comparativas en paralelo.<br><br>**Escenario 2 (Interacción):**<br>- **Dado** un plan elegido,<br>- **Cuando** hace clic en "Comenzar",<br>- **Entonces** es redirigido al registro preseleccionando el plan. | EP-02 |
-| **US-05** | Contratar Plan Mensual | **Como** Admin MYPE,<br>**quiero** suscribirme a un plan pagando con tarjeta en la pasarela Stripe (modo test),<br>**para** iniciar la cobertura de mis equipos. | **Escenario 1 (Pago aprobado en modo test):**<br>- **Dado** un plan elegido y datos de facturación válidos,<br>- **Cuando** paga en el campo de tarjeta de Stripe con la tarjeta de prueba 4242 4242 4242 4242 (cualquier fecha futura y cualquier CVC),<br>- **Entonces** la API cobra el precio del plan con la llave de prueba `sk_test_`, la suscripción queda "Activa" y se habilitan sus horas y visitas preventivas.<br><br>**Escenario 2 (Tarjeta rechazada):**<br>- **Dado** la tarjeta de prueba 4000 0000 0000 9995 (fondos insuficientes),<br>- **Cuando** intenta pagar el plan,<br>- **Entonces** el sistema muestra que Stripe rechazó la tarjeta y la suscripción no se activa ni cambia de plan. | EP-02 |
+| **US-05** | Contratar Plan Mensual | **Como** Admin MYPE,<br>**quiero** suscribirme a un plan pagando con tarjeta en la pasarela Stripe (modo test),<br>**para** iniciar la cobertura de mis equipos. | **Escenario 1 (Pago aprobado en modo test):**<br>- **Dado** un plan elegido y datos de facturación válidos,<br>- **Cuando** paga en el campo de tarjeta de Stripe con la tarjeta de prueba 4242 4242 4242 4242 (cualquier fecha futura y cualquier CVC),<br>- **Entonces** la API cobra el precio del plan con la llave de prueba `sk_test_`, la suscripción queda "Activa" y se habilitan sus horas y visitas preventivas.<br><br>**Escenario 2 (Tarjeta rechazada):**<br>- **Dado** la tarjeta de prueba 4000 0000 0000 9995 (fondos insuficientes),<br>- **Cuando** intenta pagar el plan,<br>- **Entonces** el sistema muestra que Stripe rechazó la tarjeta y la suscripción no se activa ni cambia de plan.<br><br>**Escenario 3 (Pasarela no disponible):**<br>- **Dado** que la pasarela Stripe en modo test no responde o no está configurada,<br>- **Cuando** intenta pagar el plan,<br>- **Entonces** el sistema informa que la pasarela no está disponible y la suscripción no cambia. | EP-02 |
 | **US-06** | Cancelar Suscripción | **Como** Admin MYPE,<br>**quiero** cancelar la renovación automática,<br>**para** dar de baja el servicio. | **Escenario 1 (Cancelación confirmada):**<br>- **Dado** una suscripción activa,<br>- **Cuando** solicita cancelar y confirma,<br>- **Entonces** el plan no se renueva el siguiente mes.<br><br>**Escenario 2 (Servicio remanente):**<br>- **Dado** una cancelación en curso,<br>- **Cuando** revisa su cuenta,<br>- **Entonces** aún puede usar el saldo de horas hasta el fin del ciclo. | EP-02 |
 | **US-07** | Completar Perfil Empresa | **Como** Admin MYPE,<br>**quiero** registrar el RUC y dirección,<br>**para** formalizar los datos de facturación. | **Escenario 1 (Guardado exitoso):**<br>- **Dado** un RUC válido de 11 dígitos,<br>- **Cuando** actualiza el perfil,<br>- **Entonces** los datos se guardan en el sistema.<br><br>**Escenario 2 (Validación RUC):**<br>- **Dado** un RUC de 10 dígitos,<br>- **Cuando** intenta guardar,<br>- **Entonces** el formulario bloquea la acción indicando error. | EP-03 |
-| **US-08** | Registrar Empleados | **Como** Admin MYPE,<br>**quiero** dar de alta a mis empleados con su nombre, correo y cargo,<br>**para** que puedan reportar fallas de sus equipos. | **Escenario 1 (Alta exitosa):**<br>- **Dado** un correo que no está registrado en CompuCare,<br>- **Cuando** el admin registra al empleado,<br>- **Entonces** el empleado aparece en la lista de empleados y recibe por correo una contraseña temporal para su primer ingreso.<br><br>**Escenario 2 (Correo duplicado):**<br>- **Dado** un correo ya registrado,<br>- **Cuando** intenta registrar al empleado,<br>- **Entonces** el sistema muestra que el correo ya está registrado y no crea la cuenta. | EP-03 |
+| **US-08** | Registrar Empleados | **Como** Admin MYPE,<br>**quiero** dar de alta a mis empleados con su nombre, correo y cargo,<br>**para** que puedan reportar fallas de sus equipos. | **Escenario 1 (Alta exitosa):**<br>- **Dado** un correo que no está registrado en CompuCare,<br>- **Cuando** el admin registra al empleado,<br>- **Entonces** el empleado aparece en la lista de empleados y recibe por correo una contraseña temporal para su primer ingreso.<br><br>**Escenario 2 (Correo duplicado):**<br>- **Dado** un correo ya registrado,<br>- **Cuando** intenta registrar al empleado,<br>- **Entonces** el sistema muestra que el correo ya está registrado y no crea la cuenta.<br><br>**Escenario 3 (Datos inválidos):**<br>- **Dado** un nombre vacío o un correo con formato inválido,<br>- **Cuando** intenta registrar al empleado,<br>- **Entonces** el sistema indica que el nombre o el correo no son válidos. | EP-03 |
 | **US-09** | Desactivar Empleado | **Como** Admin MYPE,<br>**quiero** desactivar el acceso de un empleado,<br>**para** mantener la seguridad si es despedido. | **Escenario 1 (Desactivación):**<br>- **Dado** un empleado activo,<br>- **Cuando** el admin cambia su estado a inactivo,<br>- **Entonces** el empleado pierde acceso al portal inmediatamente.<br><br>**Escenario 2 (Historial intacto):**<br>- **Dado** un empleado desactivado,<br>- **Cuando** se revisan los tickets antiguos,<br>- **Entonces** el nombre del empleado sigue asociado a sus reportes. | EP-03 |
-| **US-10** | Registrar Equipo (PC/Laptop) | **Como** Admin MYPE,<br>**quiero** registrar el número de serie de una PC,<br>**para** agregarla a la cobertura. | **Escenario 1 (Registro único):**<br>- **Dado** un número de serie no registrado,<br>- **Cuando** se guarda el equipo,<br>- **Entonces** aparece en el inventario activo de la empresa.<br><br>**Escenario 2 (Serie duplicada):**<br>- **Dado** un número de serie ya existente,<br>- **Cuando** intenta registrarlo,<br>- **Entonces** se muestra un mensaje de error por duplicidad. | EP-04 |
-| **US-11** | Gestionar Sedes y Ubicación de Equipos | **Como** Admin MYPE,<br>**quiero** registrar las sedes y escritorios de mi empresa y asignarlos a cada equipo,<br>**para** que el técnico encuentre rápido el equipo. | **Escenario 1 (Registro de sede):**<br>- **Dado** la sede "Sede Central" con el escritorio "Piso 2, Área Contabilidad",<br>- **Cuando** el admin guarda la sede,<br>- **Entonces** la sede queda activa y se puede elegir al registrar o filtrar equipos.<br><br>**Escenario 2 (Desactivación de sede):**<br>- **Dado** una sede que ya no se usa,<br>- **Cuando** el admin la desactiva,<br>- **Entonces** deja de ofrecerse para nuevos equipos y los equipos existentes conservan su ubicación. | EP-04 |
+| **US-10** | Registrar Equipo (PC/Laptop) | **Como** Admin MYPE,<br>**quiero** registrar el número de serie de una PC,<br>**para** agregarla a la cobertura. | **Escenario 1 (Registro único):**<br>- **Dado** un número de serie no registrado,<br>- **Cuando** se guarda el equipo,<br>- **Entonces** aparece en el inventario activo de la empresa.<br><br>**Escenario 2 (Serie duplicada):**<br>- **Dado** un número de serie ya existente,<br>- **Cuando** intenta registrarlo,<br>- **Entonces** se muestra un mensaje de error por duplicidad.<br><br>**Escenario 3 (Campos obligatorios):**<br>- **Dado** que deja vacío el nombre, el número de serie o el tipo de equipo,<br>- **Cuando** intenta guardar,<br>- **Entonces** el sistema indica que esos tres datos son obligatorios.<br><br>**Escenario 4 (Sede no disponible):**<br>- **Dado** una sede desactivada o que no pertenece a la empresa,<br>- **Cuando** la elige para el equipo,<br>- **Entonces** el sistema rechaza el registro e indica que la ubicación no está disponible. | EP-04 |
+| **US-11** | Gestionar Sedes y Ubicación de Equipos | **Como** Admin MYPE,<br>**quiero** registrar las sedes y escritorios de mi empresa y asignarlos a cada equipo,<br>**para** que el técnico encuentre rápido el equipo. | **Escenario 1 (Registro de sede):**<br>- **Dado** la sede "Sede Central" con el escritorio "Piso 2, Área Contabilidad",<br>- **Cuando** el admin guarda la sede,<br>- **Entonces** la sede queda activa y se puede elegir al registrar o filtrar equipos.<br><br>**Escenario 2 (Desactivación de sede):**<br>- **Dado** una sede que ya no se usa,<br>- **Cuando** el admin la desactiva,<br>- **Entonces** deja de ofrecerse para nuevos equipos y los equipos existentes conservan su ubicación.<br><br>**Escenario 3 (Sede duplicada):**<br>- **Dado** una sede y un escritorio que la empresa ya registró,<br>- **Cuando** intenta guardarlos de nuevo,<br>- **Entonces** el sistema indica que la ubicación ya existe y no la duplica. | EP-04 |
 | **US-12** | Ver Historial Clínico de PC | **Como** Admin MYPE,<br>**quiero** ver las reparaciones pasadas de un equipo,<br>**para** decidir si debo comprar uno nuevo. | **Escenario 1 (Lista de servicios):**<br>- **Dado** un equipo con 3 reparaciones previas,<br>- **Cuando** hace clic en "Historial",<br>- **Entonces** ve un listado cronológico de las 3 atenciones.<br><br>**Escenario 2 (Equipo nuevo):**<br>- **Dado** un equipo recién registrado,<br>- **Cuando** consulta el historial,<br>- **Entonces** ve un mensaje de "Sin atenciones previas". | EP-04 |
-| **US-13** | Crear Ticket de Soporte | **Como** Empleado,<br>**quiero** reportar una falla describiendo el problema,<br>**para** solicitar a un técnico. | **Escenario 1 (Ticket creado):**<br>- **Dado** un equipo seleccionado y descripción,<br>- **Cuando** envía el formulario,<br>- **Entonces** el ticket pasa a estado "Pendiente" y recibe un ID.<br><br>**Escenario 2 (Faltan datos):**<br>- **Dado** que omite el campo descripción,<br>- **Cuando** intenta enviar,<br>- **Entonces** el formulario resalta en rojo el campo obligatorio. | EP-05 |
-| **US-14** | Ver Estado del Ticket | **Como** Empleado,<br>**quiero** ver si mi ticket está "Pendiente" o "En curso",<br>**para** saber cuándo seré atendido. | **Escenario 1 (Visualización de pipeline):**<br>- **Dado** un ticket asignado a un técnico,<br>- **Cuando** el empleado entra al detalle,<br>- **Entonces** ve el estado "Técnico Asignado" en una barra de progreso.<br><br>**Escenario 2 (Detalle del técnico):**<br>- **Dado** un estado "En camino",<br>- **Cuando** revisa el ticket,<br>- **Entonces** puede ver el nombre del técnico que lo atenderá. | EP-05 |
+| **US-13** | Crear Ticket de Soporte | **Como** Empleado,<br>**quiero** reportar una falla describiendo el problema,<br>**para** solicitar a un técnico. | **Escenario 1 (Ticket creado):**<br>- **Dado** un equipo seleccionado y descripción,<br>- **Cuando** envía el formulario,<br>- **Entonces** el ticket pasa a estado "Pendiente" y recibe un ID.<br><br>**Escenario 2 (Descripción insuficiente):**<br>- **Dado** una descripción vacía o de menos de diez caracteres,<br>- **Cuando** intenta enviar,<br>- **Entonces** el formulario resalta en rojo el campo obligatorio.<br><br>**Escenario 3 (Equipo no asignado):**<br>- **Dado** un equipo que no está asignado al empleado,<br>- **Cuando** se intenta registrar el ticket con ese equipo,<br>- **Entonces** el sistema rechaza la solicitud con el mensaje "Este equipo no está asignado a ti". | EP-05 |
+| **US-14** | Ver Estado del Ticket | **Como** Empleado,<br>**quiero** ver si mi ticket está "Pendiente" o "En curso",<br>**para** saber cuándo seré atendido. | **Escenario 1 (Visualización de pipeline):**<br>- **Dado** un ticket asignado a un técnico,<br>- **Cuando** el empleado entra al detalle,<br>- **Entonces** ve el estado "Asignado" en la línea de tiempo del ticket.<br><br>**Escenario 2 (Detalle del técnico):**<br>- **Dado** un ticket en estado "Asignado" o "En Diagnóstico",<br>- **Cuando** revisa el ticket,<br>- **Entonces** puede ver el nombre del técnico que lo atenderá.<br><br>**Escenario 3 (Ticket atendido):**<br>- **Dado** un ticket en estado "Atendido",<br>- **Cuando** el empleado abre el detalle,<br>- **Entonces** ve el diagnóstico, el trabajo realizado y la fecha de cada cambio de estado. | EP-05 |
 | **US-15** | Cancelar Ticket Propio | **Como** Empleado,<br>**quiero** cancelar un ticket no asignado,<br>**para** evitar la visita si solucioné el problema. | **Escenario 1 (Cancelación permitida):**<br>- **Dado** un ticket en estado "Pendiente",<br>- **Cuando** presiona cancelar,<br>- **Entonces** el ticket cambia a "Cancelado".<br><br>**Escenario 2 (Cancelación bloqueada):**<br>- **Dado** un ticket en estado "Técnico Asignado",<br>- **Cuando** intenta cancelar,<br>- **Entonces** el botón se deshabilita y pide contactar a soporte. | EP-05 |
 | **US-16** | Buscar en Historial de Tickets | **Como** Empleado,<br>**quiero** buscar entre mis solicitudes anteriores,<br>**para** tener constancia de mis reportes. | **Escenario 1 (Búsqueda por texto):**<br>- **Dado** el nombre de un equipo o un estado como "Atendido",<br>- **Cuando** lo escribe en el buscador de "Mis tickets",<br>- **Entonces** solo ve las solicitudes cuyo número, equipo, categoría, estado o descripción coinciden.<br><br>**Escenario 2 (Sin coincidencias):**<br>- **Dado** un texto que no coincide con ninguna solicitud,<br>- **Cuando** realiza la búsqueda,<br>- **Entonces** la lista queda vacía y se indica que no hay solicitudes para mostrar. | EP-05 |
 | **US-17** | Ver Tickets Asignados | **Como** Técnico,<br>**quiero** ver mi lista de visitas programadas,<br>**para** organizar mi ruta del día. | **Escenario 1 (Lista ordenada):**<br>- **Dado** que inicia sesión en su panel,<br>- **Cuando** accede a "Mis asignaciones",<br>- **Entonces** ve una lista ordenada por urgencia y fecha.<br><br>**Escenario 2 (Sin asignaciones):**<br>- **Dado** un día sin tickets,<br>- **Cuando** revisa su lista,<br>- **Entonces** ve el mensaje "No tienes tickets asignados hoy". | EP-06 |
 | **US-18** | Iniciar Diagnóstico | **Como** Técnico,<br>**quiero** cambiar el estado del ticket a "En diagnóstico",<br>**para** informar que inicié el trabajo. | **Escenario 1 (Transición correcta):**<br>- **Dado** un ticket en estado "Asignado",<br>- **Cuando** presiona "Iniciar Trabajo",<br>- **Entonces** el estado cambia a "En Diagnóstico" y notifica al cliente.<br><br>**Escenario 2 (Transición inválida):**<br>- **Dado** un ticket ya cerrado,<br>- **Cuando** intenta reiniciarlo,<br>- **Entonces** el sistema bloquea la acción. | EP-06 |
 | **US-19** | Registrar Falla Encontrada | **Como** Técnico,<br>**quiero** escribir el diagnóstico técnico en el sistema,<br>**para** dejar constancia del problema real. | **Escenario 1 (Diagnóstico guardado):**<br>- **Dado** que terminó de revisar el equipo,<br>- **Cuando** ingresa el texto del diagnóstico y guarda,<br>- **Entonces** el texto se anexa permanentemente al historial del ticket.<br><br>**Escenario 2 (Campo vacío):**<br>- **Dado** que intenta avanzar de estado,<br>- **Cuando** el diagnóstico está vacío,<br>- **Entonces** se exige llenar el campo antes de continuar. | EP-06 |
-| **US-20** | Cerrar Ticket y Registrar Horas | **Como** Técnico,<br>**quiero** finalizar el ticket ingresando las horas invertidas,<br>**para** que se descuenten de la bolsa del cliente. | **Escenario 1 (Cierre normal):**<br>- **Dado** un ingreso de "2 horas",<br>- **Cuando** confirma el cierre,<br>- **Entonces** el ticket pasa a "Resuelto" y deduce 2h del saldo de la MYPE.<br><br>**Escenario 2 (Horas excesivas):**<br>- **Dado** que el cliente solo tiene 1h de saldo,<br>- **Cuando** el técnico intenta registrar 2h,<br>- **Entonces** el sistema alerta que se facturará 1h como "Exceso fuera de plan". | EP-06 |
-| **US-21** | Agendar Mantenimiento Preventivo | **Como** Admin MYPE,<br>**quiero** seleccionar una fecha, hora y los equipos a revisar,<br>**para** programar la limpieza de los equipos. | **Escenario 1 (Agendamiento exitoso):**<br>- **Dado** que tiene visitas preventivas disponibles en su plan,<br>- **Cuando** selecciona fecha, hora y equipos,<br>- **Entonces** se crea la visita y se descuenta una visita preventiva del periodo.<br><br>**Escenario 2 (Sin visitas disponibles):**<br>- **Dado** que ya usó todas las visitas preventivas del periodo,<br>- **Cuando** entra a "Mantenimientos",<br>- **Entonces** la opción de agendar se deshabilita e indica que no quedan visitas preventivas. | EP-07 |
+| **US-20** | Cerrar Ticket y Registrar Horas | **Como** Técnico,<br>**quiero** finalizar el ticket ingresando las horas invertidas,<br>**para** que se descuenten de la bolsa del cliente. | **Escenario 1 (Cierre normal):**<br>- **Dado** un ingreso de "2 horas",<br>- **Cuando** confirma el cierre,<br>- **Entonces** el ticket pasa a "Resuelto" y deduce 2h del saldo de la MYPE.<br><br>**Escenario 2 (Horas insuficientes):**<br>- **Dado** que el cliente solo tiene 1h de saldo,<br>- **Cuando** el técnico intenta registrar 2h,<br>- **Entonces** el sistema rechaza el cierre e indica que no hay horas suficientes en el periodo actual.<br><br>**Escenario 3 (Cotización sin resolver):**<br>- **Dado** un ticket con una cotización pendiente o rechazada,<br>- **Cuando** el técnico intenta cerrarlo,<br>- **Entonces** el sistema pide resolver la cotización antes de cerrar el ticket.<br><br>**Escenario 4 (Suscripción vencida):**<br>- **Dado** que el periodo de la suscripción de la empresa ya venció,<br>- **Cuando** el técnico intenta cerrar el ticket,<br>- **Entonces** el sistema indica que primero se debe renovar la suscripción. | EP-06 |
+| **US-21** | Agendar Mantenimiento Preventivo | **Como** Admin MYPE,<br>**quiero** seleccionar una fecha, hora y los equipos a revisar,<br>**para** programar la limpieza de los equipos. | **Escenario 1 (Agendamiento exitoso):**<br>- **Dado** que tiene visitas preventivas disponibles en su plan,<br>- **Cuando** selecciona fecha, hora y equipos,<br>- **Entonces** se crea la visita y se descuenta una visita preventiva del periodo.<br><br>**Escenario 2 (Sin visitas disponibles):**<br>- **Dado** que ya usó todas las visitas preventivas del periodo,<br>- **Cuando** entra a "Mantenimientos",<br>- **Entonces** la opción de agendar se deshabilita e indica que no quedan visitas preventivas.<br><br>**Escenario 3 (Fecha pasada):**<br>- **Dado** una fecha anterior a la de hoy,<br>- **Cuando** intenta agendar la visita,<br>- **Entonces** el sistema indica que la fecha de mantenimiento no puede estar en el pasado. | EP-07 |
 | **US-22** | Finalizar Mantenimiento | **Como** Técnico,<br>**quiero** marcar el mantenimiento como realizado,<br>**para** consumir las unidades preventivas del plan. | **Escenario 1 (Cierre de mantenimiento):**<br>- **Dado** una visita preventiva en curso,<br>- **Cuando** marca los checks de limpieza y finaliza,<br>- **Entonces** la visita se cierra y se genera el reporte.<br><br>**Escenario 2 (Cierre parcial):**<br>- **Dado** que un equipo no estaba disponible,<br>- **Cuando** cierra la visita,<br>- **Entonces** puede desmarcar ese equipo para no cobrarlo. | EP-07 |
-| **US-23** | Generar Cotización de Repuesto | **Como** Técnico,<br>**quiero** enviar un costo extra por cambio de piezas,<br>**para** solicitar la aprobación de la empresa. | **Escenario 1 (Envío de cotización):**<br>- **Dado** un ticket "En Diagnóstico",<br>- **Cuando** el técnico agrega el ítem "Disco SSD 1TB - $50" y envía,<br>- **Entonces** el ticket pasa a "Esperando Aprobación".<br><br>**Escenario 2 (Validación de precio):**<br>- **Dado** que intenta enviar un ítem con precio 0,<br>- **Cuando** presiona enviar,<br>- **Entonces** el sistema exige que el valor sea mayor a 0. | EP-08 |
+| **US-23** | Generar Cotización de Repuesto | **Como** Técnico,<br>**quiero** enviar un costo extra por cambio de piezas,<br>**para** solicitar la aprobación de la empresa. | **Escenario 1 (Envío de cotización):**<br>- **Dado** un ticket "En Diagnóstico",<br>- **Cuando** el técnico agrega el ítem "Disco SSD 1TB - $50" y envía,<br>- **Entonces** el ticket pasa a "Esperando Aprobación".<br><br>**Escenario 2 (Validación de precio):**<br>- **Dado** que intenta enviar un ítem con precio 0,<br>- **Cuando** presiona enviar,<br>- **Entonces** el sistema exige que el valor sea mayor a 0.<br><br>**Escenario 3 (Estado no permitido):**<br>- **Dado** un ticket en estado "Pendiente de Asignación" o "Atendido",<br>- **Cuando** el técnico intenta crear una cotización,<br>- **Entonces** el sistema indica que el estado actual del ticket no permite cotizaciones. | EP-08 |
 | **US-24** | Ver Cotización Pendiente | **Como** Admin MYPE,<br>**quiero** recibir una alerta de cotización,<br>**para** revisar el detalle del repuesto necesario. | **Escenario 1 (Visualización de alerta):**<br>- **Dado** que hay una nueva cotización,<br>- **Cuando** el Admin entra al Dashboard,<br>- **Entonces** ve una alerta roja de "Cotización Pendiente de Aprobación".<br><br>**Escenario 2 (Detalle del monto):**<br>- **Dado** que hace clic en la alerta,<br>- **Cuando** carga la vista,<br>- **Entonces** ve el desglose de piezas, IGV y total a pagar. | EP-08 |
-| **US-25** | Aprobar Cotización | **Como** Admin MYPE,<br>**quiero** hacer clic en "Aprobar",<br>**para** autorizar el gasto y que el técnico proceda. | **Escenario 1 (Aprobación simple):**<br>- **Dado** una cotización en revisión,<br>- **Cuando** hace clic en "Aprobar y Continuar",<br>- **Entonces** el técnico es notificado para reanudar la reparación.<br><br>**Escenario 2 (Firma digital simulada):**<br>- **Dado** la aprobación de un monto alto,<br>- **Cuando** confirma,<br>- **Entonces** el sistema registra el ID del admin y la fecha/hora de la autorización (Auditoría). | EP-08 |
+| **US-25** | Aprobar Cotización | **Como** Admin MYPE,<br>**quiero** hacer clic en "Aprobar",<br>**para** autorizar el gasto y que el técnico proceda. | **Escenario 1 (Aprobación simple):**<br>- **Dado** una cotización en revisión,<br>- **Cuando** hace clic en "Aprobar y Continuar",<br>- **Entonces** el técnico es notificado para reanudar la reparación.<br><br>**Escenario 2 (Firma digital simulada):**<br>- **Dado** la aprobación de un monto alto,<br>- **Cuando** confirma,<br>- **Entonces** el sistema registra el ID del admin y la fecha/hora de la autorización (Auditoría).<br><br>**Escenario 3 (Cotización ya resuelta):**<br>- **Dado** una cotización que ya fue aprobada o rechazada,<br>- **Cuando** intenta aprobarla de nuevo,<br>- **Entonces** el sistema indica que solo se puede aprobar una cotización pendiente. | EP-08 |
 | **US-26** | Rechazar Cotización | **Como** Admin MYPE,<br>**quiero** rechazar el presupuesto,<br>**para** detener la reparación si excede mis fondos. | **Escenario 1 (Rechazo con motivo):**<br>- **Dado** una cotización inaceptable,<br>- **Cuando** hace clic en rechazar y escribe "Muy caro",<br>- **Entonces** el técnico es notificado para cerrar el ticket sin reparación.<br><br>**Escenario 2 (Cierre automático):**<br>- **Dado** el rechazo,<br>- **Cuando** se procesa la acción,<br>- **Entonces** el ticket pasa al estado "Resuelto sin cambios". | EP-08 |
-| **US-27** | Pagar Cotización | **Como** Admin MYPE,<br>**quiero** pagar una cotización aprobada con tarjeta en la pasarela Stripe (modo test),<br>**para** liquidar el costo adicional en la plataforma. | **Escenario 1 (Pago aprobado en modo test):**<br>- **Dado** una cotización en estado "Aprobada",<br>- **Cuando** paga en el campo de tarjeta de Stripe con la tarjeta de prueba 4242 4242 4242 4242 (cualquier fecha futura y cualquier CVC),<br>- **Entonces** la cotización pasa a "Pagada" y su comprobante es el identificador del pago de Stripe (`pi_...`).<br><br>**Escenario 2 (Pago rechazado):**<br>- **Dado** la tarjeta de prueba 4000 0000 0000 0002 (rechazo genérico),<br>- **Cuando** procesa el pago,<br>- **Entonces** el sistema muestra que Stripe rechazó la tarjeta y la cotización sigue "Aprobada". | EP-08 |
+| **US-27** | Pagar Cotización | **Como** Admin MYPE,<br>**quiero** pagar una cotización aprobada con tarjeta en la pasarela Stripe (modo test),<br>**para** liquidar el costo adicional en la plataforma. | **Escenario 1 (Pago aprobado en modo test):**<br>- **Dado** una cotización en estado "Aprobada",<br>- **Cuando** paga en el campo de tarjeta de Stripe con la tarjeta de prueba 4242 4242 4242 4242 (cualquier fecha futura y cualquier CVC),<br>- **Entonces** la cotización pasa a "Pagada" y su comprobante es el identificador del pago de Stripe (`pi_...`).<br><br>**Escenario 2 (Pago rechazado):**<br>- **Dado** la tarjeta de prueba 4000 0000 0000 0002 (rechazo genérico),<br>- **Cuando** procesa el pago,<br>- **Entonces** el sistema muestra que Stripe rechazó la tarjeta y la cotización sigue "Aprobada".<br><br>**Escenario 3 (Cotización no aprobada):**<br>- **Dado** una cotización en estado "Pendiente" o "Rechazada",<br>- **Cuando** intenta pagarla,<br>- **Entonces** el sistema indica que solo se pagan cotizaciones aprobadas.<br><br>**Escenario 4 (Pasarela no disponible):**<br>- **Dado** que la pasarela Stripe en modo test no responde,<br>- **Cuando** intenta pagar la cotización,<br>- **Entonces** el sistema informa que la pasarela no está disponible y la cotización sigue "Aprobada". | EP-08 |
 | **US-28** | Dashboard: Saldo de Horas | **Como** Admin MYPE,<br>**quiero** ver un gráfico con mis horas consumidas y restantes,<br>**para** controlar el uso de mi plan. | **Escenario 1 (Gráfico de barras/dona):**<br>- **Dado** que tiene 5h usadas de 10h totales,<br>- **Cuando** carga el dashboard,<br>- **Entonces** ve un gráfico circular marcando el 50% de consumo.<br><br>**Escenario 2 (Alerta de escasez):**<br>- **Dado** que le queda menos del 10% de horas,<br>- **Cuando** ingresa al panel,<br>- **Entonces** aparece un banner amarillo sugiriendo un Upgrade de plan. | EP-09 |
 | **US-29** | Ver Top Problemas Frecuentes | **Como** Admin MYPE,<br>**quiero** ver qué tipo de fallas ocurren más,<br>**para** tomar acciones correctivas con el personal. | **Escenario 1 (Estadísticas por categoría):**<br>- **Dado** que tiene 10 tickets cerrados este mes,<br>- **Cuando** revisa las analíticas,<br>- **Entonces** ve un ranking (ej. 1º Hardware, 2º Software).<br><br>**Escenario 2 (Sin datos suficientes):**<br>- **Dado** una empresa recién registrada,<br>- **Cuando** va a analíticas,<br>- **Entonces** ve un *empty state* indicando "No hay data suficiente". | EP-09 |
 | **US-31** | Renovar Suscripción | **Como** Admin MYPE,<br>**quiero** renovar mi plan pagando el nuevo mes en la pasarela Stripe (modo test),<br>**para** reiniciar mis horas de soporte y visitas preventivas. | **Escenario 1 (Renovación pagada):**<br>- **Dado** una suscripción vencida o próxima a vencer,<br>- **Cuando** confirma la renovación y paga con una tarjeta de prueba aprobada,<br>- **Entonces** se inicia un nuevo periodo con la bolsa de horas y las visitas preventivas completas.<br><br>**Escenario 2 (Pago rechazado):**<br>- **Dado** una tarjeta de prueba rechazada por Stripe,<br>- **Cuando** intenta renovar,<br>- **Entonces** el periodo actual no cambia y se muestra el motivo del rechazo. | EP-02 |
-| **US-32** | Asignar Técnico a Ticket | **Como** Administrador UniLink,<br>**quiero** ver todas las solicitudes y asignar un técnico a las pendientes,<br>**para** que cada falla reportada sea atendida. | **Escenario 1 (Asignación):**<br>- **Dado** un ticket en estado "Pendiente de Asignación",<br>- **Cuando** selecciona un técnico activo y confirma,<br>- **Entonces** el ticket pasa a "Asignado" y aparece en "Mis asignaciones" del técnico.<br><br>**Escenario 2 (Filtro por estado):**<br>- **Dado** el filtro de estado "Pendiente de Asignación",<br>- **Cuando** lo aplica en "Gestión de tickets",<br>- **Entonces** solo ve los tickets que aún no tienen técnico. | EP-06 |
-| **US-33** | Asignar Equipo a Empleado | **Como** Admin MYPE,<br>**quiero** asignar cada equipo a un empleado responsable,<br>**para** que el empleado pueda reportar fallas solo de sus equipos. | **Escenario 1 (Asignación):**<br>- **Dado** un equipo registrado en el inventario,<br>- **Cuando** el admin lo asigna a un empleado,<br>- **Entonces** el empleado ve el equipo en su lista "Equipos" y puede elegirlo al crear un ticket.<br><br>**Escenario 2 (Equipo ajeno):**<br>- **Dado** un equipo asignado a otro empleado,<br>- **Cuando** un empleado crea un ticket,<br>- **Entonces** ese equipo no aparece entre sus opciones. | EP-04 |
-| **US-34** | Gestionar Mi Perfil | **Como** Usuario,<br>**quiero** actualizar mi nombre y teléfono y cambiar mi contraseña,<br>**para** mantener mis datos y mi acceso seguros. | **Escenario 1 (Perfil actualizado):**<br>- **Dado** un nombre y teléfono válidos,<br>- **Cuando** guarda su perfil,<br>- **Entonces** los datos se actualizan y el nuevo nombre se muestra en la aplicación.<br><br>**Escenario 2 (Contraseña actual incorrecta):**<br>- **Dado** una contraseña actual que no coincide,<br>- **Cuando** intenta cambiar su contraseña,<br>- **Entonces** el sistema indica que la contraseña actual no coincide y no la cambia. | EP-01 |
-| **US-35** | Pagar Plan al Registrar la Empresa | **Como** Visitante,<br>**quiero** pagar el primer mes del plan elegido en la pasarela Stripe (modo test) al registrar mi empresa,<br>**para** empezar a usar la cobertura sin pasos adicionales. | **Escenario 1 (Registro con pago aprobado):**<br>- **Dado** un plan preseleccionado desde la Landing Page y datos de registro válidos,<br>- **Cuando** paga en el campo de tarjeta de Stripe con una tarjeta de prueba aprobada,<br>- **Entonces** se crean la empresa y su administrador con la suscripción activa.<br><br>**Escenario 2 (Pago rechazado):**<br>- **Dado** una tarjeta de prueba rechazada por Stripe,<br>- **Cuando** intenta registrarse,<br>- **Entonces** no se crea la empresa ni la cuenta y se muestra el motivo del rechazo. | EP-02 |
+| **US-32** | Asignar Técnico a Ticket | **Como** Administrador UniLink,<br>**quiero** ver todas las solicitudes y asignar un técnico a las pendientes,<br>**para** que cada falla reportada sea atendida. | **Escenario 1 (Asignación):**<br>- **Dado** un ticket en estado "Pendiente de Asignación",<br>- **Cuando** selecciona un técnico activo y confirma,<br>- **Entonces** el ticket pasa a "Asignado" y aparece en "Mis asignaciones" del técnico.<br><br>**Escenario 2 (Filtro por estado):**<br>- **Dado** el filtro de estado "Pendiente de Asignación",<br>- **Cuando** lo aplica en "Gestión de tickets",<br>- **Entonces** solo ve los tickets que aún no tienen técnico.<br><br>**Escenario 3 (Ticket ya en atención):**<br>- **Dado** un ticket en estado "En Diagnóstico" o "Atendido",<br>- **Cuando** intenta asignarle otro técnico,<br>- **Entonces** el sistema indica que el ticket no permite esa operación en su estado actual. | EP-06 |
+| **US-33** | Asignar Equipo a Empleado | **Como** Admin MYPE,<br>**quiero** asignar cada equipo a un empleado responsable,<br>**para** que el empleado pueda reportar fallas solo de sus equipos. | **Escenario 1 (Asignación):**<br>- **Dado** un equipo registrado en el inventario,<br>- **Cuando** el admin lo asigna a un empleado,<br>- **Entonces** el empleado ve el equipo en su lista "Equipos" y puede elegirlo al crear un ticket.<br><br>**Escenario 2 (Equipo ajeno):**<br>- **Dado** un equipo asignado a otro empleado,<br>- **Cuando** un empleado crea un ticket,<br>- **Entonces** ese equipo no aparece entre sus opciones.<br><br>**Escenario 3 (Empleado no válido):**<br>- **Dado** un empleado inactivo o de otra empresa,<br>- **Cuando** el admin intenta asignarle el equipo,<br>- **Entonces** el sistema indica que el equipo solo puede asignarse a un empleado activo de la empresa. | EP-04 |
+| **US-34** | Gestionar Mi Perfil | **Como** Usuario,<br>**quiero** actualizar mi nombre y teléfono y cambiar mi contraseña,<br>**para** mantener mis datos y mi acceso seguros. | **Escenario 1 (Perfil actualizado):**<br>- **Dado** un nombre y teléfono válidos,<br>- **Cuando** guarda su perfil,<br>- **Entonces** los datos se actualizan y el nuevo nombre se muestra en la aplicación.<br><br>**Escenario 2 (Contraseña actual incorrecta):**<br>- **Dado** una contraseña actual que no coincide,<br>- **Cuando** intenta cambiar su contraseña,<br>- **Entonces** el sistema indica que la contraseña actual no coincide y no la cambia.<br><br>**Escenario 3 (Nueva contraseña muy corta):**<br>- **Dado** una nueva contraseña de menos de seis caracteres,<br>- **Cuando** intenta cambiar su contraseña,<br>- **Entonces** el sistema pide al menos seis caracteres y conserva la contraseña anterior. | EP-01 |
+| **US-35** | Pagar Plan al Registrar la Empresa | **Como** Visitante,<br>**quiero** pagar el primer mes del plan elegido en la pasarela Stripe (modo test) al registrar mi empresa,<br>**para** empezar a usar la cobertura sin pasos adicionales. | **Escenario 1 (Registro con pago aprobado):**<br>- **Dado** un plan preseleccionado desde la Landing Page y datos de registro válidos,<br>- **Cuando** paga en el campo de tarjeta de Stripe con una tarjeta de prueba aprobada,<br>- **Entonces** se crean la empresa y su administrador con la suscripción activa.<br><br>**Escenario 2 (Pago rechazado):**<br>- **Dado** una tarjeta de prueba rechazada por Stripe,<br>- **Cuando** intenta registrarse,<br>- **Entonces** no se crea la empresa ni la cuenta y se muestra el motivo del rechazo.<br><br>**Escenario 3 (RUC ya registrado):**<br>- **Dado** el RUC de una empresa que ya tiene cuenta,<br>- **Cuando** intenta registrarse y pagar,<br>- **Entonces** no se realiza el cobro ni se crea la cuenta, y el sistema indica que el RUC ya está registrado. | EP-02 |
 | **US-36** | Filtrar Inventario de Equipos | **Como** Admin MYPE,<br>**quiero** buscar y filtrar mis equipos por tipo, estado y sede,<br>**para** ubicar rápido los equipos que necesitan atención. | **Escenario 1 (Filtro por estado):**<br>- **Dado** el filtro de estado "En reparación",<br>- **Cuando** lo aplica en el inventario,<br>- **Entonces** solo ve los equipos que están en reparación.<br><br>**Escenario 2 (Búsqueda por serie):**<br>- **Dado** el número de serie de un equipo,<br>- **Cuando** lo escribe en el buscador,<br>- **Entonces** ve únicamente el equipo con esa serie. | EP-04 |
 
 
@@ -1181,14 +1204,14 @@ El *Ubiquitous Language* reúne los términos que el equipo debe utilizar consis
 | :--- | :--- | :--- | :--- | :--- |
 | **TSK-01** | Todos | Setup de Repositorios y GitFlow | **Descripción:** Configurar estructura de control de versiones.<br>**Escenario 1:** Un *push* directo a `main` es rechazado por políticas de protección.<br>**Escenario 2:** Un PR hacia `develop` requiere aprobación de al menos 1 reviewer para hacer merge. | 3 |
 | **TSK-02** | Todos | Configurar CI/CD Pipeline | **Descripción:** Implementar GitHub Actions para automatización.<br>**Escenario 1:** Si el *build* en C# pasa sin errores, se ejecuta el despliegue automático.<br>**Escenario 2:** Si falla una prueba unitaria, la acción se detiene y notifica fallo. | 5 |
-| **TSK-03** | Todos | Init ASP.NET Core Project | **Descripción:** Estructurar capas de DDD (API, Application, Domain, Infrastructure).<br>**Escenario 1:** El proyecto compila y levanta en `localhost`.<br>**Escenario 2:** El compilador arroja error si la capa `Domain` intenta referenciar a `Infrastructure` (Inversión de dependencias). | 5 |
+| **TSK-03** | Todos | Init ASP.NET Core Project | **Descripción:** Estructurar capas de DDD (Interfaces, Application, Domain, Infrastructure).<br>**Escenario 1:** El proyecto compila y levanta en `localhost`.<br>**Escenario 2:** Cada *Bounded Context* separa las carpetas `Domain`, `Application`, `Infrastructure` e `Interfaces`, y `Domain` no depende de `Infrastructure` (inversión de dependencias). | 5 |
 | **TSK-04** | Todos | Init Vue 3 Project | **Descripción:** Crear andamiaje con Vite y PrimeVue.<br>**Escenario 1:** El comando `npm run dev` carga la aplicación base en el puerto 5173.<br>**Escenario 2:** El linter estricto de ESLint bloquea compilación si hay variables sin usar. | 3 |
 | **TSK-05** | Todos | Configuración Base de Datos | **Descripción:** Conectar Azure SQL mediante Environment Variables.<br>**Escenario 1:** En modo *Development*, la app se conecta a la BD local o de pruebas.<br>**Escenario 2:** En modo *Production*, extrae las credenciales ocultas desde el App Service. | 3 |
 | **TSK-06** | Todos | Setup Entity Framework Core | **Descripción:** Configurar el ORM y generar esquema inicial.<br>**Escenario 1:** El comando `dotnet ef database update` aplica las tablas exitosamente.<br>**Escenario 2:** Si hay un error de sintaxis en el ModelBuilder, la migración aborta y no ensucia la base de datos. | 5 |
 | **TSK-07** | EP-01 | Configurar JWT Bearer | **Descripción:** Generar y validar tokens de sesión.<br>**Escenario 1:** Tras un login válido, el servidor retorna un JWT codificado con el rol del usuario.<br>**Escenario 2:** Peticiones HTTP con tokens expirados reciben un código 401. | 5 |
 | **TSK-08** | EP-01 | Implementar RBAC Authorization | **Descripción:** Proteger endpoints por roles.<br>**Escenario 1:** Un Admin intenta acceder a `/api/reports` y el sistema le da un 200 OK.<br>**Escenario 2:** Un Empleado intenta acceder a `/api/reports` y el sistema le da un 403 Forbidden. | 3 |
 | **TSK-09** | EP-01 | Encriptación de Contraseñas | **Descripción:** Configurar BCrypt.Net para proteger datos sensibles.<br>**Escenario 1:** Al registrar un usuario, la BD guarda un Hash salteado, no la contraseña plana.<br>**Escenario 2:** El método de verificación confirma correctamente la clave plana contra el Hash almacenado. | 2 |
-| **TSK-10** | Todos | Configurar Swagger / OpenAPI | **Descripción:** Generar interfaz de pruebas del API.<br>**Escenario 1:** Navegar a `/swagger` muestra la UI interactiva.<br>**Escenario 2:** Los endpoints exigen inyectar el token JWT en el candado de seguridad superior para probarlos. | 2 |
+| **TSK-10** | Todos | Configurar Swagger / OpenAPI | **Descripción:** Generar interfaz de pruebas del API.<br>**Escenario 1:** Navegar a `/scalar/v1` muestra la documentación interactiva (Scalar) generada desde OpenAPI.<br>**Escenario 2:** Los endpoints exigen inyectar el token JWT en el candado de seguridad superior para probarlos. | 2 |
 | **TSK-11** | Todos | Global Exception Handling | **Descripción:** Middleware para captura de errores.<br>**Escenario 1:** Una entidad no encontrada en BD devuelve 404 estructurado.<br>**Escenario 2:** Un error de sintaxis (NullReference) devuelve un 500 limpio en formato ProblemDetails RFC 7807, ocultando el StackTrace en Producción. | 3 |
 | **TSK-12** | Todos | Implementar Logging | **Descripción:** Integrar Serilog.<br>**Escenario 1:** Eventos HTTP se guardan en la consola indicando método y tiempo de respuesta.<br>**Escenario 2:** Excepciones críticas se guardan en un archivo `.txt` diario para trazabilidad. | 2 |
 | **TSK-13** | EP-01 | Domain BC: Identity & Access | **Descripción:** Mapear clases de autenticación.<br>**Escenario 1:** La entidad `User` instancia correctamente con UUID/Int.<br>**Escenario 2:** Instanciar un correo inválido lanza un `DomainException`. | 5 |
@@ -1211,11 +1234,11 @@ El *Ubiquitous Language* reúne los términos que el equipo debe utilizar consis
 
 **Segmento 1: Empresas Suscriptoras**
 
-<img src="/assets/Impact-Map-Empresas-Suscriptoras.png" width="580" />
+<img src="./assets/Impact-Map-Empresas-Suscriptoras.png" width="580" />
 
 **Segmento 2: Empleados de las Empresas**
 
-<img src="/assets/Impact-Map-Empleado-de-empresas.png" width="580"/>
+<img src="./assets/Impact-Map-Empleado-de-empresas.png" width="580"/>
 
 ## 3.3. Product Backlog
 
@@ -1225,7 +1248,7 @@ La siguiente tabla consolida el Product Backlog del proyecto CompuCare, prioriza
 | :---: | :---: | :--- | :--- | :---: |
 | 1 | **TSK-01** | Setup de Repositorios y GitFlow | Configurar repositorios en GitHub para Frontend y Backend, estableciendo ramas `main`, `develop` y políticas de protección de ramas. | 3 |
 | 2 | **TSK-02** | Configurar CI/CD Pipeline | Integrar GitHub Actions para automatizar el despliegue del API en Azure/Render y la Web App en Vercel. | 5 |
-| 3 | **TSK-03** | Init ASP.NET Core Project | Inicializar solución Backend aplicando arquitectura en 4 capas (API, Application, Domain, Infrastructure). | 5 |
+| 3 | **TSK-03** | Init ASP.NET Core Project | Inicializar solución Backend aplicando arquitectura en 4 capas (Interfaces, Application, Domain, Infrastructure). | 5 |
 | 4 | **TSK-04** | Init Vue 3 Project | Crear andamiaje del Frontend con Vite, Vue 3, Composition API y PrimeVue. | 3 |
 | 5 | **TSK-05** | Configuración Base de Datos | Crear la instancia de Azure SQL / PostgreSQL y enlazarla mediante connection strings seguros (Environment Variables). | 3 |
 | 6 | **TSK-06** | Setup Entity Framework Core | Configurar el ORM, DbContext y generar la primera migración de esquema hacia la base de datos. | 5 |
@@ -1627,8 +1650,8 @@ El prototipo permite validar aspectos como:
 Entre los principales flujos representados se encuentran el registro de equipos, creación de solicitudes de soporte, seguimiento de atenciones, revisión de técnicos asignados y consulta de cotizaciones.
 
 La validación del prototipo permite detectar problemas de navegación o usabilidad antes de iniciar el desarrollo de la aplicación web.
-**Prototipo desplegado:**  
-https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/
+**Web Application desplegada:**  
+https://white-hill-0d2509f1e.6.azurestaticapps.net
 
 ## 4.6. Domain-Driven Software Architecture
 
@@ -1662,6 +1685,7 @@ Siguiendo las observaciones de la revisión docente, el diseño se presenta en e
 | **Supporting Domain** | **BC02 — Companies and Equipment** | Aporta el inventario de activos y el contexto empresarial necesario. |
 | **Supporting Domain** | **BC05 — Quotations and Payments** | Gestiona excepciones comerciales y los pagos con tarjeta de prueba en la pasarela Stripe (modo test). |
 | **Generic Domain** | **BC01 — Identity and Access** | Proporciona los mecanismos transversales de acceso y roles. |
+| **Generic Domain** | **Notifications** | Registra los avisos internos que consultan los usuarios: ticket asignado al técnico, alerta del 80 % de horas y cotización emitida o aprobada. |
 
 ### 4.6.1. Design-Level Event Storming
 
@@ -1703,13 +1727,13 @@ flowchart LR
     V4 --> R["Modelo de lectura: estado e historial"]
 ```
 
-**Reglas y excepciones a revisar:** un ticket cancelado no debe recibir nuevas asignaciones; el empleado solo puede reportar un equipo propio; el técnico solo actúa sobre sus asignaciones; una cotización pendiente de aprobación no debería permitir completar trabajos adicionales que dependan de dicha aprobación. Esta última regla es una mejora pendiente, no una funcionalidad verificada en la API de demostración.
+**Reglas del agregado:** un ticket cancelado no recibe nuevas asignaciones; el empleado solo puede reportar un equipo que tiene asignado; el técnico solo actúa sobre sus asignaciones; y un ticket con una cotización pendiente o rechazada no puede cerrarse. La RESTful API aplica estas reglas en `ServiceRequest` y responde `409 Conflict` cuando se incumplen.
 
 ![CompuCare Support Attention Event Storming](assets/eventstorm_atencion.svg)
 
 #### Core — Alta y renovación de suscripción (BC03)
 
-La empresa selecciona un plan, se activa la suscripción y se asigna la cobertura mensual. El consumo de horas y la reserva de mantenimientos deben reflejarse en el panel de administración. En el alcance académico los pagos son simulados.
+La empresa selecciona un plan, se activa la suscripción y se asigna la cobertura mensual. El consumo de horas y los mantenimientos agendados se muestran en el Dashboard de la empresa. El cobro del plan y de cada renovación se realiza con tarjetas de prueba en la pasarela Stripe (modo test).
 
 ![CompuCare Company Registration Event Storming](assets/eventstorm_alta.svg)
 
@@ -1733,123 +1757,93 @@ flowchart LR
     A2 --> RM["Modelo de lectura: inventario, historial y estado por tickets abiertos"]
 ```
 
-**Reglas y excepciones a revisar:** no se puede asignar un equipo a un empleado de otra empresa; un equipo no puede registrarse con un número de serie ya existente; la ubicación de un equipo debe pertenecer a la misma empresa; el estado del equipo no se edita a mano, se obtiene de sus tickets abiertos.
+**Reglas del agregado:** no se puede asignar un equipo a un empleado de otra empresa; un equipo no puede registrarse con un número de serie ya existente; la ubicación de un equipo debe pertenecer a la misma empresa; el estado del equipo no se edita a mano, se obtiene de sus tickets abiertos.
 
 #### Supporting — Cotización de servicio adicional (BC05)
 
-El técnico registra una cotización vinculada al ticket. El responsable empresarial puede aprobarla o rechazarla. El registro del pago es simulado; antes de cerrar una atención deben comprobarse las autorizaciones necesarias.
+El técnico registra una cotización vinculada al ticket. El responsable empresarial puede aprobarla o rechazarla, y paga la cotización aprobada con una tarjeta de prueba en la pasarela Stripe (modo test). El ticket solo puede cerrarse cuando su cotización está aprobada o pagada.
 
 ![CompuCare Additional Service Event Storming](assets/eventstorm_adicional.svg)
 
-**Evidencia pendiente de incorporar:** enlace al tablero colaborativo original del EventStorming, participantes y capturas del proceso de refinamiento. Los diagramas del informe representan el modelo documentado, no prueban por sí solos la realización del taller.
+El modelo parte del *Big Picture EventStorming* de la sección 2.4 y se contrastó con el código de la RESTful API: cada agregado, comando y regla de esta sección existe en `compucare-platform`.
 
 ### 4.6.2. Software Architecture Context Diagram
-El Software Architecture Context Diagram representa a CompuCare como el sistema central y muestra su interacción con los principales actores externos.
 
-Los actores identificados son:
+El diagrama de contexto (C4, nivel 1) muestra a CompuCare como el sistema central, rodeado de las personas que lo usan y de los sistemas externos con los que se integra.
 
-- **Cliente empresarial:** administra la información de su empresa y consulta los servicios contratados.
-- **Empleado:** registra solicitudes de soporte relacionadas con los equipos que utiliza.
-- **Técnico:** revisa solicitudes asignadas, registra diagnósticos y actualiza el estado de las atenciones.
-- **Administrador de CompuCare:** gestiona usuarios, técnicos, empresas, planes y operaciones generales del sistema.
-
-Todos estos actores interactúan con la plataforma web de CompuCare para realizar las operaciones correspondientes a su rol.
-The following context diagram represents the main external actors and systems that interact with CompuCare.
+- **Visitante:** conoce el servicio y los planes en la Landing Page.
+- **Administrator / Company Manager:** registra la empresa, contrata y renueva el plan, gestiona sedes, equipos y empleados, y aprueba, rechaza o paga cotizaciones.
+- **Employee:** reporta fallas de los equipos que tiene asignados y sigue el estado de sus tickets.
+- **Technician:** diagnostica y resuelve los tickets que tiene asignados y emite cotizaciones.
+- **System Administrator (UniLink):** asigna técnicos y supervisa todos los tickets y cotizaciones.
+- **Stripe (modo test):** pasarela de pagos externa para el cobro de planes, renovaciones y cotizaciones con tarjetas de prueba.
+- **Servidor de correo SMTP:** envía las contraseñas temporales y los correos de recuperación de acceso.
 
 ![CompuCare System Context Diagram](assets/c4_contexto.svg)
+
 ### 4.6.3. Software Architecture Container Diagrams
 
-El diagrama C4 de nivel 2 diferencia los **contenedores ejecutables** y los sistemas externos. En particular, la Landing Page **no** se agrupa con la aplicación Vue; se despliega de manera independiente y su llamado a la acción conduce al inicio de sesión de la Web Application.
+El diagrama de contenedores (C4, nivel 2) presenta las unidades de despliegue independientes de CompuCare y cómo se comunican. La Landing Page se publica por separado y sus llamados a la acción llevan al registro y al login de la Web Application. La Web Application y la RESTful API se organizan por los mismos *Bounded Contexts*, de modo que cada módulo del frontend consume los endpoints de su contexto en la API.
 
-| Elemento | Tecnología | Responsabilidad | Estado |
+| Contenedor o sistema | Tecnología | Responsabilidad | Despliegue |
 | :--- | :--- | :--- | :--- |
-| Landing Page | HTML5, CSS3, JavaScript | Información del servicio, precios y enlaces de acceso | Implementada en `compucare-website` y publicada en [GitHub Pages](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/) |
-| Frontend Web Application | Vue 3, Vite, JavaScript, Pinia, PrimeVue | Interfaz de los distintos roles y flujos de los BC | Implementada en `compucare-webapp` y publicada en [Azure Static Web Apps](https://white-hill-0d2509f1e.6.azurestaticapps.net) |
-| RESTful Web Services | ASP.NET Core 10, C# 14 | Controladores, casos de uso y reglas de dominio de los siete *Bounded Contexts* | Implementada en `compucare-platform` y publicada en [Azure App Service](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/scalar/v1) |
-| Base de datos relacional | MySQL mediante EF Core | Almacenamiento persistente de empresas, equipos, tickets, coberturas y pagos simulados | Implementada; la cadena de conexión se inyecta por variable de entorno |
-| Servicio externo de notificaciones | Servicio de correo o API de terceros | Entrega de notificaciones y recuperación de acceso | Integración propuesta; hoy las notificaciones son internas (BC Notifications) |
-| Servidor de demostración | Node.js, JSON Server y `db.json` | Pruebas locales del frontend durante el desarrollo | Apoyo local; la versión publicada consume la API ASP.NET Core |
+| Landing Page | HTML5, CSS3, JavaScript | Información del servicio, planes, video About-the-Product y enlaces de acceso | [GitHub Pages](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/) (`compucare-website`) |
+| Web Application | Vue 3, Vite, JavaScript, Pinia, PrimeVue | Módulos `iam`, `equipment`, `subscriptions`, `service-requests` y `quotations`, uno por *Bounded Context*, más `shared` | [Azure Static Web Apps](https://white-hill-0d2509f1e.6.azurestaticapps.net) (`compucare-webapp`) |
+| RESTful API | ASP.NET Core 10, C# 14, EF Core | Seis *Bounded Contexts* (BC01 a BC05 y Notifications) más el núcleo compartido `Shared` | [Azure App Service](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/scalar/v1) (`compucare-platform`) |
+| Base de datos | MySQL mediante EF Core | Persistencia de los agregados de cada *Bounded Context* | Azure; la cadena de conexión se inyecta por variable de entorno |
+| Pasarela de pagos Stripe | Stripe.js y API de PaymentIntents en modo test | Cobro de planes, renovaciones y cotizaciones con tarjetas de prueba | Servicio externo; llaves `pk_test_` / `sk_test_`, sin almacenar datos de tarjeta |
+| Servidor de correo SMTP | SMTP (`System.Net.Mail`) | Contraseñas temporales y recuperación de acceso | Servicio externo usado por `EmailService` en BC01 |
 
-La comunicación entre la SPA y la API se realiza por HTTPS y JSON. El navegador no debe conectarse directamente a la base de datos. El sistema de correo es externo a CompuCare. La API ASP.NET Core ya está implementada y publicada en Azure, por lo que la tabla refleja el estado desplegado de cada contenedor.
+La Web Application se comunica con la RESTful API por HTTPS con JSON y un token JWT; el navegador nunca accede a la base de datos. Stripe.js crea en el navegador el PaymentMethod de prueba y la API confirma el cobro con la llave secreta de prueba.
 
 ![CompuCare Container Diagram](assets/c4_contenedores.svg)
 
 ### 4.6.4. Software Architecture Components Diagrams
 
-Un C4 de nivel 3 descompone **un contenedor específico** en componentes y explica sus responsabilidades. Se describen los componentes del frontend Vue y los de la API ASP.NET Core, que implementa esta estructura por *Bounded Context* en el repositorio `compucare-platform`.
+Los diagramas de componentes (C4, nivel 3) descomponen cada contenedor. En la RESTful API se presenta un diagrama por *Bounded Context*, en orden **Core → Supporting → Generic**. Todos siguen las mismas capas DDD del repositorio `compucare-platform`:
 
-#### Frontend Web Application — contenedor implementado
+- **Interfaces:** controladores REST y la fachada ACL (`I…ContextFacade`) que el contexto expone a los demás.
+- **Application:** servicios de comandos y de consultas, y los servicios de salida (`External…Service`) que consumen la fachada de otro contexto.
+- **Domain:** agregados, entidades y contratos de repositorio.
+- **Infrastructure:** repositorios EF Core y adaptadores de servicios externos (JWT, BCrypt, SMTP, Stripe).
 
-El frontend está organizado por los cinco *Bounded Contexts* como módulos de interfaz. Las vistas solicitan operaciones mediante clases API propias de cada módulo y un cliente HTTP compartido. La autorización efectiva deberá ser verificada siempre por el backend.
+Los contextos solo se comunican por sus fachadas ACL y guardan las referencias a otros contextos como identificadores, nunca como objetos. `Shared` aporta el `AppDbContext`, la Unidad de Trabajo, los comportamientos del mediador y el manejador global de errores.
 
-```mermaid
-flowchart LR
-    Router["Vue Router · role guards"]
-    IAM["IAM · views y store"]
-    EQ["Equipment · views"]
-    SUB["Subscriptions · views"]
-    TKT["Service Requests · views"]
-    QTE["Quotations · views"]
-    Gateway["API clients de cada BC"]
-    Axios["BaseApi · Axios"]
-    Backend["REST API"]
-    Router --> IAM
-    Router --> EQ
-    Router --> SUB
-    Router --> TKT
-    Router --> QTE
-    IAM --> Gateway
-    EQ --> Gateway
-    SUB --> Gateway
-    TKT --> Gateway
-    QTE --> Gateway
-    Gateway --> Axios
-    Axios --> Backend
-```
+#### RESTful API — BC04 Service Requests (Core)
 
-#### Landing Page — contenedor implementado
+![CompuCare BC04 Service Requests Components Diagram](assets/c4_componentes_operacion.svg)
 
-El contenedor público usa HTML, CSS y JavaScript para mostrar el servicio, las coberturas y los planes, alternar ES/EN y dirigir al usuario al login de la aplicación. Sus vistas de demostración no deben confundirse con una API de producción.
+#### RESTful API — BC03 Subscriptions and Coverage (Core)
 
-#### Backend ASP.NET Core — contenedor implementado
+![CompuCare BC03 Subscriptions and Coverage Components Diagram](assets/c4_componentes_suscripcion.svg)
 
-La API aplica DDD por BC con las capas *Interfaces*, *Application*, *Domain* e *Infrastructure*, separando la exposición HTTP de la orquestación de casos de uso, las reglas de negocio y la persistencia. Está implementada en `compucare-platform` y publicada en Azure App Service.
+#### RESTful API — BC02 Companies and Equipment (Supporting)
 
-**Core: BC04 Service Requests y BC03 Subscriptions and Coverage**
+![CompuCare BC02 Companies and Equipment Components Diagram](assets/c4_componentes_companies.svg)
 
-![CompuCare Operations Components Diagram](assets/c4_componentes_operacion.svg)
+#### RESTful API — BC05 Quotations and Payments (Supporting)
 
-![CompuCare Subscription Components Diagram](assets/c4_componentes_suscripcion.svg)
+![CompuCare BC05 Quotations and Payments Components Diagram](assets/c4_componentes_quotations.svg)
 
-**Supporting: BC02 Companies and Equipment y BC05 Quotations and Payments**
+#### RESTful API — BC01 Identity and Access (Generic)
 
-```mermaid
-flowchart TB
-    CA["Company & Equipment Controllers"] --> AH["Company/Equipment Application Handlers"]
-    AH --> AA["Company and Equipment Aggregates"]
-    AH --> AR["Company/Equipment Repository Ports"]
-    AR -. "implementa" .-> EF["EF Core Repositories"]
+![CompuCare BC01 Identity and Access Components Diagram](assets/c4_componentes_iam.svg)
 
-    CQ["Quotation Controllers"] --> QH["Quotation Application Handlers"]
-    QH --> QA["Quotation Aggregate"]
-    QH --> QR["Quotation Repository Port"]
-    QR -. "implementa" .-> QEF["EF Core Repositories"]
-    QH --> TicketPort["ServiceRequest validation port"]
-```
+#### RESTful API — Notifications (Generic)
 
-**Generic: BC01 Identity and Access**
+![CompuCare Notifications Components Diagram](assets/c4_componentes_notifications.svg)
 
-```mermaid
-flowchart TB
-    AuthC["Auth Controller"] --> AuthA["IAM Application Handlers"]
-    AuthA --> AuthD["UserAccount aggregate / access policies"]
-    AuthA --> AuthR["IUserRepository / password verification ports"]
-    AuthR -. "implementa" .-> AuthI["EF Core and secure identity adapters"]
-    AuthA --> MailPort["Notification port"]
-    MailPort -. "implementa" .-> Mail["External notification adapter"]
-```
+#### Web Application
 
-**Regla transversal de dependencia:** `Domain` no referencia `Infrastructure` ni `Interfaces`; `Application` depende de `Domain` y puertos abstractos; `Infrastructure` implementa esos puertos; `Interfaces` expone los casos de uso. Las integraciones entre BC pasan por contratos, no por acceso indiscriminado a los agregados de otro contexto.
+El frontend tiene un módulo por *Bounded Context* con las capas `presentation` (vistas y rutas), `application` (stores de Pinia) e `infrastructure` (clientes de la API sobre `BaseApi`). Vue Router aplica guardas por rol y el módulo `quotations` carga Stripe.js para crear el PaymentMethod de prueba.
+
+![CompuCare Web Application Components Diagram](assets/c4_componentes_webapp.svg)
+
+#### Landing Page
+
+El sitio estático separa el contenido (HTML y CSS responsive) de la interacción (cambio de idioma ES/EN con atributos ARIA y llamados a la acción hacia la Web Application). El video About-the-Product se incrusta desde YouTube.
+
+![CompuCare Landing Page Components Diagram](assets/c4_componentes_landing.svg)
 
 ## 4.7. Software Object-Oriented Design
 El diseño orientado a objetos de CompuCare representa las principales entidades del dominio y las relaciones existentes entre ellas.
@@ -2462,10 +2456,10 @@ El equipo usa GitHub para el seguimiento de cambios, la revisión de aportes y l
 
 | Producto | Repositorio | Estado observado |
 | :--- | :--- | :--- |
-| Landing Page | [UniLink/compucare-website](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website) | Código público disponible; versión actual v4.0 |
-| Frontend Web Application | [UniLink/compucare-webapp](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp) | Repositorio de equipo activo; versión actual v3.1 |
-| Project Report | [UniLink/compucare-report](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report) | Documentación del proyecto; versión actual v4.0 |
-| RESTful API | [UniLink/compucare-platform](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform) | Repositorio de equipo activo; versión actual v2.1 |
+| Landing Page | [UniLink/compucare-website](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website) | Código público disponible; versión actual v4.0.0 |
+| Frontend Web Application | [UniLink/compucare-webapp](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp) | Repositorio de equipo activo; versión actual v3.0.0 |
+| Project Report | [UniLink/compucare-report](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report) | Documentación del proyecto; versión actual v4.0.0 |
+| RESTful API | [UniLink/compucare-platform](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform) | Repositorio de equipo activo; versión actual v2.0.0 |
 | Curso de desarrollo web | [UniLink/webdev-course-unilink](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/webdev-course-unilink) | Lecciones 1 a 6; versión v1.0 |
 | Historial de la Web Application (TB1 y AV2) | [UniLink/compucare-web-app-old](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app-old) | Repositorio anterior; conserva los commits citados en 5.2.2.4 y 5.2.3.4 |
 | Historial de la RESTful API (AV2) | [UniLink/compucare-platform-old](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform-old) | Repositorio archivado; conserva los commits citados en 5.2.3.4 |
@@ -2479,14 +2473,14 @@ El equipo usa GitHub para el seguimiento de cambios, la revisión de aportes y l
 - **`release/*`:** preparación de cada versión antes de integrarla en `main` y etiquetarla.
 - **`hotfix/*`:** convención reservada para correcciones urgentes sobre `main`.
 
-Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/). Cada producto publica **una versión mayor por entrega** (v1.0, v2.0, v3.0, v4.0) como GitHub Release etiquetado; en el TB2, la Web App v3.1 y la RESTful API v2.1 agregan el cambio a Stripe en modo test. Todos los releases los publica **Yauri Barrios, Antony**. Cada producto empieza en v1.0 en la entrega en que se incorpora:
+Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/). Cada producto publica **una versión mayor por entrega** (v1.0.0, v2.0.0, v3.0.0, v4.0.0) como GitHub Release etiquetado; en el TB2, la Web App v3.0.0 y la RESTful API v2.0.0 incluyen la pasarela Stripe en modo test. Todos los releases los publica **Yauri Barrios, Antony**. Cada producto empieza en v1.0.0 en la entrega en que se incorpora:
 
 | Entrega | Sprint | Landing Page | Web Application | RESTful API | Informe |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| Entrega 1 – AV1 | Sprint 1 | v1.0 | — | — | v1.0 |
-| Entrega 2 – TB1 | Sprint 2 | v2.0 | v1.0 | — | v2.0 |
-| Entrega 3 – AV2 | Sprint 3 | v3.0 | v2.0 | v1.0 | v3.0 |
-| Entrega 4 – TB2 | Sprint 4 | v4.0 | v3.0 y v3.1 | v2.0 y v2.1 | v4.0 |
+| Entrega 1 – AV1 | Sprint 1 | v1.0.0 | — | — | v1.0.0 |
+| Entrega 2 – TB1 | Sprint 2 | v2.0.0 | v1.0.0 | — | v2.0.0 |
+| Entrega 3 – AV2 | Sprint 3 | v3.0.0 | v2.0.0 | v1.0.0 | v3.0.0 |
+| Entrega 4 – TB2 | Sprint 4 | v4.0.0 | v3.0.0 | v2.0.0 | v4.0.0 |
 
 Los releases de cada repositorio se consultan en su página de GitHub Releases: [Landing Page](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/releases), [Web Application](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/releases), [RESTful API](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/releases) e [informe](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/releases).
 
@@ -2514,7 +2508,7 @@ El frontend toma la dirección de la API desde `VITE_UNILINK_API_URL` en `.env.p
 Esta sección evidencia el trabajo iterativo e incremental del equipo organizado mediante la metodología Scrum.
 
 #### 5.2.1. Sprint 1
-El Sprint 1 corresponde a la **Entrega 1 (AV1)** (Landing Page v1.0 e informe v1.0). Su objetivo fue la construcción y despliegue del Landing Page para iniciar la validación comercial del modelo de suscripción, así como la configuración inicial de la arquitectura del Backend.
+El Sprint 1 corresponde a la **Entrega 1 (AV1)** (Landing Page v1.0.0 e informe v1.0.0). Su objetivo fue la construcción y despliegue del Landing Page para iniciar la validación comercial del modelo de suscripción.
 
 ##### 5.2.1.1. Sprint Planning 1
 
@@ -2526,18 +2520,18 @@ El Sprint 1 corresponde a la **Entrega 1 (AV1)** (Landing Page v1.0 e informe v1
 | **Location** | **Reunión Presencial UPC Monterrico** |
 | **Prepared By** | Miranda Romero, Sergio Luis (Team Leader) |
 | **Attendees (to planning meeting)** | Okuhama Diaz, Matthew / Miranda Romero, Sergio / Yauri Barrios, Antony |
-| **Sprint 0 Review Summary** | N/A (Primer sprint). Se definieron los lineamientos iniciales de arquitectura en JetBrains Rider y configuración de repositorios. |
+| **Sprint 0 Review Summary** | N/A (Primer sprint). Se definieron los lineamientos iniciales de la Landing Page y la configuración de repositorios. |
 | **Sprint 0 Retrospective Summary** | N/A. Se establecieron acuerdos de comunicación interna y revisión de código (Pull Requests). |
 | **Sprint 1 Goal** | **Nuestro enfoque** es publicar la Landing Page de CompuCare. **Creemos que aporta** una comprensión clara de nuestra propuesta de valor B2B a los administradores de pequeñas empresas. **Lo confirmaremos cuando** los visitantes puedan consultar los planes de suscripción y utilizar los formularios de contacto. |
-| **Sprint 1 Velocity** | 15 Story Points |
-| **Sum of Story Points** | 12 Story Points |
+| **Sprint 1 Velocity** | 2 Story Points |
+| **Sum of Story Points** | 2 Story Points (US-04) |
 
 ##### 5.2.1.2. Aspect Leaders and Collaborators
-| Team Member (Last Name, First Name) | GitHub Username | Aspect: Landing Page UI/UX Leader (L) / Collaborator (C) | Aspect: Env & Repo Setup Leader (L) / Collaborator (C) | Aspect: API Setup Leader (L) / Collaborator (C) |
-| :--- | :--- | :--- | :--- | :--- |
-| Miranda Romero, Sergio Luis | @SergioM1r | L | C | C |
-| Okuhama Diaz, Matthew Shinko | @okudiaz124 | C | C | L |
-| Yauri Barrios, Antony David | @AntonyYauri | C | L | C |
+| Team Member (Last Name, First Name) | GitHub Username | Aspect: Landing Page UI/UX Leader (L) / Collaborator (C) | Aspect: Env & Repo Setup Leader (L) / Collaborator (C) |
+| :--- | :--- | :--- | :--- |
+| Miranda Romero, Sergio Luis | @SergioM1r | L | C |
+| Okuhama Diaz, Matthew Shinko | @okudiaz124 | C | C |
+| Yauri Barrios, Antony David | @AntonyYauri | C | L |
 
 ##### 5.2.1.3. Sprint Backlog 1
 | Sprint # | Sprint 1 | | | | | | |
@@ -2546,36 +2540,57 @@ El Sprint 1 corresponde a la **Entrega 1 (AV1)** (Landing Page v1.0 e informe v1
 | US-04 | Visualizar Planes | US04-T1 | Maquetar HTML5/CSS3 | Estructurar Hero Section y Tabla de Planes. | 4 | Okuhama Diaz, Matthew | Done |
 | US-04 | Visualizar Planes | US04-T2 | Implementar Responsividad | Adaptar vistas a Mobile y Tablets. | 3 | Miranda Romero, Sergio | Done |
 | US-04 | Visualizar Planes | US04-T3 | Publicar Landing Page | Configurar el despliegue en GitHub Pages desde la rama `main`. | 1 | Yauri Barrios, Antony | Done |
-| TSK-03 | Init ASP.NET Core Project | TSK03-T1 | Crear solución del Backend | Configurar arquitectura DDD en Rider. | 3 | Okuhama Diaz, Matthew | Done |
-| TSK-10 | Configurar Swagger / OpenAPI | TSK10-T1 | Documentar API inicial | Exponer la documentación OpenAPI y los primeros endpoints de validación (Health Checks). | 2 | Okuhama Diaz, Matthew | Done |
 
 ##### 5.2.1.4. Development Evidence for Sprint Review
+En el Sprint 1 solo se implementó la Landing Page, en el repositorio `compucare-website`. Los commits no tienen cuerpo de mensaje; la columna indica los archivos que incorpora cada uno.
+
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| compucare-landing | feature/hero-section | 1a2b3c4 | feat: add hero section and plans | Estructura inicial del Landing y planes. | 2026-09-20 |
-| compucare-api | chore/init-project | 5d6e7f8 | chore: init asp.net core web api | Estructura DDD creada en JetBrains Rider. | 2026-09-20 |
+| UniLink/compucare-website | `main` | [`e558a13`](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/commit/e558a13) | Initial commit | — (crea `README.md`) | 2026-09-19 |
+| UniLink/compucare-website | `main` | [`2c0a788`](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/commit/2c0a788) | Add files via upload | — (agrega `index.html` con la primera versión de la Landing Page) | 2026-09-20 |
+| UniLink/compucare-website | `main` | [`17b13b9`](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/commit/17b13b9) | chore: create assets folder | — (crea `assets/`) | 2026-09-20 |
+| UniLink/compucare-website | `main` | [`32c7f48`](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/commit/32c7f48) | Add files via upload | — (agrega los wireframes y mock-ups de escritorio y móvil en `assets/`) | 2026-09-20 |
 
 ##### 5.2.1.5. Execution Evidence for Sprint Review
-Durante este Sprint se alcanzó el objetivo de desplegar la versión inicial del Landing Page y establecer la base arquitectónica del API.
-* **Enlace de video de demostración:** [Enlace a Microsoft Stream del Sprint 1]
-* *(Adjuntar aquí: Captura de pantalla del Landing Page renderizado en un navegador)*
+Durante este Sprint se alcanzó el objetivo de publicar la versión inicial de la Landing Page en GitHub Pages, con la propuesta de valor y los planes de suscripción.
+
+<p align="center">
+  <img src="./assets/evidencias/s1-landing.png" alt="Landing Page de CompuCare en su versión del Sprint 1" width="820" />
+</p>
+
+<p align="center"><em>Landing Page v1.0.0 (commit <code>32c7f48</code> de <code>compucare-website</code>, 20/09/2026) en un navegador de escritorio.</em></p>
 
 ##### 5.2.1.6. Services Documentation Evidence for Sprint Review
-Se integró Swagger (OpenAPI) en el entorno de desarrollo de ASP.NET Core mediante JetBrains Rider. Esto nos permitió documentar los schemas de nuestra capa de dominio y exponer los primeros endpoints de validación (Health Checks).
-* *(Adjuntar aquí: Captura de pantalla de la interfaz de Swagger UI en fondo oscuro)*
+En el Sprint 1 no se publicaron servicios web: el alcance fue la Landing Page, un sitio estático sin endpoints. La documentación OpenAPI de la RESTful API, con Scalar, se presenta desde el Sprint 3 (ver 5.2.3.6).
 
 ##### 5.2.1.7. Software Deployment Evidence for Sprint Review
 El repositorio del Landing Page se publicó en **GitHub Pages** a partir de la rama `main`: cada commit integrado en esa rama vuelve a desplegar automáticamente el sitio estático.
 * URL pública: [https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/)
 
 ##### 5.2.1.8. Team Collaboration Insights during Sprint
-*(Placeholder: Insertar captura de los "Insights / Contributors" de GitHub mostrando el gráfico de commits del equipo)*.
+Capturas de *Insights → Contributors* de los repositorios del proyecto:
+
+**Landing Page** (`compucare-website`)
+
+![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+
+**Web Application** (`compucare-webapp`)
+
+![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+
+**RESTful API** (`compucare-platform`)
+
+![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+
+**Informe** (`compucare-report`)
+
+![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
 
 ---
 
 ### 5.2.2. Sprint 2
 
-El Sprint 2 corresponde a la **Entrega 2 (TB1)** (Web App v1.0, Landing Page v2.0 e informe v2.0). El Sprint 2 de **CompuCare**, proyecto de la startup **UniLink**, se enfocó en el desarrollo e integración de las funcionalidades principales de la aplicación web. El frontend se implementó con **Vue 3, Vite, JavaScript, Pinia, PrimeVue y Axios**, organizado por *Bounded Contexts*. Durante el periodo se incorporaron mecanismos de autenticación y autorización, vistas para distintos roles, gestión de solicitudes de soporte, asignación de técnicos, registro de intervenciones y conexión con cotizaciones.
+El Sprint 2 corresponde a la **Entrega 2 (TB1)** (Web App v1.0.0, Landing Page v2.0.0 e informe v2.0.0). El Sprint 2 de **CompuCare**, proyecto de la startup **UniLink**, se enfocó en el desarrollo e integración de las funcionalidades principales de la aplicación web. El frontend se implementó con **Vue 3, Vite, JavaScript, Pinia, PrimeVue y Axios**, organizado por *Bounded Contexts*. Durante el periodo se incorporaron mecanismos de autenticación y autorización, vistas para distintos roles, gestión de solicitudes de soporte, asignación de técnicos, registro de intervenciones y conexión con cotizaciones.
 
 El equipo utilizó GitHub para trabajar mediante ramas de funcionalidades, commits y *Pull Requests*, con integración de avances a `dev` y posteriormente a `main`. Las pruebas ejecutadas con una API de demostración permitieron verificar los principales flujos de solicitudes, así como detectar asuntos pendientes de integración y despliegue.
 
@@ -2585,16 +2600,16 @@ El equipo utilizó GitHub para trabajar mediante ramas de funcionalidades, commi
 | :--- | :--- |
 | **Sprint #** | Sprint 2 |
 | **Sprint Planning Background** | Priorización de las historias de usuario para la aplicación web: autenticación, solicitudes de soporte, gestión de horas y coordinación de atenciones. |
-| **Date** | 05/09/2026 (dato consignado en la planificación previa del informe; verificar con el equipo) |
-| **Time** | 09:30 AM (según planificación previa) |
-| **Location** | UPC Monterrico (según planificación previa) |
+| **Date** | 2026-09-05 |
+| **Time** | 09:30 AM |
+| **Location** | UPC Monterrico |
 | **Prepared By** | Miranda Romero, Sergio Luis |
 | **Attendees** | Okuhama Diaz, Matthew; Miranda Romero, Sergio; Yauri Barrios, Antony |
-| **Sprint 1 Review Summary** | Revisión de la Landing Page, configuración inicial de los repositorios y bases de la arquitectura de la plataforma. |
+| **Sprint 1 Review Summary** | Revisión de la Landing Page publicada en GitHub Pages y de la configuración inicial de los repositorios. |
 | **Sprint 1 Retrospective Summary** | Necesidad de fortalecer las revisiones de código y la coordinación antes de integrar cambios compartidos. |
 | **Sprint 2 Goal** | **Nuestro enfoque** es entregar los módulos principales de tickets, control de acceso y panel empresarial. **Creemos que aporta** autonomía a los empleados para reportar fallas y visibilidad a los administradores sobre las atenciones. **Lo confirmaremos cuando** los usuarios puedan iniciar sesión, crear tickets, asignar técnicos y registrar intervenciones técnicas. |
-| **Sprint 2 Velocity** | 18 Story Points (planificación inicial, pendiente de conciliación) |
-| **Sum of Story Points** | 16 Story Points (planificación inicial, pendiente de conciliación) |
+| **Sprint 2 Velocity** | 104 Story Points |
+| **Sum of Story Points** | 104 Story Points (las 28 historias del Sprint Backlog 2) |
 
 #### 5.2.2.2. Aspect Leaders and Collaborators
 
@@ -2612,7 +2627,7 @@ Como aporte de desarrollo verificable, Matthew Okuhama integró **BC01 — Ident
 
 #### 5.2.2.3. Sprint Backlog 2
 
-Cada historia del Sprint 2 se descompone en tareas. Todas las tareas quedaron integradas en la rama `main` del repositorio `compucare-web-app-old` y su estado es **Done**. Las estimaciones originales del informe se mantienen; las de las tareas nuevas son referenciales y deben validarse con el equipo.
+Cada historia del Sprint 2 se descompone en tareas. Todas las tareas quedaron integradas en la rama `main` del repositorio `compucare-web-app-old` y su estado es **Done**.
 
 | Sprint # | Sprint 2 | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :---: | :--- |
@@ -2674,7 +2689,7 @@ Cada historia del Sprint 2 se descompone en tareas. Todas las tareas quedaron in
 | US-21 | Agendar Mantenimiento Preventivo | US21-T1 | Agenda de mantenimientos | Listar visitas y agendar fecha, hora y equipos. | 3 | Done |
 | US-21 | Agendar Mantenimiento Preventivo | US21-T2 | Control de cupos | Deshabilitar el agendamiento sin visitas preventivas disponibles. | 1 | Done |
 
-*Nota:* Los pagos con tarjeta de US-05, US-27, US-31 y US-35 se implementaron después con la pasarela Stripe en modo test (TSK-19).
+Los pagos con tarjeta de US-05, US-27, US-31 y US-35 se completaron en el Sprint 4 con la pasarela Stripe en modo test (TSK-19).
 
 #### 5.2.2.4. Development Evidence for Sprint Review
 
@@ -2696,8 +2711,6 @@ El control de versiones se realizó en GitHub mediante ramas de trabajo, commits
 
 Se integraron archivos de módulos como `src/iam/`, `src/service-requests/`, `src/equipment/`, `src/quotations/`, `src/router/index.js`, `src/App.vue` y `src/i18n/`.
 
-**Evidencia pendiente:** insertar capturas del historial de commits, PR #3, PR #5 y sus archivos modificados.
-
 #### 5.2.2.5. Execution Evidence for Sprint Review
 
 Las pruebas funcionales del incremento se realizaron en un entorno local con usuarios de demostración y la API bajo `/api/v1`.
@@ -2713,16 +2726,9 @@ Las pruebas funcionales del incremento se realizaron en un entorno local con usu
 | Compilación | Ejecutar `npm run build` | Compilación Vite exitosa |
 | Idiomas | Alternar selector ES/EN | Selector operativo y preferencia conservada; traducciones de vistas aún incompletas |
 
-**Incidencia detectada:** se observó que el ticket podía permanecer en estado `Atendido` a pesar de tener una cotización `PENDING`. Se requiere validar esta regla entre BC04 y BC05 antes de considerar cerrado el flujo de reparación con repuestos.
+**Incidencia detectada:** el ticket podía quedar en estado `Atendido` aunque su cotización siguiera `PENDING`. La regla entre BC04 y BC05 se implementó en la RESTful API del Sprint 3, que rechaza ese cierre con `409 Conflict` (ver 5.2.3.5).
 
-**Evidencias visuales por insertar:**
-
-1. Captura del inicio de sesión y navegación por roles.
-2. Captura de **Mis solicitudes** con ticket #1.
-3. Captura de **Gestión de tickets** con asignación.
-4. Captura de **Mis asignaciones** y cotización `PENDING`.
-5. Captura del resultado de `npm run build`.
-6. URL del video de ejecución de la aplicación, cuando el equipo lo proporcione.
+Las vistas de este incremento evolucionaron en los Sprints 3 y 4; sus capturas con la RESTful API están en las secciones 5.2.3.5 y 5.2.4.5.
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
@@ -2739,9 +2745,7 @@ Los siguientes endpoints se emplearon en las pruebas del módulo BC04:
 | PUT | `/api/v1/tickets/:id/start` | Iniciar diagnóstico |
 | PUT | `/api/v1/tickets/:id/diagnosis` | Registrar informe técnico y atención |
 
-Estos endpoints fueron revisados en `src/service-requests/infrastructure/ticket-api.js` y probados con el servidor de demostración. El informe original menciona **ASP.NET Core y OpenAPI/Swagger**; debe confirmarse la disponibilidad de ese backend definitivo antes de afirmar que esos mismos servicios están publicados o documentados en Swagger.
-
-**Evidencia pendiente:** capturas del contrato de servicios, ejemplos de request/response y Swagger UI si el equipo lo tiene implementado.
+Estos endpoints fueron revisados en `src/service-requests/infrastructure/ticket-api.js` y probados con el servidor de demostración. En este sprint los servicios se simularon con JSON Server; la RESTful API en ASP.NET Core y su documentación OpenAPI (Scalar) se implementaron en el Sprint 3 (ver 5.2.3.6).
 
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review
 
@@ -2766,14 +2770,30 @@ También se identificó una dificultad de integración derivada de repositorios 
 
 Esta experiencia reforzó buenas prácticas de colaboración: mantener ramas actualizadas, preservar respaldos locales, hacer revisiones antes de fusionar, ejecutar pruebas de compilación y separar los cambios de desarrollo de las configuraciones y datos de demostración.
 
-**Evidencia pendiente:** capturas del historial de Pull Requests, contribuciones por integrante y comentarios de revisión.
+Capturas de *Insights → Contributors* de los repositorios del proyecto:
+
+**Landing Page** (`compucare-website`)
+
+![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+
+**Web Application** (`compucare-webapp`)
+
+![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+
+**RESTful API** (`compucare-platform`)
+
+![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+
+**Informe** (`compucare-report`)
+
+![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
 
 ---
 
 
 ### 5.2.3. Sprint 3
 
-El Sprint 3 (11/10/2026 – 15/11/2026) corresponde a la **Entrega 3 (AV2)**, la primera que incluye la RESTful API. Se enfocó en construir la **RESTful API en ASP.NET Core** por *Bounded Contexts*, conectar la Web App a esa API, completar la internacionalización y publicar los tres productos en la nube. Cerró con los releases RESTful API v1.0, Web App v2.0, Landing Page v3.0 e informe v3.0.
+El Sprint 3 (11/10/2026 – 15/11/2026) corresponde a la **Entrega 3 (AV2)**, la primera que incluye la RESTful API. Se enfocó en construir la **RESTful API en ASP.NET Core** por *Bounded Contexts*, conectar la Web App a esa API, completar la internacionalización y publicar los tres productos en la nube. Cerró con los releases RESTful API v1.0.0, Web App v2.0.0, Landing Page v3.0.0 e informe v3.0.0.
 
 #### 5.2.3.1. Sprint Planning 3
 
@@ -2788,9 +2808,9 @@ El Sprint 3 (11/10/2026 – 15/11/2026) corresponde a la **Entrega 3 (AV2)**, la
 | **Attendees** | Okuhama Diaz, Matthew; Miranda Romero, Sergio; Yauri Barrios, Antony |
 | **Sprint 2 Review Summary** | Se revisaron las vistas de BC01 a BC05 contra la API de demostración. Quedó pendiente la regla entre BC04 y BC05: un ticket no debía cerrarse con una cotización pendiente. |
 | **Sprint 2 Retrospective Summary** | Acordar los contratos de la API antes de integrar, evitar historiales de Git no relacionados y revisar los Pull Requests antes de fusionar. |
-| **Sprint 3 Goal** | **Nuestro enfoque** es publicar la RESTful API de CompuCare y conectar la Web App a ella. **Creemos que aporta** datos persistentes y reglas de negocio aplicadas en el servidor para las empresas y los técnicos. **Lo confirmaremos cuando** los usuarios de prueba completen el flujo de un ticket, con cotización y descuento de horas, en las URL públicas de Azure. |
-| **Sprint 3 Velocity** | 63 Story Points |
-| **Sum of Story Points** | 63 Story Points (TSK-02, TSK-05 a TSK-09, TSK-11 a TSK-18 y TSK-25; las tareas de continuación de TSK-22, TSK-23, US-04, US-17 y US-24 no vuelven a sumar puntos) |
+| **Sprint 3 Goal** | **Nuestro enfoque** es que las PYMEs puedan conocer CompuCare y usar su servicio de soporte de principio a fin desde internet, en español o en inglés. **Creemos que aporta** confianza a las empresas suscriptoras, que ven siempre al día sus tickets, cotizaciones y horas de soporte disponibles, y rapidez a los técnicos para atender cada falla. **Lo confirmaremos cuando** una empresa llegue desde la Landing Page al registro, su empleado reporte una falla y el técnico la resuelva con las horas descontadas del plan, sin intervención del equipo de UniLink. |
+| **Sprint 3 Velocity** | 70 Story Points |
+| **Sum of Story Points** | 70 Story Points (TSK-02, TSK-03, TSK-05 a TSK-18 y TSK-25; las tareas de continuación de TSK-22, TSK-23, US-04, US-17 y US-24 no vuelven a sumar puntos) |
 
 #### 5.2.3.2. Aspect Leaders and Collaborators
 
@@ -2804,7 +2824,7 @@ El Sprint 3 (11/10/2026 – 15/11/2026) corresponde a la **Entrega 3 (AV2)**, la
 
 #### 5.2.3.3. Sprint Backlog 3
 
-Todas las tareas del Sprint 3 quedaron integradas en `main` (Web App y Landing Page) y en `develop` (RESTful API, release v1.0); su estado es **Done**. Cada tarea indica el commit que la evidencia. Las estimaciones son referenciales y deben validarse con el equipo.
+Todas las tareas del Sprint 3 quedaron integradas en `main` (Web App y Landing Page) y en `develop` (RESTful API, release v1.0.0); su estado es **Done**. Cada tarea indica el commit que la evidencia.
 
 | Sprint # | Sprint 3 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -2829,6 +2849,8 @@ Todas las tareas del Sprint 3 quedaron integradas en `main` (Web App y Landing P
 | TSK-12 | Implementar Logging | TSK12-T1 | Comportamientos del mediador | Logging, manejo de excepciones y transacciones en Cortex Mediator (`4f22949`). | 2 | Yauri Barrios, Antony | Done |
 | TSK-06 | Setup Entity Framework Core | TSK06-T1 | Migración inicial | Migración `InitialCreate` del esquema MySQL (`a1a3633`). | 2 | Yauri Barrios, Antony | Done |
 | TSK-06 | Setup Entity Framework Core | TSK06-T2 | Datos de demostración | Seeder de cuentas y datos ficticios para desarrollo (`70ef29d`). | 2 | Yauri Barrios, Antony | Done |
+| TSK-03 | Init ASP.NET Core Project | TSK03-T1 | Solución del Backend | Proyecto ASP.NET Core 10 organizado por *Bounded Context*, cada uno con las capas Domain, Application, Infrastructure e Interfaces, y el núcleo `Shared`. | 3 | Okuhama Diaz, Matthew | Done |
+| TSK-10 | Configurar Swagger / OpenAPI | TSK10-T1 | Documentación de la API | Documento OpenAPI con esquema de seguridad Bearer y Scalar en `/scalar/v1` (`2e316a2`). | 2 | Okuhama Diaz, Matthew | Done |
 | TSK-25 | Configurar CORS | TSK25-T1 | Arranque de la API | Registro de servicios, CORS y Scalar en `Program.cs` (`2e316a2`). | 2 | Yauri Barrios, Antony | Done |
 | TSK-05 | Configuración Base de Datos | TSK05-T1 | Contenedores | Dockerfile y docker compose para entorno local y producción (`5f50691`). | 2 | Yauri Barrios, Antony | Done |
 | TSK-02 | Configurar CI/CD Pipeline | TSK02-T1 | Workflow de Azure Static Web Apps | Despliegue automático del frontend desde `main` (`7fecfab`). | 2 | Yauri Barrios, Antony | Done |
@@ -2864,7 +2886,7 @@ Todas las tareas del Sprint 3 quedaron integradas en `main` (Web App y Landing P
 | `compucare-website` | `feature/app-navigation` | `76cd0f7` | `feat: link the landing page to the published web application.` | 2026-11-15 |
 | `compucare-website` | `main` | `1b9026d` | `feat: embed About-the-Product video on landing page` | 2026-11-15 |
 
-Releases de la Entrega 3 (15/11/2026), publicados por Yauri Barrios, Antony: RESTful API v1.0, Web App v2.0, Landing Page v3.0 e informe v3.0.
+Releases de la Entrega 3 (15/11/2026), publicados por Yauri Barrios, Antony: RESTful API v1.0.0, Web App v2.0.0, Landing Page v3.0.0 e informe v3.0.0.
 
 #### 5.2.3.5. Execution Evidence for Sprint Review
 
@@ -2879,7 +2901,43 @@ Las pruebas se realizaron sobre las URL públicas con las cuentas y datos de pru
 | Aislamiento entre empresas | `gerencia@andina.pe` consulta equipos y tickets | No ve datos de la otra empresa; un empleado que asigna técnicos recibe `403` |
 | Idiomas | Cambiar la interfaz a ES/EN | Textos y errores de la API en el idioma elegido |
 
-**Capturas por insertar:** inicio de sesión por rol, flujo del ticket, error `409` en Scalar y Dashboard con la alerta del 80%.
+Las capturas siguientes se tomaron con la Web App y la RESTful API de los repositorios ejecutadas en un entorno local (MySQL en Docker), con datos de prueba: la empresa de demostración tiene el plan Básico (4 h), tres tickets y una cotización.
+
+<p align="center">
+  <img src="./assets/evidencias/s3-login.png" alt="Inicio de sesión de CompuCare en español" width="820" />
+</p>
+
+<p align="center"><em>Inicio de sesión con selector ES/EN y el video About-the-Product.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-empleado-tickets.png" alt="Mis solicitudes del empleado" width="820" />
+</p>
+
+<p align="center"><em>Employee: sus solicitudes con los estados Pendiente de asignación, En diagnóstico y Atendido.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-admin-tickets.png" alt="Gestión de tickets del administrador de UniLink" width="820" />
+</p>
+
+<p align="center"><em>System Administrator: todas las solicitudes y la asignación de técnico al ticket #3.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-tecnico.png" alt="Mis asignaciones del técnico" width="820" />
+</p>
+
+<p align="center"><em>Technician: el ticket #2 está en diagnóstico con su cotización pendiente, por eso la acción Cerrar está bloqueada.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-scalar-409.jpg" alt="Respuesta 409 Conflict en Scalar" width="820" />
+</p>
+
+<p align="center"><em>Scalar: <code>PUT /api/v1/tickets/2/diagnosis</code> con la cotización pendiente responde <code>409 Conflict</code> con el mensaje en español.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-dashboard.png" alt="Panel de la empresa con la alerta de horas" width="820" />
+</p>
+
+<p align="center"><em>Administrator: tras cerrar el ticket #1 con 3,5 h, el panel alerta que se consumió el 88 % de la bolsa de horas (umbral del 80 %).</em></p>
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
@@ -2949,7 +3007,7 @@ Respuesta `201 Created`: el ticket con `status` **Pendiente de Asignación** y s
 | :--- | :--- | :--- | :--- |
 | Tecnología | HTML, CSS y JavaScript | Vue 3 + Vite | ASP.NET Core (.NET 10) + MySQL |
 | Hosting | GitHub Pages | Azure Static Web Apps | Azure App Service (contenedor Docker) |
-| Release | v3.0 | v2.0 | v1.0 |
+| Release | v3.0.0 | v2.0.0 | v1.0.0 |
 | Rama de origen | `main` | `main` | `main` |
 | Automatización | Despliegue de GitHub Pages | Workflow de Azure Static Web Apps (`7fecfab`) | Imagen definida en `Dockerfile` y `docker-compose.prod.yml` |
 | URL pública | [Landing Page](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/) | [Web App](https://white-hill-0d2509f1e.6.azurestaticapps.net) | [API (`GET /plans`)](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/api/v1/plans) · [Scalar](https://compucare-platform-f0brhkh5eff7b5d4.westus-01.azurewebsites.net/scalar/v1) |
@@ -2957,7 +3015,29 @@ Respuesta `201 Created`: el ticket con `status` **Pendiente de Asignación** y s
 
 La Web App lee la URL de la API desde `VITE_UNILINK_API_URL` (`.env.production`) y Azure Static Web Apps aplica una regla de reescritura para que las rutas de la SPA funcionen al recargar.
 
-**Capturas por insertar:** recursos en el portal de Azure y ejecución del workflow de GitHub Actions.
+<p align="center">
+  <img src="./assets/evidencias/s3-actions-webapp.png" alt="Workflow de Azure Static Web Apps en GitHub Actions" width="820" />
+</p>
+
+<p align="center"><em>GitHub Actions: el workflow <em>Azure Static Web Apps CI/CD</em> compila y publica la Web App en cada push a <code>dev</code>.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-actions-landing.png" alt="Despliegue de GitHub Pages de la Landing Page" width="820" />
+</p>
+
+<p align="center"><em>GitHub Actions: <em>pages build and deployment</em> publica la Landing Page en GitHub Pages.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-webapp-azure.png" alt="Web App publicada en Azure Static Web Apps" width="820" />
+</p>
+
+<p align="center"><em>Web App publicada en Azure Static Web Apps (idioma inicial: inglés).</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-api-azure.png" alt="Documentación Scalar de la API publicada en Azure App Service" width="820" />
+</p>
+
+<p align="center"><em>RESTful API publicada en Azure App Service, con su documentación en Scalar.</em></p>
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
@@ -2967,9 +3047,25 @@ La Web App lee la URL de la API desde `VITE_UNILINK_API_URL` (`.env.production`)
 | Yauri Barrios, Antony | 1 | 19 | 38 | 5 | 63 |
 | Miranda Romero, Sergio | 0 | 0 | 8 | 6 | 14 |
 
-El backend se organizó con una rama `feature/*` por *Bounded Context* (`feature/iam`, `feature/companies`, `feature/service-requests`, `feature/subscriptions`, `feature/quotations` y `feature/notifications`) que se fusionó en `develop` y luego en `main` con el release v1.0. En la Web App, las vistas de BC01, BC02, BC03 y BC05 se entregaron como *handoff* para revisión entre pares (`chore(team-bc0X)`), antes de su traducción e integración.
+El backend se organizó con una rama `feature/*` por *Bounded Context* (`feature/iam`, `feature/companies`, `feature/service-requests`, `feature/subscriptions`, `feature/quotations` y `feature/notifications`) que se fusionó en `develop` y luego en `main` con el release v1.0.0. En la Web App, las vistas de BC01, BC02, BC03 y BC05 se entregaron como *handoff* para revisión entre pares (`chore(team-bc0X)`), antes de su traducción e integración.
 
-**Capturas por insertar:** *Insights → Contributors* de `compucare-platform-old` y `compucare-web-app-old` para el periodo del sprint.
+Capturas de *Insights → Contributors* de los repositorios del proyecto:
+
+**Landing Page** (`compucare-website`)
+
+![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+
+**Web Application** (`compucare-webapp`)
+
+![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+
+**RESTful API** (`compucare-platform`)
+
+![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+
+**Informe** (`compucare-report`)
+
+![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
 
 ---
 
@@ -2988,7 +3084,7 @@ El Sprint 4 (16/11/2026 – 01/12/2026) corresponde a la **Entrega 4 (TB2)**, la
 | **Location** | Aula de la UPC, reunión presencial del equipo durante la clase (ver la foto de la sección Video About-the-Team) |
 | **Prepared By** | Yauri Barrios, Antony David |
 | **Attendees** | Okuhama Diaz, Matthew; Miranda Romero, Sergio; Yauri Barrios, Antony; Diaz Caruzo, Edgard |
-| **Sprint 3 Review Summary** | Se publicaron la RESTful API v1.0, la Web App v2.0 y la Landing Page v3.0 enlazada a la aplicación. Los pagos de planes y cotizaciones seguían siendo simulados (titular y cuatro dígitos). |
+| **Sprint 3 Review Summary** | Se publicaron la RESTful API v1.0.0, la Web App v2.0.0 y la Landing Page v3.0.0 enlazada a la aplicación. Los pagos de planes y cotizaciones seguían siendo simulados (titular y cuatro dígitos). |
 | **Sprint 3 Retrospective Summary** | Repartir los commits entre todos los integrantes, documentar mejor los endpoints y mantener el informe alineado con lo implementado. |
 | **Sprint 4 Goal** | **Nuestro enfoque** es cobrar los planes y las cotizaciones aprobadas con una pasarela de pagos real en modo de prueba. **Creemos que aporta** un flujo de pago verificable y seguro, sin que CompuCare reciba datos de tarjeta. **Lo confirmaremos cuando** un administrador pague un plan y una cotización con una tarjeta de prueba de Stripe y reciba el identificador del pago como comprobante. |
 | **Sprint 4 Velocity** | 26 Story Points |
@@ -3007,7 +3103,7 @@ El Sprint 4 (16/11/2026 – 01/12/2026) corresponde a la **Entrega 4 (TB2)**, la
 
 #### 5.2.4.3. Sprint Backlog 4
 
-Las tareas del Sprint 4 están integradas en las ramas `dev` (Web App) y `develop` (RESTful API) y publicadas en Azure; su estado es **Done**. Las estimaciones son referenciales y deben validarse con el equipo.
+Las tareas del Sprint 4 están integradas en las ramas `dev` (Web App) y `develop` (RESTful API) y publicadas en Azure; su estado es **Done**.
 
 | Sprint # | Sprint 4 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -3042,7 +3138,7 @@ La primera versión de la pasarela, con Culqi, también quedó registrada en los
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
-Las pruebas se hicieron primero en un entorno local con Docker (API v2.0 y MySQL) y luego en la versión publicada en Azure, con las cuentas del Anexo G y las tarjetas de prueba del Anexo H.
+Las pruebas se hicieron primero en un entorno local con Docker (API v2.0.0 y MySQL) y luego en la versión publicada en Azure, con las cuentas del Anexo G y las tarjetas de prueba del Anexo H.
 
 | Prueba | Procedimiento | Resultado |
 | :--- | :--- | :--- |
@@ -3054,7 +3150,31 @@ Las pruebas se hicieron primero en un entorno local con Docker (API v2.0 y MySQL
 | Pago sin tarjeta | Pagar sin PaymentMethod | `400 Bad Request` |
 | Versión publicada | Pagar una cotización aprobada en la Web App de Azure con la tarjeta 4242 4242 4242 4242 | Pago aprobado (verificado por el equipo el 30/11/2026) |
 
-**Capturas por insertar:** campo de tarjeta de Stripe abierto desde CompuCare, cotización **Pagada** con su comprobante `pi_...` y el pago en el Dashboard de Stripe (modo test).
+Capturas del flujo de pago tomadas en el entorno local de prueba:
+
+<p align="center">
+  <img src="./assets/evidencias/s4-cotizacion-pendiente.png" alt="Cotización pendiente de aprobación" width="820" />
+</p>
+
+<p align="center"><em>La cotización #1 del ticket #2 espera la aprobación del administrador.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s4-aprobar-cotizacion.png" alt="Confirmación para aprobar la cotización" width="820" />
+</p>
+
+<p align="center"><em>Confirmación antes de aprobar la cotización por S/ 280.00.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s4-pago-stripe.png" alt="Diálogo de pago con Stripe en modo test" width="820" />
+</p>
+
+<p align="center"><em>Cotización aprobada: el diálogo indica el pago con Stripe en modo test y las tarjetas de prueba permitidas.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s4-campo-tarjeta.png" alt="Campo de tarjeta de Stripe" width="820" />
+</p>
+
+<p align="center"><em>Campo de tarjeta de Stripe.js abierto desde CompuCare; los datos de la tarjeta solo viajan a Stripe.</em></p>
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
@@ -3106,16 +3226,23 @@ La base de datos MySQL no requirió migraciones nuevas: el esquema es el mismo d
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-En el Sprint 4 (TB2) los cuatro integrantes registraron commits en `compucare-webapp`, `compucare-platform`, `compucare-website` y `compucare-report`, mediante ramas `feature/*` fusionadas con Pull Requests. Diaz Caruzo, Edgard aportó las piezas de la pasarela de pagos y las mejoras de la Landing Page; Miranda Romero, Sergio, el nuevo video About-the-Product, y Yauri Barrios, Antony, el cambio de proveedor a Stripe y la publicación en Azure. En el informe, las secciones se registraron en la rama `docs/final-report`, integrada con el PR #29; Yauri Barrios, Antony subió también las secciones de Miranda Romero, Sergio. Cifras de *Insights → Contributors* al cierre del TB2:
+En el Sprint 4 (TB2) los cuatro integrantes registraron commits en `compucare-webapp`, `compucare-platform`, `compucare-website` y `compucare-report`, mediante ramas `feature/*` fusionadas con Pull Requests. Diaz Caruzo, Edgard aportó las piezas de la pasarela de pagos y las mejoras de la Landing Page; Miranda Romero, Sergio, el nuevo video About-the-Product, y Yauri Barrios, Antony, el cambio de proveedor a Stripe y la publicación en Azure. En el informe, las secciones se registraron en la rama `docs/final-report`, integrada con el PR #29; Yauri Barrios, Antony subió también las secciones de Miranda Romero, Sergio. Capturas de *Insights → Contributors* al cierre del TB2:
 
-| Integrante | Landing Page | Web Application | RESTful API | Informe | Total TB2 |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Okuhama Diaz, Matthew | 0 | 12 | 14 | 7 | 33 |
-| Yauri Barrios, Antony | 1 | 29 | 18 | 22 | 70 |
-| Miranda Romero, Sergio | 2 | 12 | 10 | 0 | 24 |
-| Diaz Caruzo, Edgard | 8 | 9 | 11 | 6 | 34 |
+**Landing Page** (`compucare-website`)
 
-**Capturas por insertar:** *Insights → Contributors* de `compucare-webapp`, `compucare-platform`, `compucare-website` y `compucare-report`.
+![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+
+**Web Application** (`compucare-webapp`)
+
+![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+
+**RESTful API** (`compucare-platform`)
+
+![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+
+**Informe** (`compucare-report`)
+
+![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
 
 ---
 
@@ -3311,8 +3438,13 @@ Las filas 01 a 05 provienen de la primera ronda de entrevistas; las filas 06 a 1
 El video **About-the-Product** es una presentación comercial dirigida a nuestros clientes objetivo. Explicamos de manera dinámica la propuesta de valor de CompuCare, mostrando escenarios reales donde las computadoras fallan y cómo nuestra plataforma soluciona el problema.
 
 * **YouTube:** [Ver video About-the-Product](https://www.youtube.com/watch?v=krseuLSyXZ0). Está incrustado en la [Landing Page](https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/) y en el inicio de sesión de la [Web App](https://white-hill-0d2509f1e.6.azurestaticapps.net/login).
-* **Versión del Sprint 3:** [YouTube](https://www.youtube.com/watch?v=J7qtlBXiPPU) · [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b331_upc_edu_pe/IQDaVwYXppZTSJHClPgwihfPAX5ZongrVbw9te94JkRtYW4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bpdTsJ).
-* **Duración y captura representativa:** pendientes de incorporar.
+* **Duración:** 2:33 min.
+* **Versión del Sprint 3:** [YouTube](https://www.youtube.com/watch?v=J7qtlBXiPPU) (5:12 min).
+
+<p align="center">
+  <img src="./assets/about-the-product.jpg" alt="Captura del video About-the-Product: Landing Page de CompuCare con los planes Básico, Empresarial e Integral" width="560" />
+</p>
+
 ---
 
 # Conclusiones
@@ -3331,9 +3463,9 @@ El video **About-the-Product** es una presentación comercial dirigida a nuestro
 
 1. Renovar periódicamente las llaves de prueba de Stripe y mantener la llave secreta solo en la configuración de Azure, nunca en el repositorio.
 2. Guardar un registro de pagos por suscripción (tabla de pagos con el identificador del cargo) para que los cobros de planes también tengan comprobante consultable.
-3. Implementar las historias pendientes con mayor valor: la desactivación de empleados (US-09), la cancelación de la suscripción (US-06) y el cierre de mantenimientos por el técnico (US-22).
+3. Ampliar los reportes del Dashboard con el consumo de horas por sede y por equipo, para que el administrador anticipe la renovación del plan.
 4. Repartir el desarrollo para que todos los integrantes registren commits en la Web App y la RESTful API, y mantener la revisión por Pull Requests antes de fusionar.
-5. Configurar un servicio SMTP en producción para que la recuperación de contraseña y el alta de empleados funcionen fuera del entorno local.
+5. Monitorear la entrega de los correos SMTP (contraseñas temporales y recuperación de acceso) para detectar rebotes a tiempo.
 
 ## Video About-the-Team
 
@@ -3349,6 +3481,7 @@ El video **About-the-Team** presenta al equipo UniLink, el proceso de trabajo po
 # Bibliografía
 
 - GitHub. (s. f.). *GitHub Docs*. https://docs.github.com/
+- Gothelf, J. y Seiden, J. (2021). *Lean UX: Creating Great Products with Agile Teams* (3.ª ed.). O'Reilly Media.
 - Microsoft. (s. f.). *ASP.NET Core documentation*. https://learn.microsoft.com/aspnet/core/
 - Microsoft. (s. f.). *Entity Framework Core documentation*. https://learn.microsoft.com/ef/core/
 - Microsoft. (s. f.). *Azure Static Web Apps documentation*. https://learn.microsoft.com/azure/static-web-apps/
@@ -3383,7 +3516,37 @@ Web App: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webap
 Versión del Sprint 2: https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-web-app-old/pull/5
 
 **Anexo D. Pruebas funcionales**  
-[Insertar capturas: creación de tickets, asignación, intervención, cotización y compilación]
+Capturas del entorno local de prueba (creación del ticket, asignación, cotización e intervención) y de la compilación en GitHub Actions.
+
+<p align="center">
+  <img src="./assets/evidencias/anx-crear-ticket.png" alt="Formulario para reportar una falla" width="760" />
+</p>
+
+<p align="center"><em>Creación de ticket: el empleado elige el equipo, la categoría y describe la falla.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-admin-tickets.png" alt="Asignación de técnico" width="760" />
+</p>
+
+<p align="center"><em>Asignación: el administrador de UniLink elige el técnico del ticket pendiente.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/anx-cotizar.png" alt="Formulario de cotización de repuestos" width="760" />
+</p>
+
+<p align="center"><em>Cotización: el técnico registra los repuestos y su costo.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/anx-intervencion.png" alt="Informe técnico del ticket" width="760" />
+</p>
+
+<p align="center"><em>Intervención: con la cotización aprobada, el técnico registra el diagnóstico, el trabajo y las horas.</em></p>
+
+<p align="center">
+  <img src="./assets/evidencias/s3-actions-webapp.png" alt="Compilación de la Web App en GitHub Actions" width="760" />
+</p>
+
+<p align="center"><em>Compilación: el job <em>Build and Deploy</em> de la Web App termina con éxito.</em></p>
 
 **Anexo E. Despliegue**  
 Landing Page: https://upc-pre-202620-1asi0730-8093-unilink.github.io/compucare-website/  
@@ -3393,7 +3556,22 @@ Documentación de la API (Scalar): https://compucare-platform-f0brhkh5eff7b5d4.w
 
 **Anexo F. Colaboración**  
 *Insights → Contributors* de los cuatro repositorios: [Landing Page](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-website/graphs/contributors) · [Web Application](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-webapp/graphs/contributors) · [RESTful API](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-platform/graphs/contributors) · [Informe](https://github.com/upc-pre-202620-1asi0730-8093-UniLink/compucare-report/graphs/contributors)  
-[Insertar capturas de *Insights → Contributors* de los cuatro repositorios y de los Pull Requests revisados]
+
+**Landing Page** (`compucare-website`)
+
+![Insights → Contributors de compucare-website](./assets/insights/insights-compucare-website.png)
+
+**Web Application** (`compucare-webapp`)
+
+![Insights → Contributors de compucare-webapp](./assets/insights/insights-compucare-webapp.png)
+
+**RESTful API** (`compucare-platform`)
+
+![Insights → Contributors de compucare-platform](./assets/insights/insights-compucare-platform.png)
+
+**Informe** (`compucare-report`)
+
+![Insights → Contributors de compucare-report](./assets/insights/insights-compucare-report.png)
 
 **Anexo G. Usuarios de prueba por segmento**  
 Todas las cuentas son ficticias y existen en la base de datos de Azure usada por la versión publicada ([Web App](https://white-hill-0d2509f1e.6.azurestaticapps.net)). Contraseña común: `Demo-i5kXZpR9aB!`.

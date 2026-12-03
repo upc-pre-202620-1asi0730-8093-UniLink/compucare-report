@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="840" viewBox="0 0 1500 840" role="img" aria-label="Componentes de Notifications">
+<rect width="1500" height="840" fill="#FFFFFF"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#586A73"/></marker></defs>
+<text x="36" y="42" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#123037">C4 · Nivel 3 · Notifications (Generic)</text>
+<text x="36" y="72" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#123037">Componentes del contexto Notifications: avisos internos de la plataforma generados por otros contextos.</text>
+<rect x="36" y="188" width="1060" height="582" rx="14" fill="none" stroke="#7FA88B" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="50" y="762" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#3E6B4B">Contenedor: RESTful API · ASP.NET Core 10 · C# 14</text>
+<rect x="164" y="88" width="300" height="58" rx="9" fill="#DDEFE2" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="314.0" y="114.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">Web Application</text>
+<text x="314.0" y="135.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">Vue 3 · vistas y store del contexto</text>
+<path d="M289.0 146 L289.0 214.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="299.0" y="176" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#123037">HTTPS · JSON · JWT</text>
+<text x="52" y="271.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Interfaces</text>
+<rect x="164" y="214.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="289.0" y="263.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">NotificationsController</text>
+<text x="289.0" y="284.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">listar y marcar como leída</text>
+<rect x="430" y="214.0" width="250" height="104" rx="9" fill="#EAF2FB" stroke="#7E9BB8" stroke-width="1.5"/>
+<text x="555.0" y="263.0" font-family="Arial,Helvetica,sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#123037">INotificationsContextFacade</text>
+<text x="555.0" y="283.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">ACL usada por BC04 y BC05</text>
+<text x="52" y="409.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Application</text>
+<rect x="164" y="352.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="289.0" y="401.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">NotificationCommandService</text>
+<text x="289.0" y="422.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">crea y marca avisos</text>
+<rect x="430" y="352.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="555.0" y="401.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">NotificationQueryService</text>
+<text x="555.0" y="422.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">avisos del usuario</text>
+<path d="M289.0 318.0 L289.0 352.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="52" y="547.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Domain</text>
+<rect x="164" y="490.0" width="250" height="104" rx="9" fill="#FFF4D6" stroke="#C9A94F" stroke-width="1.5"/>
+<text x="289.0" y="539.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">Notification</text>
+<text x="289.0" y="560.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">Aggregate Root</text>
+<rect x="430" y="490.0" width="250" height="104" rx="9" fill="#EAF2FB" stroke="#7E9BB8" stroke-width="1.5"/>
+<text x="555.0" y="539.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">INotificationRepository</text>
+<text x="555.0" y="560.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">contrato de persistencia</text>
+<path d="M289.0 456.0 L289.0 490.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="52" y="685.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#3E6B4B">Infrastructure</text>
+<rect x="164" y="628.0" width="250" height="104" rx="9" fill="#E3F5E8" stroke="#7FA88B" stroke-width="1.5"/>
+<text x="289.0" y="677.25" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#123037">NotificationRepository</text>
+<text x="289.0" y="698.25" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#123037">EF Core</text>
+<path d="M289.0 594.0 L289.0 628.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1200" y="652.0" width="270" height="56" rx="9" fill="#E4E4E4" stroke="#8A8A8A" stroke-width="1.5"/>
+<text x="1335.0" y="677.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#123037">Base de datos MySQL</text>
+<text x="1335.0" y="697.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">EF Core · tablas del contexto</text>
+<path d="M414 680.0 L1116 680.0 L1116 680.0 L1200 680.0" fill="none" stroke="#586A73" stroke-width="2" marker-end="url(#arrow)"/><text x="1158.0" y="674.0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#123037">EF Core</text>
+<rect x="36" y="798" width="16" height="16" rx="3" fill="#E3F5E8" stroke="#7FA88B"/>
+<text x="58" y="811" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Componente</text>
+<rect x="150.0" y="798" width="16" height="16" rx="3" fill="#FFF4D6" stroke="#C9A94F"/>
+<text x="172.0" y="811" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Modelo de dominio</text>
+<rect x="315.8" y="798" width="16" height="16" rx="3" fill="#EAF2FB" stroke="#7E9BB8"/>
+<text x="337.8" y="811" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Puerto / ACL</text>
+<rect x="444.6" y="798" width="16" height="16" rx="3" fill="#EEF1F4" stroke="#8A9EAB"/>
+<text x="466.6" y="811" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Otro Bounded Context</text>
+<rect x="632.6" y="798" width="16" height="16" rx="3" fill="#E4E4E4" stroke="#8A8A8A"/>
+<text x="654.6" y="811" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#123037">Sistema externo</text>
+</svg>
